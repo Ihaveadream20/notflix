@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Notflix mobile translations. -->
+    <!-- Xalflix mobile translations. -->
     <string name="notflix_nav_home">হোম</string>
     <string name="notflix_nav_search">খুঁজুন</string>
-    <string name="notflix_nav_my">আমার Notflix</string>
+    <string name="notflix_nav_my">আমার Xalflix</string>
     <string name="notflix_nav_settings">সেটিংস</string>
     <string name="notflix_appearance_section">উপস্থিতি</string>
-    <string name="notflix_appearance_notflix">Notflix</string>
+    <string name="notflix_appearance_notflix">Xalflix</string>
     <string name="notflix_appearance_nuvio">Nuvio</string>
-    <string name="notflix_appearance_description">Notflix হলো ডিফল্ট রূপ। Nuvio বেছে নিলে অ্যাপটি হুবহু Nuvio Mobile-এর মতো দেখায়।</string>
+    <string name="notflix_appearance_description">Xalflix হলো ডিফল্ট রূপ। Nuvio বেছে নিলে অ্যাপটি হুবহু Nuvio Mobile-এর মতো দেখায়।</string>
     <string name="notflix_appearance_active">সক্রিয়: %1$s</string>
     <string name="notflix_home_series">সিরিজ</string>
     <string name="notflix_home_movies">চলচ্চিত্র</string>
@@ -160,7 +160,7 @@
     <string name="notflix_tv_trakt_error_failed_start_code">Trakt অথরাইজেশন শুরু করতে ব্যর্থ (%1$d)</string>
     <string name="notflix_tv_trakt_error_token_polling_failed_code">টোকেন পোলিং ব্যর্থ হয়েছে (%1$d)</string>
     <string name="notflix_tv_airing_this_week">এই সপ্তাহে সম্প্রচার</string>
-    <string name="notflix_tv_home_collection_title">Notflix হোম</string>
+    <string name="notflix_tv_home_collection_title">Xalflix হোম</string>
     <string name="notflix_tv_home_folder_popular_movies">জনপ্রিয় চলচ্চিত্র</string>
     <string name="notflix_tv_home_folder_popular_series">জনপ্রিয় সিরিজ</string>
     <string name="notflix_tv_home_folder_animated_movies">অ্যানিমেটেড চলচ্চিত্র</string>
@@ -197,7 +197,7 @@
     <string name="notflix_tv_wikipedia_help">শুধু এই প্রোফাইল ও ডিভাইস। যোগ্য বিস্তারিত খুললে তার পাবলিক শনাক্তকারী ও নিবন্ধ শিরোনাম দিয়ে Wikidata ও Wikipedia জিজ্ঞাসা করা হয়। এই বাহ্যিক অনুরোধ থামাতে বন্ধ করুন।</string>
     <string name="notflix_tv_calendar_title">ক্যালেন্ডার</string>
     <string name="notflix_tv_calendar_source_trakt">আপনার Trakt অ্যাকাউন্ট থেকে</string>
-    <string name="notflix_tv_calendar_source_nuvio">আপনার Notflix সিরিজ থেকে</string>
+    <string name="notflix_tv_calendar_source_nuvio">আপনার Xalflix সিরিজ থেকে</string>
     <string name="notflix_tv_calendar_empty">আগামী ৩০ দিনে আপনার সিরিজের কোনো প্রকাশ নেই</string>
     <string name="notflix_tv_calendar_today">আজ</string>
     <string name="notflix_tv_calendar_tomorrow">আগামীকাল</string>

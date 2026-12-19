@@ -64,7 +64,7 @@ class TmdbMetadataService(
         if (integrationConfig.isTmdbEnabled()) return true
         if (!missingKeyLogged) {
             missingKeyLogged = true
-            Log.i(TAG, "TMDB disabled: configure the API key in Settings > Integration > Notflix")
+            Log.i(TAG, "TMDB disabled: configure the API key in Settings > Integration > Xalflix")
         }
         return false
     }

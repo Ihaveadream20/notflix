@@ -14,7 +14,7 @@ internal val LocalNotflixCompositionObserver = staticCompositionLocalOf<((String
 
 /** Local Debug diagnostics only: monotonic times and opaque identities, never URLs or titles. */
 internal fun notflixHomeTiming(event: String, identity: Int = 0) {
-    if (com.nuvio.tv.BuildConfig.DEBUG) android.util.Log.d("NotflixHomeTiming",
+    if (com.nuvio.tv.BuildConfig.DEBUG) android.util.Log.d("XalflixHomeTiming",
         "$event id=$identity t_ms=${android.os.SystemClock.elapsedRealtime()}")
 }
 

@@ -1,4 +1,4 @@
-Notflix laboratory — Wikipedia reception extracts
+Xalflix laboratory — Wikipedia reception extracts
 
 The optional feature resolves a public IMDb identifier via Wikidata and selects
 plain-text reception paragraphs from Wikipedia. It is not Rotten Tomatoes consensus,

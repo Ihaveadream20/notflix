@@ -24,7 +24,7 @@
     <string name="extras_quick_pick_empty">עדיין לא נטענו כותרים מתאימים.</string>
     <string name="extras_send_to_tv">שלח לטלוויזיה</string>
     <string name="extras_tv_remote_title">שלט ומקלדת לטלוויזיה</string>
-    <string name="extras_tv_pair_hint">הזינו את הכתובת והקוד המופיעים ב-Notflix TV (חיפוש → סמל QR)</string>
+    <string name="extras_tv_pair_hint">הזינו את הכתובת והקוד המופיעים ב-Xalflix TV (חיפוש → סמל QR)</string>
     <string name="extras_tv_address_label">כתובת TV (למשל 192.168.1.50:8097)</string>
     <string name="extras_tv_code_label">קוד קישור</string>
     <string name="extras_tv_connect">שמור והתחבר</string>

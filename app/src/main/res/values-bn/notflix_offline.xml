@@ -4,7 +4,7 @@
     <string name="notflix_offline_receive">ফোন থেকে গ্রহণ করুন</string>
     <string name="notflix_offline_new_code">কোড রিফ্রেশ করুন</string>
     <string name="notflix_offline_pairing">ম্যানুয়াল এন্ট্রি: %1$s · %2$s. কোডটি 5 মিনিট বৈধ থাকবে।</string>
-    <string name="notflix_offline_scan">Notflix ডাউনলোড খুলতে আপনার ফোনের ক্যামেরা দিয়ে স্ক্যান করুন।</string>
+    <string name="notflix_offline_scan">Xalflix ডাউনলোড খুলতে আপনার ফোনের ক্যামেরা দিয়ে স্ক্যান করুন।</string>
     <string name="notflix_offline_expired">সেশনের মেয়াদ শেষ হয়েছে। আবার সংযোগ করতে “ফোন থেকে গ্রহণ করুন” বেছে নিন।</string>
     <string name="notflix_offline_empty">সোর্স থেকে একটি ভিডিও ডাউনলোড করুন অথবা ফোন থেকে পাঠান।</string>
     <string name="notflix_offline_profile">এই প্রোফাইলে ডাউনলোড উপলব্ধ নয়।</string>

@@ -78,7 +78,7 @@
     <string name="plex_pin_wrong">Hibás PIN-kód. Próbáld újra.</string>
     <string name="plex_signing_in">Bejelentkezés…</string>
     <string name="plex_add_description">Jelentkezz be a Plex-fiókoddal.</string>
-    <string name="plex_sign_in_subtitle">Jelentkezz be a plex.tv oldalon. A Plex-jelszavadat soha nem kell a Notflixben megadni.</string>
+    <string name="plex_sign_in_subtitle">Jelentkezz be a plex.tv oldalon. A Plex-jelszavadat soha nem kell a Xalflixben megadni.</string>
     <string name="plex_code_starting">Előkészítés…</string>
     <string name="plex_code_instructions">Egy másik eszközön nyisd meg a(z) %1$s oldalt, jelentkezz be a Plexbe, és add meg ezt a kódot.</string>
     <string name="plex_code_expired">Ez a bejelentkezés lejárt.</string>

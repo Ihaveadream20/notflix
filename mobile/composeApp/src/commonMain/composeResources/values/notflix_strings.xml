@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Notflix layer (com.notflix.mobile). -->
-    <string name="notflix_brand" translatable="false">NOTFLIX</string>
+    <!-- Xalflix layer (com.notflix.mobile). -->
+    <string name="notflix_brand" translatable="false">XALFLIX</string>
     <string name="notflix_nav_home">Home</string>
     <string name="notflix_nav_search">Search</string>
-    <string name="notflix_nav_my">My Notflix</string>
+    <string name="notflix_nav_my">My Xalflix</string>
     <string name="notflix_nav_settings">Settings</string>
     <string name="notflix_appearance_section">Appearance</string>
-    <string name="notflix_appearance_notflix">Notflix</string>
+    <string name="notflix_appearance_notflix">Xalflix</string>
     <string name="notflix_appearance_nuvio">Nuvio</string>
-    <string name="notflix_appearance_description">Notflix is the default look. Nuvio shows the app exactly as Nuvio Mobile.</string>
+    <string name="notflix_appearance_description">Xalflix is the default look. Nuvio shows the app exactly as Nuvio Mobile.</string>
     <string name="notflix_appearance_active">Active: %1$s</string>
     <string name="notflix_home_series">Series</string>
     <string name="notflix_home_movies">Movies</string>
@@ -55,7 +55,7 @@
         <item quantity="one">%1$d season</item>
         <item quantity="other">%1$d seasons</item>
     </plurals>
-    <!-- Priority list of direct Play: same texts as Notflix TV. -->
+    <!-- Priority list of direct Play: same texts as Xalflix TV. -->
     <string name="notflix_autoplay_mode_priority">Priority list</string>
     <string name="notflix_autoplay_mode_priority_desc">Follow your ordered list of add-on and quality rules; the first playable match wins.</string>
     <string name="notflix_autoplay_priority_list_title">Priority list</string>
@@ -162,9 +162,9 @@
     <string name="notflix_tv_trakt_error_invalid_device_code">Invalid device code</string>
     <string name="notflix_tv_trakt_error_failed_start_code">Failed to start Trakt auth (%1$d)</string>
     <string name="notflix_tv_trakt_error_token_polling_failed_code">Token polling failed (%1$d)</string>
-    <!-- 10.6: Home rows and the Notflix Home collection, texts of the TV. -->
+    <!-- 10.6: Home rows and the Xalflix Home collection, texts of the TV. -->
     <string name="notflix_tv_airing_this_week">Airing this week</string>
-    <string name="notflix_tv_home_collection_title">Notflix Home</string>
+    <string name="notflix_tv_home_collection_title">Xalflix Home</string>
     <string name="notflix_tv_home_folder_popular_movies">Popular movies</string>
     <string name="notflix_tv_home_folder_popular_series">Popular series</string>
     <string name="notflix_tv_home_folder_animated_movies">Animated movies</string>
@@ -203,7 +203,7 @@
     <!-- 10.9: release calendar, texts of the TV. -->
     <string name="notflix_tv_calendar_title">Calendar</string>
     <string name="notflix_tv_calendar_source_trakt">From your Trakt account</string>
-    <string name="notflix_tv_calendar_source_nuvio">From your Notflix shows</string>
+    <string name="notflix_tv_calendar_source_nuvio">From your Xalflix shows</string>
     <string name="notflix_tv_calendar_empty">No releases from your shows in the next 30 days</string>
     <string name="notflix_tv_calendar_today">Today</string>
     <string name="notflix_tv_calendar_tomorrow">Tomorrow</string>

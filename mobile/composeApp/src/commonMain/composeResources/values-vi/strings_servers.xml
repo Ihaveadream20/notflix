@@ -78,7 +78,7 @@
     <string name="plex_pin_wrong">Sai PIN. Hãy thử lại.</string>
     <string name="plex_signing_in">Đang đăng nhập…</string>
     <string name="plex_add_description">Đăng nhập bằng tài khoản Plex của bạn.</string>
-    <string name="plex_sign_in_subtitle">Đăng nhập trên plex.tv. Mật khẩu Plex không bao giờ được nhập vào Notflix.</string>
+    <string name="plex_sign_in_subtitle">Đăng nhập trên plex.tv. Mật khẩu Plex không bao giờ được nhập vào Xalflix.</string>
     <string name="plex_code_starting">Đang chuẩn bị…</string>
     <string name="plex_code_instructions">Trên thiết bị khác, mở %1$s, đăng nhập Plex và nhập mã này.</string>
     <string name="plex_code_expired">Lượt đăng nhập này đã hết hạn.</string>

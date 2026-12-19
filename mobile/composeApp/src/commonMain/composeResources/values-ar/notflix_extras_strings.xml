@@ -24,7 +24,7 @@
     <string name="extras_quick_pick_empty">لم يتم تحميل عناوين مطابقة بعد.</string>
     <string name="extras_send_to_tv">إرسال للتلفاز</string>
     <string name="extras_tv_remote_title">ريموت ولوحة مفاتيح التلفاز</string>
-    <string name="extras_tv_pair_hint">أدخل عنوان التلفاز والرمز من Notflix TV (البحث ← رمز QR)</string>
+    <string name="extras_tv_pair_hint">أدخل عنوان التلفاز والرمز من Xalflix TV (البحث ← رمز QR)</string>
     <string name="extras_tv_address_label">عنوان التلفاز (مثل 192.168.1.50:8097)</string>
     <string name="extras_tv_code_label">رمز الاقتران</string>
     <string name="extras_tv_connect">حفظ واتصال</string>

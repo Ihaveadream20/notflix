@@ -2,12 +2,12 @@
 <resources>
     <string name="notflix_nav_home">Inicio</string>
     <string name="notflix_nav_search">Buscar</string>
-    <string name="notflix_nav_my">Mi Notflix</string>
+    <string name="notflix_nav_my">Mi Xalflix</string>
     <string name="notflix_nav_settings">Ajustes</string>
     <string name="notflix_appearance_section">Apariencia</string>
-    <string name="notflix_appearance_notflix">Notflix</string>
+    <string name="notflix_appearance_notflix">Xalflix</string>
     <string name="notflix_appearance_nuvio">Nuvio</string>
-    <string name="notflix_appearance_description">Notflix es la apariencia por defecto. Con Nuvio la app se ve igual que Nuvio Mobile.</string>
+    <string name="notflix_appearance_description">Xalflix es la apariencia por defecto. Con Nuvio la app se ve igual que Nuvio Mobile.</string>
     <string name="notflix_appearance_active">Activa: %1$s</string>
     <string name="notflix_home_series">Series</string>
     <string name="notflix_home_movies">Películas</string>
@@ -53,7 +53,7 @@
         <item quantity="one">%1$d temporada</item>
         <item quantity="other">%1$d temporadas</item>
     </plurals>
-    <!-- Priority list of direct Play: same texts as Notflix TV. -->
+    <!-- Priority list of direct Play: same texts as Xalflix TV. -->
     <string name="notflix_autoplay_mode_priority">Lista de prioridad</string>
     <string name="notflix_autoplay_mode_priority_desc">Sigue tu lista ordenada de reglas de add-on y calidad; gana la primera coincidencia reproducible.</string>
     <string name="notflix_autoplay_priority_list_title">Lista de prioridad</string>
@@ -160,9 +160,9 @@
     <string name="notflix_tv_trakt_error_invalid_device_code">Código de dispositivo no válido</string>
     <string name="notflix_tv_trakt_error_failed_start_code">Error al iniciar la autenticación de Trakt (%1$d)</string>
     <string name="notflix_tv_trakt_error_token_polling_failed_code">Error al consultar el token (%1$d)</string>
-    <!-- 10.6: Home rows and the Notflix Home collection, texts of the TV. -->
+    <!-- 10.6: Home rows and the Xalflix Home collection, texts of the TV. -->
     <string name="notflix_tv_airing_this_week">En emisión esta semana</string>
-    <string name="notflix_tv_home_collection_title">Inicio Notflix</string>
+    <string name="notflix_tv_home_collection_title">Inicio Xalflix</string>
     <string name="notflix_tv_home_folder_popular_movies">Películas populares</string>
     <string name="notflix_tv_home_folder_popular_series">Series populares</string>
     <string name="notflix_tv_home_folder_animated_movies">Películas de animación</string>
@@ -201,7 +201,7 @@
     <!-- 10.9: release calendar, texts of the TV. -->
     <string name="notflix_tv_calendar_title">Calendario</string>
     <string name="notflix_tv_calendar_source_trakt">Según tu cuenta de Trakt</string>
-    <string name="notflix_tv_calendar_source_nuvio">Según tus series en Notflix</string>
+    <string name="notflix_tv_calendar_source_nuvio">Según tus series en Xalflix</string>
     <string name="notflix_tv_calendar_empty">No hay estrenos de tus series en los próximos 30 días</string>
     <string name="notflix_tv_calendar_today">Hoy</string>
     <string name="notflix_tv_calendar_tomorrow">Mañana</string>

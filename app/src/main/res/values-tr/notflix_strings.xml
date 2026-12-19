@@ -4,16 +4,16 @@
     <string name="notflix_appearance_active">Etkin: %1$s</string>
     <string name="notflix_save_failed">Değişiklik kaydedilemedi</string>
     <string name="notflix_home_motion_title">Ana ekran hareketi</string>
-    <string name="notflix_home_motion_help">Yalnızca Notflix ana ekranı için geçerlidir. Azaltılmış, kartların yakınlaşmasını ve animasyonunu kaldırır; genişletilmiş bilgiler ve odak kullanılabilir kalır.</string>
+    <string name="notflix_home_motion_help">Yalnızca Xalflix ana ekranı için geçerlidir. Azaltılmış, kartların yakınlaşmasını ve animasyonunu kaldırır; genişletilmiş bilgiler ve odak kullanılabilir kalır.</string>
     <string name="notflix_home_motion_normal">Normal</string>
     <string name="notflix_home_motion_reduced">Azaltılmış</string>
     <string name="notflix_card_open_title">Kart açılışı</string>
-    <string name="notflix_card_open_help">Bir başlığın kartı açılmadan önce ne kadar odakta kalması gerektiği. Yalnızca Notflix ana ekranı için geçerlidir.</string>
+    <string name="notflix_card_open_help">Bir başlığın kartı açılmadan önce ne kadar odakta kalması gerektiği. Yalnızca Xalflix ana ekranı için geçerlidir.</string>
     <string name="notflix_card_open_instant">Anında</string>
     <string name="notflix_card_open_normal">Normal</string>
     <string name="notflix_card_open_slow">Yavaş</string>
     <string name="notflix_card_size_title">Kart boyutu</string>
-    <string name="notflix_card_size_help">Yalnızca Notflix ana ekranında geçerlidir. Afişlerin ve «İzlemeye devam et» boyutunu değiştirir; kart ayrıntıları okunabilir kalır.</string>
+    <string name="notflix_card_size_help">Yalnızca Xalflix ana ekranında geçerlidir. Afişlerin ve «İzlemeye devam et» boyutunu değiştirir; kart ayrıntıları okunabilir kalır.</string>
     <string name="notflix_card_size_small">Küçük</string>
     <string name="notflix_card_size_medium">Orta</string>
     <string name="notflix_card_size_large">Büyük</string>
@@ -68,7 +68,7 @@
     <string name="notflix_search_backspace">Sil</string>
     <string name="notflix_search_retry">Yeniden dene</string>
     <string name="notflix_search_prompt">Ara</string>
-    <string name="notflix_provider_title">Notflix</string>
+    <string name="notflix_provider_title">Xalflix</string>
     <string name="notflix_provider_subtitle">İsteğe bağlı üçüncü taraf sağlayıcı anahtarları</string>
     <string name="notflix_provider_tmdb_title">TMDB API anahtarı</string>
     <string name="notflix_provider_tmdb_subtitle">Görseller ve üst veriler için kullanılır. Yalnızca TMDB\'ye gönderilir.</string>
@@ -76,7 +76,7 @@
     <string name="notflix_provider_introdb_subtitle">İntro atlama verileri için kullanılır. Yalnızca o IntroDB sunucusuna gönderilir.</string>
     <string name="notflix_provider_not_set">Yapılandırılmadı</string>
     <string name="notflix_provider_introdb_default">Genel hizmet</string>
-    <string name="notflix_provider_tmdb_missing">TMDB etkin ancak API anahtarı yok. Ayarlar › Entegrasyon › Notflix bölümüne ekleyin.</string>
+    <string name="notflix_provider_tmdb_missing">TMDB etkin ancak API anahtarı yok. Ayarlar › Entegrasyon › Xalflix bölümüne ekleyin.</string>
     <string name="notflix_provider_dialog_tmdb_title">TMDB API anahtarı</string>
     <string name="notflix_provider_dialog_introdb_title">IntroDB URL\'si</string>
     <string name="notflix_provider_dialog_subtitle">Yalnızca bu cihazda saklanır.</string>
@@ -85,7 +85,7 @@
     <string name="notflix_provider_phone_subtitle">QR\'ı telefonla tarayın ve anahtarları telefonun klavyesiyle yazın.</string>
     <string name="notflix_provider_phone_instruction">Telefon ve TV aynı Wi-Fi ağında olmalı. Bitince bu pencereyi kapatın.</string>
     <string name="notflix_provider_phone_error">Telefon sayfasını açmak için ağ yok.</string>
-    <string name="notflix_keys_page_title">NOTFLIX · Anahtarlar</string>
+    <string name="notflix_keys_page_title">XALFLIX · Anahtarlar</string>
     <string name="notflix_keys_page_subtitle">Anahtarları buraya telefonun klavyesiyle yazın. Yalnızca bu TV\'de saklanır. Kayıtlı anahtarı korumak için alanı boş bırakın.</string>
     <string name="notflix_keys_page_tmdb">TMDB anahtarı</string>
     <string name="notflix_keys_page_trakt_id">Trakt · Client ID</string>
@@ -103,7 +103,7 @@
     <string name="notflix_collection_created_account">Oluşturuldu ve hesabınızla eşitlendi.</string>
     <string name="notflix_calendar_title">Takvim</string>
     <string name="notflix_calendar_source_trakt">Trakt hesabınızdan</string>
-    <string name="notflix_calendar_source_nuvio">Notflix dizilerinizden</string>
+    <string name="notflix_calendar_source_nuvio">Xalflix dizilerinizden</string>
     <string name="notflix_calendar_empty">Dizilerinizden önümüzdeki 30 günde yayın yok</string>
     <string name="notflix_calendar_today">Bugün</string>
     <string name="notflix_calendar_tomorrow">Yarın</string>
@@ -149,12 +149,12 @@
     <string name="notflix_category_empty">Bu klasörde henüz başlık yok</string>
     <string name="notflix_category_error_title">Bu sekme yüklenemedi</string>
     <string name="notflix_settings_about_based_on">NuvioTV temel alınarak</string>
-    <string name="notflix_settings_about_credit">NuvioTV GNU GPL-3.0 lisansıyla dağıtılır. Notflix yalnızca kendi arayüzünü ekler.</string>
+    <string name="notflix_settings_about_credit">NuvioTV GNU GPL-3.0 lisansıyla dağıtılır. Xalflix yalnızca kendi arayüzünü ekler.</string>
     <string name="notflix_ambient_type_movie">Film</string>
     <string name="notflix_ambient_type_series">Dizi</string>
     <string name="notflix_party_title">Birlikte izle</string>
     <string name="notflix_profile_add_title">Profil ekle</string>
-    <string name="notflix_profile_add_subtitle">Notflix izleyen başka biri için profil oluşturun.</string>
+    <string name="notflix_profile_add_subtitle">Xalflix izleyen başka biri için profil oluşturun.</string>
     <string name="notflix_profile_name_label">Ad</string>
     <string name="notflix_profile_kids_label">Çocuk profili</string>
     <string name="notflix_profile_kids_hint">Yalnızca her yaşa uygun başlıklar (TP). Daha sonra değiştirebilirsiniz.</string>
@@ -175,15 +175,15 @@
     <string name="notflix_avatar_category_other">Diğer</string>
     <string name="notflix_avatar_xperience_hint">Telefonla tarayın, bir avatar seçin ve profilinizde Ata\'ya basın (Nuvio hesabınızı Xperience\'da bağlamanız gerekir).</string>
     <string name="notflix_avatar_close">Kapat</string>
-    <string name="notflix_settings_updates_unavailable">Notflix güncellemeleri: depo yayımlandığında kullanılabilir.</string>
-    <string name="notflix_settings_privacy_body">Notflix kendi verilerini toplamaz. Hesap, profiller ve eşitlemeleri Nuvio\'ya aittir.</string>
+    <string name="notflix_settings_updates_unavailable">Xalflix güncellemeleri: depo yayımlandığında kullanılabilir.</string>
+    <string name="notflix_settings_privacy_body">Xalflix kendi verilerini toplamaz. Hesap, profiller ve eşitlemeleri Nuvio\'ya aittir.</string>
     <string name="notflix_settings_privacy_plugins">Yüklediğiniz eklentilerin kendi gizlilik politikaları vardır.</string>
     <string name="notflix_settings_privacy_nuvio_link">Nuvio gizlilik politikası</string>
     <string name="notflix_settings_privacy_close">Kapat</string>
-    <string name="notflix_licenses_notflix_title">Notflix — GPL-3.0</string>
-    <string name="notflix_licenses_notflix_body">Notflix kaynak kodu, GNU General Public License v3.0 ile lisanslanmıştır.</string>
+    <string name="notflix_licenses_notflix_title">Xalflix — GPL-3.0</string>
+    <string name="notflix_licenses_notflix_body">Xalflix kaynak kodu, GNU General Public License v3.0 ile lisanslanmıştır.</string>
     <string name="notflix_licenses_nuvio_title">NuvioTV temel alınarak, NuvioMedia tarafından — GPL-3.0</string>
-    <string name="notflix_whats_new_title">Notflix\'te yenilikler</string>
+    <string name="notflix_whats_new_title">Xalflix\'te yenilikler</string>
     <string name="notflix_whats_new_version">Sürüm %1$s</string>
     <string name="notflix_whats_new_ack">Anladım</string>
     <string name="notflix_whats_new_about_title">Bu sürümdeki yenilikler</string>
@@ -196,7 +196,7 @@
         <item>Profil oluşturma ve düzenleme ekranları düzeltildi: Kaydet ve İptal her zaman görünür.</item>
         <item>Güncellenmiş mpv oynatıcı, API anahtarıyla Premiumize girişi ve daha güvenilir oynatma.</item>
     </string-array>
-    <string name="notflix_provider_tmdb_built_in">Notflix anahtarı</string>
+    <string name="notflix_provider_tmdb_built_in">Xalflix anahtarı</string>
     <string name="notflix_tmdb_attribution">Bu ürün TMDB API\'sini kullanır ancak TMDB tarafından onaylanmamış veya sertifikalandırılmamıştır.</string>
     <string name="notflix_no_stream_addons_title">Eklentilerinin hiçbiri video sağlamıyor</string>
     <string name="notflix_show_watch_today_title">Show "Watch today" button</string>

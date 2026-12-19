@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Notflix mobile translations. -->
+    <!-- Xalflix mobile translations. -->
     <string name="notflix_nav_home">ہوم</string>
     <string name="notflix_nav_search">تلاش</string>
-    <string name="notflix_nav_my">میرا Notflix</string>
+    <string name="notflix_nav_my">میرا Xalflix</string>
     <string name="notflix_nav_settings">ترتیبات</string>
     <string name="notflix_appearance_section">انداز</string>
-    <string name="notflix_appearance_notflix">Notflix</string>
+    <string name="notflix_appearance_notflix">Xalflix</string>
     <string name="notflix_appearance_nuvio">Nuvio</string>
-    <string name="notflix_appearance_description">Notflix ڈیفالٹ انداز ہے۔ Nuvio کے ساتھ ایپ بالکل Nuvio Mobile جیسی دکھتی ہے۔</string>
+    <string name="notflix_appearance_description">Xalflix ڈیفالٹ انداز ہے۔ Nuvio کے ساتھ ایپ بالکل Nuvio Mobile جیسی دکھتی ہے۔</string>
     <string name="notflix_appearance_active">فعال: %1$s</string>
     <string name="notflix_home_series">سیریز</string>
     <string name="notflix_home_movies">فلمیں</string>
@@ -160,7 +160,7 @@
     <string name="notflix_tv_trakt_error_failed_start_code">Trakt کی تصدیق شروع نہیں ہو سکی (%1$d)</string>
     <string name="notflix_tv_trakt_error_token_polling_failed_code">ٹوکن کی جانچ ناکام ہو گئی (%1$d)</string>
     <string name="notflix_tv_airing_this_week">اس ہفتے نشر ہو رہا ہے</string>
-    <string name="notflix_tv_home_collection_title">Notflix ہوم</string>
+    <string name="notflix_tv_home_collection_title">Xalflix ہوم</string>
     <string name="notflix_tv_home_folder_popular_movies">مقبول فلمیں</string>
     <string name="notflix_tv_home_folder_popular_series">مقبول سیریز</string>
     <string name="notflix_tv_home_folder_animated_movies">اینیمیٹڈ فلمیں</string>
@@ -197,7 +197,7 @@
     <string name="notflix_tv_wikipedia_help">صرف یہ پروفائل اور آلہ۔ اہل تفصیل کھولنے پر اس کے عوامی شناخت کنندہ اور مضمون کے عنوان کے ساتھ Wikidata اور ویکیپیڈیا سے استفسار کیا جاتا ہے۔ ان بیرونی درخواستوں کو روکنے کے لیے بند کریں۔</string>
     <string name="notflix_tv_calendar_title">کیلنڈر</string>
     <string name="notflix_tv_calendar_source_trakt">آپ کے Trakt اکاؤنٹ سے</string>
-    <string name="notflix_tv_calendar_source_nuvio">آپ کے Notflix شوز سے</string>
+    <string name="notflix_tv_calendar_source_nuvio">آپ کے Xalflix شوز سے</string>
     <string name="notflix_tv_calendar_empty">اگلے 30 دنوں میں آپ کے شوز کی کوئی ریلیز نہیں</string>
     <string name="notflix_tv_calendar_today">آج</string>
     <string name="notflix_tv_calendar_tomorrow">کل</string>

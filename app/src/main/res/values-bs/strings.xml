@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">NotFlix</string>
+    <string name="app_name">Xalflix</string>
     <string name="type_movie">Film</string>
     <string name="type_series">Serija</string>
     <string name="type_unknown">Nepoznato</string>
@@ -316,12 +316,12 @@
 
     <!-- SupportersContributorsScreen -->
     <string name="supporters_contributors_title">Podržavaoci i Saradnici</string>
-    <string name="supporters_contributors_subtitle">Ljudi koji podržavaju Notflix i saradnici koji ga grade na TV-u i mobilnim uređajima.</string>
+    <string name="supporters_contributors_subtitle">Ljudi koji podržavaju Xalflix i saradnici koji ga grade na TV-u i mobilnim uređajima.</string>
     <string name="supporters_contributors_supporters_copy">Podržavaoci i donatori pomažu da projekat napreduje, finansiraju infrastrukturu i ostavljaju prostor za ambiciozne funkcije.</string>
-    <string name="supporters_contributors_donate_copy">Notflix će ostati besplatan i open source. Ako želite podržati projekt, možete pomoći u pokrivanju vremena i infrastrukture koja stoji iza njega.</string>
-    <string name="supporters_contributors_donate_button">Donirajte za Notflix</string>
+    <string name="supporters_contributors_donate_copy">Xalflix će ostati besplatan i open source. Ako želite podržati projekt, možete pomoći u pokrivanju vremena i infrastrukture koja stoji iza njega.</string>
+    <string name="supporters_contributors_donate_button">Donirajte za Xalflix</string>
     <string name="supporters_contributors_qr_title">Skenirajte za donaciju</string>
-    <string name="supporters_contributors_qr_subtitle">Otvorite link na telefonu kako biste podržali Notflix.</string>
+    <string name="supporters_contributors_qr_subtitle">Otvorite link na telefonu kako biste podržali Xalflix.</string>
     <string name="supporters_contributors_qr_hint">Usmjerite kameru na QR kod ili koristite dugme ispod.</string>
     <string name="supporters_contributors_back_button">Nazad na detalje</string>
     <string name="supporters_tab">Podržavaoci</string>
@@ -370,8 +370,8 @@
     <string name="playback_resolution_matching_sub">Dozvoli promjene načina prikaza kako bi odgovaralo rezoluciji videa.</string>
     <string name="playback_player_external_desc">Uvijek otvaraj streamove u vanjskoj aplikaciji</string>
     <string name="playback_player_ask_desc">Odaberi player svaki put</string>
-    <string name="playback_engine_exoplayer_desc">Najbolja kompatibilnost sa trenutnim Notflix funkcijama.</string>
-    <string name="playback_engine_mvplayer_desc">Koristi libmpv sa Notflix OSD kontrolama. Eksperimentalno.</string>
+    <string name="playback_engine_exoplayer_desc">Najbolja kompatibilnost sa trenutnim Xalflix funkcijama.</string>
+    <string name="playback_engine_mvplayer_desc">Koristi libmpv sa Xalflix OSD kontrolama. Eksperimentalno.</string>
 
     <!-- PlaybackAudioSettings -->
     <string name="audio_trailer_section">Trailer</string>
@@ -669,13 +669,13 @@
     <string name="trakt_watch_progress_title">Napredak Gledanja</string>
     <string name="trakt_watch_progress_subtitle">Odaberi koji izvor napretka upravlja opcijama nastavi i nastavi gledati</string>
     <string name="trakt_watch_progress_dialog_title">Napredak Gledanja</string>
-    <string name="trakt_watch_progress_dialog_subtitle">Odaberi da li nastavi i nastavi gledati treba da koriste Trakt ili Notflix Sync, dok Trakt scrobble ostaje aktivan.</string>
+    <string name="trakt_watch_progress_dialog_subtitle">Odaberi da li nastavi i nastavi gledati treba da koriste Trakt ili Xalflix Sync, dok Trakt scrobble ostaje aktivan.</string>
     <string name="trakt_watch_progress_source_trakt">Trakt</string>
-    <string name="trakt_watch_progress_source_nuvio">Notflix Sync</string>
+    <string name="trakt_watch_progress_source_nuvio">Xalflix Sync</string>
     <string name="trakt_setting_on">Uključeno</string>
     <string name="trakt_setting_off">Isključeno</string>
     <string name="trakt_watch_progress_trakt_selected">Izvor napretka gledanja postavljen na Trakt</string>
-    <string name="trakt_watch_progress_nuvio_selected">Izvor napretka gledanja postavljen na Notflix Sync</string>
+    <string name="trakt_watch_progress_nuvio_selected">Izvor napretka gledanja postavljen na Xalflix Sync</string>
     <string name="trakt_continue_watching_window">Prozor za Nastavi Gledati</string>
     <string name="trakt_continue_watching_subtitle">Trakt historija koja se uzima u obzir za nastavi gledati</string>
     <string name="trakt_unaired_next_up">Neemitovane Sljedeće Epizode</string>
@@ -803,7 +803,7 @@
     <string name="profile_pin_overlay_set_support">Ovaj PIN će biti potreban prije otvaranja ovog profila.</string>
     <string name="profile_pin_overlay_confirm_support">Ponovo unesi iste 4 cifre da završiš podešavanje.</string>
     <string name="profile_pin_overlay_mismatch">PIN-ovi se ne poklapaju. Ponovo unesi novi PIN.</string>
-    <string name="profile_pin_overlay_forgot_hint">Zaboravljen PIN? Resetuj ga sa svog Notflix računa na Notflix web stranici.</string>
+    <string name="profile_pin_overlay_forgot_hint">Zaboravljen PIN? Resetuj ga sa svog Xalflix računa na Xalflix web stranici.</string>
     <string name="profile_pin_overlay_back_hint">Pritisni nazad za otkazivanje</string>
 
     <!-- AddonManagerScreen -->
@@ -854,7 +854,7 @@
     <string name="stream_type_torrent">Torrent</string>
     <string name="stream_type_youtube">YouTube</string>
     <string name="p2p_consent_title">P2P Streaming</string>
-    <string name="p2p_consent_body">Ovaj stream koristi peer-to-peer (P2P) tehnologiju. Omogućavanjem P2P-a, slažete se sa sljedećim:\n\n• Vaša IP adresa će biti vidljiva drugim učesnicima u mreži\n• Vi ste isključivo odgovorni za sadržaj kojem pristupate\n• Potvrđujete da imate zakonsko pravo streamati ovaj sadržaj u vašoj državi\n• Notflix ne hosta, ne distribuira i ne kontroliše bilo kakav P2P sadržaj\n• Notflix ne snosi odgovornost za bilo kakve pravne posljedice koje proizilaze iz vašeg korištenja P2P streaminga\n\nOvu funkciju koristite u potpunosti na vlastiti rizik. P2P možete isključiti bilo kada u Postavkama.</string>
+    <string name="p2p_consent_body">Ovaj stream koristi peer-to-peer (P2P) tehnologiju. Omogućavanjem P2P-a, slažete se sa sljedećim:\n\n• Vaša IP adresa će biti vidljiva drugim učesnicima u mreži\n• Vi ste isključivo odgovorni za sadržaj kojem pristupate\n• Potvrđujete da imate zakonsko pravo streamati ovaj sadržaj u vašoj državi\n• Xalflix ne hosta, ne distribuira i ne kontroliše bilo kakav P2P sadržaj\n• Xalflix ne snosi odgovornost za bilo kakve pravne posljedice koje proizilaze iz vašeg korištenja P2P streaminga\n\nOvu funkciju koristite u potpunosti na vlastiti rizik. P2P možete isključiti bilo kada u Postavkama.</string>
     <string name="p2p_consent_enable">Omogući P2P</string>
     <string name="p2p_consent_cancel">Otkaži</string>
     <string name="settings_p2p_title">P2P Streaming</string>
@@ -1094,7 +1094,7 @@
     <string name="library_delete_subtitle">Ovo uklanja listu i sve stavke sa Trakta.</string>
     <string name="library_delete_confirm">Izbriši</string>
     <string name="library_source_local">LOKALNO</string>
-    <string name="library_source_nuvio">NOTFLIX</string>
+    <string name="library_source_nuvio">XALFLIX</string>
     <string name="library_source_trakt">TRAKT</string>
     <string name="library_syncing_library">Sinhronizacija biblioteke…</string>
     <string name="library_type_all">Sve</string>
@@ -1210,7 +1210,7 @@
     <string name="catalog_see_all_empty_subtitle">Pokušaj sa drugim katalogom ili provjeri kasnije</string>
 
     <!-- LayoutSelectionScreen -->
-    <string name="layout_selection_welcome">Dobrodošli u Notflix</string>
+    <string name="layout_selection_welcome">Dobrodošli u Xalflix</string>
     <string name="layout_selection_subtitle">Odaberi raspored početnog ekrana</string>
     <string name="layout_selection_continue">Nastavi</string>
 
@@ -1223,7 +1223,7 @@
 
     <!-- AccountScreen -->
     <string name="account_title">Račun</string>
-    <string name="account_sign_in_description">Prijavi se za sinhronizaciju biblioteke, napretka gledanja, addona i plugina na svim uređajima. Sinhronizacija biblioteke koristi Notflix Sync kada Trakt nije povezan, a napredak gledanja može koristiti i Trakt i Notflix Sync.</string>
+    <string name="account_sign_in_description">Prijavi se za sinhronizaciju biblioteke, napretka gledanja, addona i plugina na svim uređajima. Sinhronizacija biblioteke koristi Xalflix Sync kada Trakt nije povezan, a napredak gledanja može koristiti i Trakt i Xalflix Sync.</string>
     <string name="account_sync_code_title">Sync Kod</string>
     <string name="account_sync_code_description">Sinhronizuj uređaje bez kreiranja računa.</string>
     <string name="account_linked_devices">Povezani Uređaji (%1$d)</string>
@@ -1395,7 +1395,7 @@
     <string name="cd_preview">Pregled</string>
     <string name="cd_test">Testiraj</string>
     <string name="cd_unlink">Odspoji</string>
-    <string name="cd_nuvio_logo">Notflix TV</string>
+    <string name="cd_nuvio_logo">Xalflix TV</string>
     <string name="cd_trakt_logo">Trakt Logo</string>
     <string name="cd_trakt_qr">Trakt QR za aktivaciju</string>
     <string name="cd_imdb">IMDb</string>
@@ -1406,7 +1406,7 @@
     <string name="cd_expand">Proširi %1$s</string>
     <string name="cd_collapse">Skupi %1$s</string>
     <string name="cd_qr_login">QR kod za prijavu</string>
-    <string name="cd_nuvio">Notflix</string>
+    <string name="cd_nuvio">Xalflix</string>
 
     <!-- Debug -->
     <string name="debug_signin_success">Uspješno prijavljeno</string>
@@ -1528,7 +1528,7 @@
     <string name="notflix_wikipedia_fetched">Preuzeto: %1$s (UTC)</string>
     <string name="notflix_wikipedia_changes">Odabrani pasusi i cijele rečenice; reference i netekstualni elementi uklonjeni. Ovo nije konsenzus Rotten Tomatoesa ni AI sažetak. Bez automatskog prijevoda.</string>
     <string name="notflix_wikipedia_close">Zatvori</string>
-    <string name="notflix_home_collection_title">Notflix početna</string>
+    <string name="notflix_home_collection_title">Xalflix početna</string>
     <string name="notflix_home_folder_popular_movies">Popularni filmovi</string>
     <string name="notflix_home_folder_popular_series">Popularne serije</string>
     <string name="notflix_home_folder_animated_movies">Animirani filmovi</string>
@@ -1564,7 +1564,7 @@
     <string name="notflix_billboard_play_description">Pusti %1$s</string>
     <string name="notflix_billboard_info_description">Više informacija: %1$s</string>
     <string name="notflix_billboard_select">Odaberi naslov %1$d od %2$d</string>
-    <string name="playback_unavailable_message">Nijedan dodatak za izvore ne može reproducirati ovaj naslov. Instalirajte jedan u Postavke › Dodaci (vodiči na r/NotflixTV).</string>
+    <string name="playback_unavailable_message">Nijedan dodatak za izvore ne može reproducirati ovaj naslov. Instalirajte jedan u Postavke › Dodaci (vodiči na r/XalflixTV).</string>
     <string name="settings_p2p_cache_memory_only">Samo memorija</string>
     <string name="settings_p2p_cache_memory_only_description">Podaci torenta ostaju u RAM-u i nikada se ne upisuju u pohranu. Premotavanje unazad ih ponovo preuzima.</string>
     <string name="subtitle_style_customize_ass">Prilagodi stil ASS/SSA</string>
@@ -1578,7 +1578,7 @@
     <string name="notflix_direct_play_title">Reproducción directa (Solo Play)</string>
     <string name="notflix_direct_play_sub">Empieza a reproducir al instante al elegir un título. Mantén pulsado para abrir la ficha.</string>
     <string name="addon_tracking_consent_title">Dodatak za praćenje</string>
-    <string name="addon_tracking_consent_body">%1$s je dodatak za praćenje. Notflix će mu slati tvoju aktivnost: šta puštaš, pauziraš i zaustavljaš s pozicijom reprodukcije, šta dodaješ u biblioteku ili uklanjaš iz nje i šta označavaš kao gledano ili negledano. Ovi podaci napuštaju Notflix i njima upravljaju programer dodatka i servis na koji se povezuje.</string>
+    <string name="addon_tracking_consent_body">%1$s je dodatak za praćenje. Xalflix će mu slati tvoju aktivnost: šta puštaš, pauziraš i zaustavljaš s pozicijom reprodukcije, šta dodaješ u biblioteku ili uklanjaš iz nje i šta označavaš kao gledano ili negledano. Ovi podaci napuštaju Xalflix i njima upravljaju programer dodatka i servis na koji se povezuje.</string>
     <string name="addon_tracking_consent_checkbox">Slažem se da dijelim svoju aktivnost i biblioteku s ovim dodatkom</string>
     <string name="addon_tracking_consent_checked">Označeno</string>
     <string name="addon_tracking_consent_unchecked">Nije označeno</string>

@@ -21,7 +21,7 @@
     <string name="quick_pick_details">Altre info</string>
     <string name="quick_pick_empty">Nessun titolo corrispondente caricato.</string>
     <string name="companion_title">Telecomando e tastiera da telefono</string>
-    <string name="companion_subtitle">Scansiona col telefono o apri l\'indirizzo sullo stesso Wi-Fi per cercare, controllare la riproduzione o inviare da Notflix Mobile.</string>
+    <string name="companion_subtitle">Scansiona col telefono o apri l\'indirizzo sullo stesso Wi-Fi per cercare, controllare la riproduzione o inviare da Xalflix Mobile.</string>
     <string name="companion_pair_code">Codice: %1$s</string>
     <string name="companion_no_wifi">Connetti la TV a Wi-Fi o Ethernet per abbinare un telefono.</string>
     <string name="companion_blocked_kids">Bloccato dal limite d\'età del profilo Bambini.</string>
@@ -63,8 +63,8 @@
     <string name="extras_accent_orange">Arancione</string>
     <string name="extras_accent_pink">Rosa</string>
     <string name="extras_search_keyboard_title">Tastiera di ricerca</string>
-    <string name="extras_search_keyboard_desc">Tastiera Notflix sullo schermo, o un campo di testo che apre la tastiera della TV (Gboard e il suo microfono)</string>
-    <string name="extras_search_keyboard_notflix">Tastiera Notflix</string>
+    <string name="extras_search_keyboard_desc">Tastiera Xalflix sullo schermo, o un campo di testo che apre la tastiera della TV (Gboard e il suo microfono)</string>
+    <string name="extras_search_keyboard_notflix">Tastiera Xalflix</string>
     <string name="extras_search_keyboard_system">Tastiera di sistema</string>
     <string name="companion_web_enter_code">Inserisci il codice di 6 caratteri mostrato sulla TV per collegare il telecomando.</string>
     <string name="companion_web_code_placeholder">Codice (es. A1B2C3)</string>

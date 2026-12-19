@@ -141,7 +141,7 @@ class NotflixProviderSettingsViewModel @Inject constructor(
     private fun update(transform: (NotflixIntegrationCredentials) -> NotflixIntegrationCredentials) {
         viewModelScope.launch {
             runCatching { store.save(transform(store.read())) }
-                .onFailure { Log.w("NotflixProviderSettings", "Unable to save provider settings", it) }
+                .onFailure { Log.w("XalflixProviderSettings", "Unable to save provider settings", it) }
         }
     }
 }

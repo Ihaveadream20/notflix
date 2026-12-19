@@ -6,13 +6,13 @@
     <string name="party_title">一緒に視聴</string>
     <string name="party_start_description">友だちを招待しましょう。それぞれが自分のソースで再生し、同期されます。</string>
     <string name="party_start_action">ウォッチパーティーを開始</string>
-    <string name="party_sign_in_required">ウォッチパーティーを使うには、Notflixアカウントにログインしてください。</string>
+    <string name="party_sign_in_required">ウォッチパーティーを使うには、Xalflixアカウントにログインしてください。</string>
     <string name="party_unavailable">現在ウォッチパーティーは利用できません。</string>
     <string name="party_experimental">ウォッチパーティーは試験的な機能で、期待どおりに動作しない場合があります。</string>
     <string name="party_code_label">パーティーコード</string>
     <string name="party_copy_invite">招待をコピー</string>
     <string name="party_invite_copied">招待をコピーしました</string>
-    <string name="party_invite_message">コード%1$sでNotflixのウォッチパーティーに参加しよう\n%2$s</string>
+    <string name="party_invite_message">コード%1$sでXalflixのウォッチパーティーに参加しよう\n%2$s</string>
     <string name="party_seats">%1$d / %2$d席</string>
     <string name="party_you">あなた</string>
     <string name="party_status_ready">視聴中</string>

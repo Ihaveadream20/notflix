@@ -115,7 +115,7 @@ private fun Message(text: String) {
 
 @Composable
 private fun Header(subtitle: String) {
-    Text("NOTFLIX MATCH", color = Red, fontSize = 40.sp, fontWeight = FontWeight.Black, letterSpacing = 3.sp)
+    Text("XALFLIX MATCH", color = Red, fontSize = 40.sp, fontWeight = FontWeight.Black, letterSpacing = 3.sp)
     Spacer(Modifier.height(6.dp))
     Text(subtitle, color = Muted, fontSize = 18.sp)
 }

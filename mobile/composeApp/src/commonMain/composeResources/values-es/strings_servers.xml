@@ -79,7 +79,7 @@
     <string name="plex_pin_wrong">PIN incorrecto. Inténtalo de nuevo.</string>
     <string name="plex_signing_in">Iniciando sesión…</string>
     <string name="plex_add_description">Inicia sesión con tu cuenta de Plex.</string>
-    <string name="plex_sign_in_subtitle">Inicia sesión en plex.tv. Tu contraseña de Plex nunca se escribe en Notflix.</string>
+    <string name="plex_sign_in_subtitle">Inicia sesión en plex.tv. Tu contraseña de Plex nunca se escribe en Xalflix.</string>
     <string name="plex_code_starting">Preparando…</string>
     <string name="plex_code_instructions">En otro dispositivo, abre %1$s, inicia sesión en Plex y escribe este código.</string>
     <string name="plex_code_expired">Este inicio de sesión ha caducado.</string>

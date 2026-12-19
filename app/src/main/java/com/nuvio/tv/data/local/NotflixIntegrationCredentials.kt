@@ -108,7 +108,7 @@ class NotflixIntegrationStore @Inject constructor(
     }
 
     private companion object {
-        const val TAG = "NotflixIntegrationStore"
+        const val TAG = "XalflixIntegrationStore"
         const val PREFERENCES_NAME = "nuvio_notflix_integrations"
         const val KEY_ALIAS = "com.nuvio.tv.notflix.integrations.v1"
         // Device-level, not tied to a viewing profile; 0 is never a real profile id.

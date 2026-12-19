@@ -4,16 +4,16 @@
     <string name="notflix_appearance_active">Ενεργό: %1$s</string>
     <string name="notflix_save_failed">Η αλλαγή δεν μπόρεσε να αποθηκευτεί</string>
     <string name="notflix_home_motion_title">Κίνηση στην αρχική</string>
-    <string name="notflix_home_motion_help">Ισχύει μόνο για την αρχική του Notflix. Το «Μειωμένη» αφαιρεί το ζουμ και την κίνηση των καρτών· οι εκτεταμένες πληροφορίες και η εστίαση παραμένουν.</string>
+    <string name="notflix_home_motion_help">Ισχύει μόνο για την αρχική του Xalflix. Το «Μειωμένη» αφαιρεί το ζουμ και την κίνηση των καρτών· οι εκτεταμένες πληροφορίες και η εστίαση παραμένουν.</string>
     <string name="notflix_home_motion_normal">Κανονική</string>
     <string name="notflix_home_motion_reduced">Μειωμένη</string>
     <string name="notflix_card_open_title">Άνοιγμα καρτών</string>
-    <string name="notflix_card_open_help">Πόσο πρέπει να μείνει σε εστίαση ένας τίτλος πριν ανοίξει η κάρτα του. Ισχύει μόνο για την αρχική του Notflix.</string>
+    <string name="notflix_card_open_help">Πόσο πρέπει να μείνει σε εστίαση ένας τίτλος πριν ανοίξει η κάρτα του. Ισχύει μόνο για την αρχική του Xalflix.</string>
     <string name="notflix_card_open_instant">Άμεσο</string>
     <string name="notflix_card_open_normal">Κανονικό</string>
     <string name="notflix_card_open_slow">Αργό</string>
     <string name="notflix_card_size_title">Μέγεθος καρτελών</string>
-    <string name="notflix_card_size_help">Ισχύει μόνο για την αρχική του Notflix. Αλλάζει το μέγεθος των αφισών και του «Συνέχεια παρακολούθησης»· οι λεπτομέρειες της καρτέλας παραμένουν ευανάγνωστες.</string>
+    <string name="notflix_card_size_help">Ισχύει μόνο για την αρχική του Xalflix. Αλλάζει το μέγεθος των αφισών και του «Συνέχεια παρακολούθησης»· οι λεπτομέρειες της καρτέλας παραμένουν ευανάγνωστες.</string>
     <string name="notflix_card_size_small">Μικρό</string>
     <string name="notflix_card_size_medium">Μεσαίο</string>
     <string name="notflix_card_size_large">Μεγάλο</string>
@@ -68,7 +68,7 @@
     <string name="notflix_search_backspace">Διαγραφή</string>
     <string name="notflix_search_retry">Δοκιμή ξανά</string>
     <string name="notflix_search_prompt">Αναζήτηση</string>
-    <string name="notflix_provider_title">Notflix</string>
+    <string name="notflix_provider_title">Xalflix</string>
     <string name="notflix_provider_subtitle">Προαιρετικά κλειδιά τρίτων παρόχων</string>
     <string name="notflix_provider_tmdb_title">Κλειδί API TMDB</string>
     <string name="notflix_provider_tmdb_subtitle">Χρησιμοποιείται για εικόνες και μεταδεδομένα. Αποστέλλεται μόνο στο TMDB.</string>
@@ -76,7 +76,7 @@
     <string name="notflix_provider_introdb_subtitle">Χρησιμοποιείται για δεδομένα παράλειψης intro. Αποστέλλεται μόνο σε αυτόν τον διακομιστή IntroDB.</string>
     <string name="notflix_provider_not_set">Μη ρυθμισμένο</string>
     <string name="notflix_provider_introdb_default">Δημόσια υπηρεσία</string>
-    <string name="notflix_provider_tmdb_missing">Το TMDB είναι ενεργό αλλά δεν έχει ρυθμιστεί κλειδί API. Προσθέστε το στις Ρυθμίσεις › Ενσωμάτωση › Notflix.</string>
+    <string name="notflix_provider_tmdb_missing">Το TMDB είναι ενεργό αλλά δεν έχει ρυθμιστεί κλειδί API. Προσθέστε το στις Ρυθμίσεις › Ενσωμάτωση › Xalflix.</string>
     <string name="notflix_provider_dialog_tmdb_title">Κλειδί API TMDB</string>
     <string name="notflix_provider_dialog_introdb_title">URL IntroDB</string>
     <string name="notflix_provider_dialog_subtitle">Αποθηκεύεται μόνο σε αυτή τη συσκευή.</string>
@@ -85,7 +85,7 @@
     <string name="notflix_provider_phone_subtitle">Σαρώστε το QR με το τηλέφωνο και πληκτρολογήστε τα κλειδιά με το πληκτρολόγιό του.</string>
     <string name="notflix_provider_phone_instruction">Το τηλέφωνο και η TV πρέπει να είναι στο ίδιο δίκτυο Wi-Fi. Κλείστε αυτό το παράθυρο όταν τελειώσετε.</string>
     <string name="notflix_provider_phone_error">Δεν υπάρχει δίκτυο για να ανοίξει η σελίδα του τηλεφώνου.</string>
-    <string name="notflix_keys_page_title">NOTFLIX · Κλειδιά</string>
+    <string name="notflix_keys_page_title">XALFLIX · Κλειδιά</string>
     <string name="notflix_keys_page_subtitle">Πληκτρολογήστε εδώ τα κλειδιά με το πληκτρολόγιο του τηλεφώνου. Αποθηκεύονται μόνο σε αυτή την TV. Αφήστε ένα πεδίο κενό για να διατηρήσετε το αποθηκευμένο κλειδί.</string>
     <string name="notflix_keys_page_tmdb">Κλειδί TMDB</string>
     <string name="notflix_keys_page_trakt_id">Trakt · Client ID</string>
@@ -103,7 +103,7 @@
     <string name="notflix_collection_created_account">Δημιουργήθηκε και συγχρονίστηκε με τον λογαριασμό σας.</string>
     <string name="notflix_calendar_title">Ημερολόγιο</string>
     <string name="notflix_calendar_source_trakt">Από τον λογαριασμό σας Trakt</string>
-    <string name="notflix_calendar_source_nuvio">Από τις σειρές σας στο Notflix</string>
+    <string name="notflix_calendar_source_nuvio">Από τις σειρές σας στο Xalflix</string>
     <string name="notflix_calendar_empty">Καμία κυκλοφορία των σειρών σας τις επόμενες 30 ημέρες</string>
     <string name="notflix_calendar_today">Σήμερα</string>
     <string name="notflix_calendar_tomorrow">Αύριο</string>
@@ -149,12 +149,12 @@
     <string name="notflix_category_empty">Αυτός ο φάκελος δεν έχει ακόμη τίτλους</string>
     <string name="notflix_category_error_title">Αδυναμία φόρτωσης αυτής της καρτέλας</string>
     <string name="notflix_settings_about_based_on">Βασισμένο στο NuvioTV</string>
-    <string name="notflix_settings_about_credit">Το NuvioTV διανέμεται με άδεια GNU GPL-3.0. Το Notflix προσθέτει μόνο τη δική του διεπαφή.</string>
+    <string name="notflix_settings_about_credit">Το NuvioTV διανέμεται με άδεια GNU GPL-3.0. Το Xalflix προσθέτει μόνο τη δική του διεπαφή.</string>
     <string name="notflix_ambient_type_movie">Ταινία</string>
     <string name="notflix_ambient_type_series">Σειρά</string>
     <string name="notflix_party_title">Παρακολούθηση παρέα</string>
     <string name="notflix_profile_add_title">Προσθήκη προφίλ</string>
-    <string name="notflix_profile_add_subtitle">Δημιουργήστε προφίλ για κάποιον άλλο που παρακολουθεί Notflix.</string>
+    <string name="notflix_profile_add_subtitle">Δημιουργήστε προφίλ για κάποιον άλλο που παρακολουθεί Xalflix.</string>
     <string name="notflix_profile_name_label">Όνομα</string>
     <string name="notflix_profile_kids_label">Παιδικό προφίλ</string>
     <string name="notflix_profile_kids_hint">Μόνο τίτλοι για όλες τις ηλικίες (TP). Μπορείτε να το αλλάξετε αργότερα.</string>
@@ -175,15 +175,15 @@
     <string name="notflix_avatar_category_other">Άλλα</string>
     <string name="notflix_avatar_xperience_hint">Σαρώστε με το τηλέφωνο, επιλέξτε avatar και πατήστε «Ανάθεση» στο προφίλ σας (πρέπει να συνδέσετε τον λογαριασμό Nuvio στο Xperience).</string>
     <string name="notflix_avatar_close">Κλείσιμο</string>
-    <string name="notflix_settings_updates_unavailable">Ενημερώσεις Notflix: διαθέσιμες όταν δημοσιευτεί το αποθετήριο.</string>
-    <string name="notflix_settings_privacy_body">Το Notflix δεν συλλέγει δικά του δεδομένα. Ο λογαριασμός, τα προφίλ και ο συγχρονισμός τους είναι του Nuvio.</string>
+    <string name="notflix_settings_updates_unavailable">Ενημερώσεις Xalflix: διαθέσιμες όταν δημοσιευτεί το αποθετήριο.</string>
+    <string name="notflix_settings_privacy_body">Το Xalflix δεν συλλέγει δικά του δεδομένα. Ο λογαριασμός, τα προφίλ και ο συγχρονισμός τους είναι του Nuvio.</string>
     <string name="notflix_settings_privacy_plugins">Τα πρόσθετα που εγκαθιστάτε έχουν τις δικές τους πολιτικές απορρήτου.</string>
     <string name="notflix_settings_privacy_nuvio_link">Πολιτική απορρήτου Nuvio</string>
     <string name="notflix_settings_privacy_close">Κλείσιμο</string>
-    <string name="notflix_licenses_notflix_title">Notflix — GPL-3.0</string>
-    <string name="notflix_licenses_notflix_body">Πηγαίος κώδικας Notflix, με άδεια GNU General Public License v3.0.</string>
+    <string name="notflix_licenses_notflix_title">Xalflix — GPL-3.0</string>
+    <string name="notflix_licenses_notflix_body">Πηγαίος κώδικας Xalflix, με άδεια GNU General Public License v3.0.</string>
     <string name="notflix_licenses_nuvio_title">Βασισμένο στο NuvioTV, από τη NuvioMedia — GPL-3.0</string>
-    <string name="notflix_whats_new_title">Τι νέο στο Notflix</string>
+    <string name="notflix_whats_new_title">Τι νέο στο Xalflix</string>
     <string name="notflix_whats_new_version">Έκδοση %1$s</string>
     <string name="notflix_whats_new_ack">Κατανοητό</string>
     <string name="notflix_whats_new_about_title">Τι νέο σε αυτή την έκδοση</string>
@@ -196,7 +196,7 @@
         <item>Διορθώθηκαν οι οθόνες δημιουργίας και επεξεργασίας προφίλ: τα Αποθήκευση και Ακύρωση φαίνονται πάντα.</item>
         <item>Ενημερωμένο πρόγραμμα αναπαραγωγής mpv, σύνδεση στο Premiumize με κλειδί API και πιο αξιόπιστη αναπαραγωγή.</item>
     </string-array>
-    <string name="notflix_provider_tmdb_built_in">Κλειδί Notflix</string>
+    <string name="notflix_provider_tmdb_built_in">Κλειδί Xalflix</string>
     <string name="notflix_tmdb_attribution">Αυτό το προϊόν χρησιμοποιεί το API του TMDB αλλά δεν υποστηρίζεται ούτε πιστοποιείται από το TMDB.</string>
     <string name="notflix_no_stream_addons_title">Κανένα από τα πρόσθετά σου δεν παρέχει βίντεο</string>
     <string name="notflix_show_watch_today_title">Show "Watch today" button</string>

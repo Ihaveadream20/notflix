@@ -19,7 +19,7 @@
     <string name="plex_pin_wrong">غلط PIN۔ دوبارہ کوشش کریں۔</string>
     <string name="plex_signing_in">سائن ان ہو رہا ہے…</string>
     <string name="plex_add_description">اپنے Plex اکاؤنٹ سے سائن ان کریں۔</string>
-    <string name="plex_sign_in_subtitle">plex.tv پر سائن ان کریں۔ آپ کا Plex پاس ورڈ Notflix میں کبھی درج نہیں ہوتا۔</string>
+    <string name="plex_sign_in_subtitle">plex.tv پر سائن ان کریں۔ آپ کا Plex پاس ورڈ Xalflix میں کبھی درج نہیں ہوتا۔</string>
     <string name="plex_code_starting">تیاری ہو رہی ہے…</string>
     <string name="plex_code_instructions">کسی دوسرے آلے پر %1$s کھولیں، Plex میں سائن ان کریں اور یہ کوڈ درج کریں۔</string>
     <string name="plex_code_expired">اس سائن ان کی میعاد ختم ہو گئی۔</string>

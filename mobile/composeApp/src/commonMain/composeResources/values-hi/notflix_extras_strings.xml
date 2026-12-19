@@ -24,7 +24,7 @@
     <string name="extras_quick_pick_empty">अभी कोई मिलते-जुलते शीर्षक लोड नहीं हुए हैं।</string>
     <string name="extras_send_to_tv">TV पर भेजें</string>
     <string name="extras_tv_remote_title">TV रिमोट और कीबोर्ड</string>
-    <string name="extras_tv_pair_hint">Notflix TV (खोज → QR आइकन) से TV का पता और कोड दर्ज करें</string>
+    <string name="extras_tv_pair_hint">Xalflix TV (खोज → QR आइकन) से TV का पता और कोड दर्ज करें</string>
     <string name="extras_tv_address_label">TV पता (उदा. 192.168.1.50:8097)</string>
     <string name="extras_tv_code_label">पेयरिंग कोड</string>
     <string name="extras_tv_connect">सहेजें और कनेक्ट करें</string>

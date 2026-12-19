@@ -4,7 +4,7 @@
     <string name="notflix_offline_receive">Nhận từ điện thoại</string>
     <string name="notflix_offline_new_code">Làm mới mã</string>
     <string name="notflix_offline_pairing">Nhập thủ công: %1$s · %2$s. Mã có hiệu lực trong 5 phút.</string>
-    <string name="notflix_offline_scan">Quét bằng camera điện thoại để mở Tải xuống của Notflix.</string>
+    <string name="notflix_offline_scan">Quét bằng camera điện thoại để mở Tải xuống của Xalflix.</string>
     <string name="notflix_offline_expired">Phiên đã hết hạn. Chọn Nhận từ điện thoại để kết nối lại.</string>
     <string name="notflix_offline_empty">Tải video xuống từ Nguồn hoặc gửi từ điện thoại của bạn.</string>
     <string name="notflix_offline_profile">Tính năng tải xuống không khả dụng trên hồ sơ này.</string>

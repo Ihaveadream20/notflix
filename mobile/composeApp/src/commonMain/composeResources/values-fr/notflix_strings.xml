@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Notflix mobile translations. -->
+    <!-- Xalflix mobile translations. -->
     <string name="notflix_nav_home">Accueil</string>
     <string name="notflix_nav_search">Rechercher</string>
-    <string name="notflix_nav_my">Mon Notflix</string>
+    <string name="notflix_nav_my">Mon Xalflix</string>
     <string name="notflix_nav_settings">Paramètres</string>
     <string name="notflix_appearance_section">Apparence</string>
-    <string name="notflix_appearance_notflix">Notflix</string>
+    <string name="notflix_appearance_notflix">Xalflix</string>
     <string name="notflix_appearance_nuvio">Nuvio</string>
-    <string name="notflix_appearance_description">Notflix est l&apos;apparence par défaut. Avec Nuvio, l&apos;appli ressemble exactement à Nuvio Mobile.</string>
+    <string name="notflix_appearance_description">Xalflix est l&apos;apparence par défaut. Avec Nuvio, l&apos;appli ressemble exactement à Nuvio Mobile.</string>
     <string name="notflix_appearance_active">Active : %1$s</string>
     <string name="notflix_home_series">Séries</string>
     <string name="notflix_home_movies">Films</string>
@@ -160,7 +160,7 @@
     <string name="notflix_tv_trakt_error_failed_start_code">Impossible de démarrer l’authentification Trakt (%1$d)</string>
     <string name="notflix_tv_trakt_error_token_polling_failed_code">Échec de l’interrogation du jeton (%1$d)</string>
     <string name="notflix_tv_airing_this_week">Diffusé cette semaine</string>
-    <string name="notflix_tv_home_collection_title">Accueil Notflix</string>
+    <string name="notflix_tv_home_collection_title">Accueil Xalflix</string>
     <string name="notflix_tv_home_folder_popular_movies">Films populaires</string>
     <string name="notflix_tv_home_folder_popular_series">Séries populaires</string>
     <string name="notflix_tv_home_folder_animated_movies">Films animés</string>
@@ -197,7 +197,7 @@
     <string name="notflix_tv_wikipedia_help">Uniquement ce profil et cet appareil. Ouvrir une fiche éligible interroge Wikidata et Wikipedia avec son identifiant public et le titre de l’article. Désactivez pour arrêter ces requêtes externes.</string>
     <string name="notflix_tv_calendar_title">Calendrier</string>
     <string name="notflix_tv_calendar_source_trakt">Depuis votre compte Trakt</string>
-    <string name="notflix_tv_calendar_source_nuvio">Depuis vos séries Notflix</string>
+    <string name="notflix_tv_calendar_source_nuvio">Depuis vos séries Xalflix</string>
     <string name="notflix_tv_calendar_empty">Aucune sortie de vos séries dans les 30 prochains jours</string>
     <string name="notflix_tv_calendar_today">Aujourd’hui</string>
     <string name="notflix_tv_calendar_tomorrow">Demain</string>

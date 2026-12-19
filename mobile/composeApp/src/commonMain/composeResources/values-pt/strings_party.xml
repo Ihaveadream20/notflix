@@ -5,13 +5,13 @@
     <string name="party_title">Ver em grupo</string>
     <string name="party_start_description">Convida os teus amigos. Cada um reproduz a partir das suas próprias fontes e todos ficam sincronizados.</string>
     <string name="party_start_action">Iniciar sessão de grupo</string>
-    <string name="party_sign_in_required">Inicia sessão na tua conta Notflix para ver em grupo.</string>
+    <string name="party_sign_in_required">Inicia sessão na tua conta Xalflix para ver em grupo.</string>
     <string name="party_unavailable">Ver em grupo não está disponível neste momento.</string>
     <string name="party_experimental">Ver em grupo é experimental e pode não funcionar como esperado.</string>
     <string name="party_code_label">Código do grupo</string>
     <string name="party_copy_invite">Copiar convite</string>
     <string name="party_invite_copied">Convite copiado</string>
-    <string name="party_invite_message">Junta-te ao meu grupo no Notflix com o código %1$s\n%2$s</string>
+    <string name="party_invite_message">Junta-te ao meu grupo no Xalflix com o código %1$s\n%2$s</string>
     <string name="party_seats">%1$d de %2$d lugares</string>
     <string name="party_host">Anfitrião</string>
     <string name="party_you">Tu</string>

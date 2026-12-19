@@ -4,16 +4,16 @@
     <string name="notflix_appearance_active">செயலில்: %1$s</string>
     <string name="notflix_save_failed">மாற்றத்தைச் சேமிக்க முடியவில்லை</string>
     <string name="notflix_home_motion_title">முகப்புத் திரை இயக்கம்</string>
-    <string name="notflix_home_motion_help">Notflix முகப்புத் திரைக்கு மட்டும். குறைக்கப்பட்டது அட்டைகளின் பெரிதாக்கம் மற்றும் அனிமேஷனை நீக்குகிறது; விரிவாக்கப்பட்ட தகவலும் கவனமும் கிடைக்கும்.</string>
+    <string name="notflix_home_motion_help">Xalflix முகப்புத் திரைக்கு மட்டும். குறைக்கப்பட்டது அட்டைகளின் பெரிதாக்கம் மற்றும் அனிமேஷனை நீக்குகிறது; விரிவாக்கப்பட்ட தகவலும் கவனமும் கிடைக்கும்.</string>
     <string name="notflix_home_motion_normal">இயல்பு</string>
     <string name="notflix_home_motion_reduced">குறைக்கப்பட்டது</string>
     <string name="notflix_card_open_title">அட்டை திறப்பு</string>
-    <string name="notflix_card_open_help">அட்டை திறக்கும் முன் தலைப்பு எவ்வளவு நேரம் கவனத்தில் இருக்க வேண்டும். Notflix முகப்புக்கு மட்டும்.</string>
+    <string name="notflix_card_open_help">அட்டை திறக்கும் முன் தலைப்பு எவ்வளவு நேரம் கவனத்தில் இருக்க வேண்டும். Xalflix முகப்புக்கு மட்டும்.</string>
     <string name="notflix_card_open_instant">உடனடி</string>
     <string name="notflix_card_open_normal">இயல்பு</string>
     <string name="notflix_card_open_slow">மெதுவாக</string>
     <string name="notflix_card_size_title">அட்டை அளவு</string>
-    <string name="notflix_card_size_help">Notflix முகப்பில் மட்டும் பொருந்தும். போஸ்டர்கள் மற்றும் «பார்ப்பதைத் தொடரவும்» அளவை மாற்றுகிறது; அட்டை விவரங்கள் படிக்கக்கூடியதாக இருக்கும்.</string>
+    <string name="notflix_card_size_help">Xalflix முகப்பில் மட்டும் பொருந்தும். போஸ்டர்கள் மற்றும் «பார்ப்பதைத் தொடரவும்» அளவை மாற்றுகிறது; அட்டை விவரங்கள் படிக்கக்கூடியதாக இருக்கும்.</string>
     <string name="notflix_card_size_small">சிறியது</string>
     <string name="notflix_card_size_medium">நடுத்தரம்</string>
     <string name="notflix_card_size_large">பெரியது</string>
@@ -68,7 +68,7 @@
     <string name="notflix_search_backspace">நீக்கு</string>
     <string name="notflix_search_retry">மீண்டும் முயற்சி</string>
     <string name="notflix_search_prompt">தேடு</string>
-    <string name="notflix_provider_title">Notflix</string>
+    <string name="notflix_provider_title">Xalflix</string>
     <string name="notflix_provider_subtitle">மூன்றாம் தரப்பு வழங்குநர் விருப்ப விசைகள்</string>
     <string name="notflix_provider_tmdb_title">TMDB API விசை</string>
     <string name="notflix_provider_tmdb_subtitle">படங்கள் மற்றும் மெட்டாடேட்டாவுக்கு. TMDBக்கு மட்டும் அனுப்பப்படும்.</string>
@@ -76,7 +76,7 @@
     <string name="notflix_provider_introdb_subtitle">முன்னுரை தவிர்ப்புத் தரவுக்கு. அந்த IntroDB சேவையகத்திற்கு மட்டும் அனுப்பப்படும்.</string>
     <string name="notflix_provider_not_set">அமைக்கப்படவில்லை</string>
     <string name="notflix_provider_introdb_default">பொதுச் சேவை</string>
-    <string name="notflix_provider_tmdb_missing">TMDB இயக்கத்தில் உள்ளது ஆனால் API விசை இல்லை. அமைப்புகள் › ஒருங்கிணைப்பு › Notflix இல் சேர்க்கவும்.</string>
+    <string name="notflix_provider_tmdb_missing">TMDB இயக்கத்தில் உள்ளது ஆனால் API விசை இல்லை. அமைப்புகள் › ஒருங்கிணைப்பு › Xalflix இல் சேர்க்கவும்.</string>
     <string name="notflix_provider_dialog_tmdb_title">TMDB API விசை</string>
     <string name="notflix_provider_dialog_introdb_title">IntroDB URL</string>
     <string name="notflix_provider_dialog_subtitle">இந்தச் சாதனத்தில் மட்டும் சேமிக்கப்படும்.</string>
@@ -85,7 +85,7 @@
     <string name="notflix_provider_phone_subtitle">தொலைபேசியில் QR ஸ்கேன் செய்து அதன் விசைப்பலகையில் விசைகளைத் தட்டச்சு செய்யவும்.</string>
     <string name="notflix_provider_phone_instruction">தொலைபேசியும் TVயும் ஒரே Wi-Fi வலையமைப்பில் இருக்க வேண்டும். முடிந்ததும் இந்தச் சாளரத்தை மூடவும்.</string>
     <string name="notflix_provider_phone_error">தொலைபேசிப் பக்கத்தைத் திறக்க வலையமைப்பு இல்லை.</string>
-    <string name="notflix_keys_page_title">NOTFLIX · விசைகள்</string>
+    <string name="notflix_keys_page_title">XALFLIX · விசைகள்</string>
     <string name="notflix_keys_page_subtitle">இங்கே தொலைபேசி விசைப்பலகையில் விசைகளைத் தட்டச்சு செய்யவும். அவை இந்த TVயில் மட்டும் சேமிக்கப்படும். சேமித்த விசையை வைத்திருக்க புலத்தை காலியாக விடவும்.</string>
     <string name="notflix_keys_page_tmdb">TMDB விசை</string>
     <string name="notflix_keys_page_trakt_id">Trakt · Client ID</string>
@@ -103,7 +103,7 @@
     <string name="notflix_collection_created_account">உருவாக்கப்பட்டு உங்கள் கணக்குடன் ஒத்திசைக்கப்பட்டது.</string>
     <string name="notflix_calendar_title">நாட்காட்டி</string>
     <string name="notflix_calendar_source_trakt">உங்கள் Trakt கணக்கிலிருந்து</string>
-    <string name="notflix_calendar_source_nuvio">உங்கள் Notflix தொடர்களிலிருந்து</string>
+    <string name="notflix_calendar_source_nuvio">உங்கள் Xalflix தொடர்களிலிருந்து</string>
     <string name="notflix_calendar_empty">அடுத்த 30 நாட்களில் உங்கள் தொடர்களின் வெளியீடுகள் இல்லை</string>
     <string name="notflix_calendar_today">இன்று</string>
     <string name="notflix_calendar_tomorrow">நாளை</string>
@@ -149,12 +149,12 @@
     <string name="notflix_category_empty">இந்தக் கோப்பகத்தில் இன்னும் தலைப்புகள் இல்லை</string>
     <string name="notflix_category_error_title">இந்தத் தாவலை ஏற்ற முடியவில்லை</string>
     <string name="notflix_settings_about_based_on">NuvioTV அடிப்படையில்</string>
-    <string name="notflix_settings_about_credit">NuvioTV GNU GPL-3.0 உரிமத்தின் கீழ் வழங்கப்படுகிறது. Notflix தனது இடைமுகத்தை மட்டும் சேர்க்கிறது.</string>
+    <string name="notflix_settings_about_credit">NuvioTV GNU GPL-3.0 உரிமத்தின் கீழ் வழங்கப்படுகிறது. Xalflix தனது இடைமுகத்தை மட்டும் சேர்க்கிறது.</string>
     <string name="notflix_ambient_type_movie">திரைப்படம்</string>
     <string name="notflix_ambient_type_series">தொடர்</string>
     <string name="notflix_party_title">ஒன்றாகப் பார்</string>
     <string name="notflix_profile_add_title">சுயவிவரத்தைச் சேர்</string>
-    <string name="notflix_profile_add_subtitle">Notflix பார்க்கும் மற்றொருவருக்கு சுயவிவரத்தை உருவாக்கவும்.</string>
+    <string name="notflix_profile_add_subtitle">Xalflix பார்க்கும் மற்றொருவருக்கு சுயவிவரத்தை உருவாக்கவும்.</string>
     <string name="notflix_profile_name_label">பெயர்</string>
     <string name="notflix_profile_kids_label">குழந்தைகள் சுயவிவரம்</string>
     <string name="notflix_profile_kids_hint">எல்லா வயதினருக்கும் ஏற்ற தலைப்புகள் மட்டும் (TP). பின்னர் மாற்றலாம்.</string>
@@ -175,15 +175,15 @@
     <string name="notflix_avatar_category_other">மற்றவை</string>
     <string name="notflix_avatar_xperience_hint">தொலைபேசியில் ஸ்கேன் செய்து, அவதாரைத் தேர்ந்தெடுத்து, உங்கள் சுயவிவரத்தில் ஒதுக்கு என்பதை அழுத்தவும் (Xperience இல் உங்கள் Nuvio கணக்கை இணைக்க வேண்டும்).</string>
     <string name="notflix_avatar_close">மூடு</string>
-    <string name="notflix_settings_updates_unavailable">Notflix புதுப்பிப்புகள்: களஞ்சியம் வெளியிடப்பட்ட பிறகு கிடைக்கும்.</string>
-    <string name="notflix_settings_privacy_body">Notflix தனது சொந்தத் தரவைச் சேகரிக்காது. கணக்கு, சுயவிவரங்கள் மற்றும் அவற்றின் ஒத்திசைவு Nuvioவுக்குச் சொந்தம்.</string>
+    <string name="notflix_settings_updates_unavailable">Xalflix புதுப்பிப்புகள்: களஞ்சியம் வெளியிடப்பட்ட பிறகு கிடைக்கும்.</string>
+    <string name="notflix_settings_privacy_body">Xalflix தனது சொந்தத் தரவைச் சேகரிக்காது. கணக்கு, சுயவிவரங்கள் மற்றும் அவற்றின் ஒத்திசைவு Nuvioவுக்குச் சொந்தம்.</string>
     <string name="notflix_settings_privacy_plugins">நீங்கள் நிறுவும் துணைநிரல்களுக்கு அவற்றின் சொந்த தனியுரிமைக் கொள்கைகள் உள்ளன.</string>
     <string name="notflix_settings_privacy_nuvio_link">Nuvio தனியுரிமைக் கொள்கை</string>
     <string name="notflix_settings_privacy_close">மூடு</string>
-    <string name="notflix_licenses_notflix_title">Notflix — GPL-3.0</string>
-    <string name="notflix_licenses_notflix_body">Notflix மூலக் குறியீடு, GNU General Public License v3.0 கீழ் உரிமம்.</string>
+    <string name="notflix_licenses_notflix_title">Xalflix — GPL-3.0</string>
+    <string name="notflix_licenses_notflix_body">Xalflix மூலக் குறியீடு, GNU General Public License v3.0 கீழ் உரிமம்.</string>
     <string name="notflix_licenses_nuvio_title">NuvioMedia வின் NuvioTV அடிப்படையில் — GPL-3.0</string>
-    <string name="notflix_whats_new_title">Notflix இல் புதியவை</string>
+    <string name="notflix_whats_new_title">Xalflix இல் புதியவை</string>
     <string name="notflix_whats_new_version">பதிப்பு %1$s</string>
     <string name="notflix_whats_new_ack">புரிந்தது</string>
     <string name="notflix_whats_new_about_title">இந்தப் பதிப்பில் புதியவை</string>
@@ -196,7 +196,7 @@
         <item>சுயவிவரம் உருவாக்கும், திருத்தும் திரைகள் சரிசெய்யப்பட்டன: சேமி, ரத்துசெய் எப்போதும் தெரியும்.</item>
         <item>புதுப்பிக்கப்பட்ட mpv பிளேயர், API விசையுடன் Premiumize உள்நுழைவு, மேலும் நம்பகமான இயக்கம்.</item>
     </string-array>
-    <string name="notflix_provider_tmdb_built_in">Notflix விசை</string>
+    <string name="notflix_provider_tmdb_built_in">Xalflix விசை</string>
     <string name="notflix_tmdb_attribution">இந்தத் தயாரிப்பு TMDB API-ஐப் பயன்படுத்துகிறது, ஆனால் TMDB ஆல் அங்கீகரிக்கப்படவில்லை அல்லது சான்றளிக்கப்படவில்லை.</string>
     <string name="notflix_no_stream_addons_title">உங்கள் எந்த துணை நிரலும் வீடியோக்களை வழங்கவில்லை</string>
     <string name="notflix_show_watch_today_title">Show "Watch today" button</string>

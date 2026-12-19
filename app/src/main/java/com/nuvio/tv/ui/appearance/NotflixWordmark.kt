@@ -10,7 +10,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.Dp
 import com.nuvio.tv.R
 
-/** Notflix wordmark (upright letters, mirrored N). Announced as "NOTFLIX" to accessibility services. */
+/** Notflix wordmark (upright letters, mirrored N). Announced as "XALFLIX" to accessibility services. */
 @Composable
 fun NotflixWordmark(height: Dp, modifier: Modifier = Modifier, tint: androidx.compose.ui.graphics.Color? = null) {
     Image(

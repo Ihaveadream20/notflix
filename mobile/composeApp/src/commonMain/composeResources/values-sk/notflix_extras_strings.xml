@@ -24,7 +24,7 @@
     <string name="extras_quick_pick_empty">Zatiaľ nie sú načítané žiadne vhodné tituly.</string>
     <string name="extras_send_to_tv">Poslať do TV</string>
     <string name="extras_tv_remote_title">TV ovládač a klávesnica</string>
-    <string name="extras_tv_pair_hint">Zadajte adresu a kód z Notflix TV (Hľadať → ikona QR)</string>
+    <string name="extras_tv_pair_hint">Zadajte adresu a kód z Xalflix TV (Hľadať → ikona QR)</string>
     <string name="extras_tv_address_label">Adresa TV (napr. 192.168.1.50:8097)</string>
     <string name="extras_tv_code_label">Párovací kód</string>
     <string name="extras_tv_connect">Uložiť a pripojiť</string>

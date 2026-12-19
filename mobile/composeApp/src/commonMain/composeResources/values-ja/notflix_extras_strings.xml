@@ -24,7 +24,7 @@
     <string name="extras_quick_pick_empty">条件に合う作品がまだ読み込まれていません。</string>
     <string name="extras_send_to_tv">TVに送信</string>
     <string name="extras_tv_remote_title">TVリモコン＆キーボード</string>
-    <string name="extras_tv_pair_hint">Notflix TV（検索 → QRアイコン）のアドレスとコードを入力</string>
+    <string name="extras_tv_pair_hint">Xalflix TV（検索 → QRアイコン）のアドレスとコードを入力</string>
     <string name="extras_tv_address_label">TVアドレス（例: 192.168.1.50:8097）</string>
     <string name="extras_tv_code_label">ペアリングコード</string>
     <string name="extras_tv_connect">保存して接続</string>

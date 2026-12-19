@@ -83,7 +83,7 @@ internal fun NotflixIntroOverlay(
             is IntroPhase.Running -> "running"
             is IntroPhase.Finished -> "finished reason=${(phase as IntroPhase.Finished).reason}"
         }
-        Log.d("NotflixIntro", label)
+        Log.d("XalflixIntro", label)
     }
     // Bound the official-splash wait separately. The mounted overlay gets at most
     // five seconds including decoder preparation; official fade must not truncate the asset.

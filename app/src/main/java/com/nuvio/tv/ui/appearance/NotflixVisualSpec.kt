@@ -12,10 +12,10 @@ import com.nuvio.tv.ui.theme.InterFamily
 /** Notflix native presentation tokens; no web runtime. */
 object NotflixVisualSpec {
     // Actual rendered values for clock-controlled tests; no visible debug UI.
-    val RenderedCardScale = SemanticsPropertyKey<Float>("NotflixRenderedCardScale")
-    val RenderedCardWidthDp = SemanticsPropertyKey<Float>("NotflixRenderedCardWidthDp")
+    val RenderedCardScale = SemanticsPropertyKey<Float>("XalflixRenderedCardScale")
+    val RenderedCardWidthDp = SemanticsPropertyKey<Float>("XalflixRenderedCardWidthDp")
     /** M50: a settings row is drawing the inverted (white fill, black text) focus state. */
-    val InvertedRowFocus = SemanticsPropertyKey<Boolean>("NotflixInvertedRowFocus")
+    val InvertedRowFocus = SemanticsPropertyKey<Boolean>("XalflixInvertedRowFocus")
     /** The theme colour the user picked (red by default); see [NotflixAccent]. */
     val Accent: Color get() = NotflixAccent.color
     val Background: Color get() = NotflixAccent.background

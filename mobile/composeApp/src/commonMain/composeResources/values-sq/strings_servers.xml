@@ -23,7 +23,7 @@
     <string name="plex_pin_wrong">PIN i gabuar. Provo përsëri.</string>
     <string name="plex_signing_in">Po hyhet…</string>
     <string name="plex_add_description">Hyr me llogarinë tënde Plex.</string>
-    <string name="plex_sign_in_subtitle">Hyr te plex.tv. Fjalëkalimi i Plex nuk futet kurrë në Notflix.</string>
+    <string name="plex_sign_in_subtitle">Hyr te plex.tv. Fjalëkalimi i Plex nuk futet kurrë në Xalflix.</string>
     <string name="plex_code_starting">Po përgatitet…</string>
     <string name="plex_code_instructions">Në një pajisje tjetër, hap %1$s, hyr në Plex dhe fut këtë kod.</string>
     <string name="plex_code_expired">Kjo hyrje ka skaduar.</string>

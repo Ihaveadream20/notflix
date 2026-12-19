@@ -78,7 +78,7 @@
     <string name="plex_pin_wrong">קוד PIN שגוי. נסו שוב.</string>
     <string name="plex_signing_in">מתחבר…</string>
     <string name="plex_add_description">התחברו עם חשבון ה-Plex שלכם.</string>
-    <string name="plex_sign_in_subtitle">התחברו ב-plex.tv. הסיסמה של Plex אף פעם לא מוקלדת ב-Notflix.</string>
+    <string name="plex_sign_in_subtitle">התחברו ב-plex.tv. הסיסמה של Plex אף פעם לא מוקלדת ב-Xalflix.</string>
     <string name="plex_code_starting">מתכונן…</string>
     <string name="plex_code_instructions">במכשיר אחר, פתחו את %1$s, התחברו ל-Plex והזינו את הקוד הזה.</string>
     <string name="plex_code_expired">תוקף ההתחברות הזו פג.</string>

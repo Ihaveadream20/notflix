@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">NotFlix</string>
+    <string name="app_name">Xalflix</string>
     <string name="type_movie">Filmas</string>
     <string name="type_series">Serialas</string>
     <string name="type_unknown">Nežinoma</string>
@@ -213,12 +213,12 @@
 
     <!-- SupportersContributorsScreen -->
     <string name="supporters_contributors_title">Rėmėjai ir pagalbininkai</string>
-    <string name="supporters_contributors_subtitle">Žmonės, palaikantys „Notflix“, ir pagalbininkai, kuriantys ją televizijai ir mobiliesiems įrenginiams.</string>
+    <string name="supporters_contributors_subtitle">Žmonės, palaikantys „Xalflix“, ir pagalbininkai, kuriantys ją televizijai ir mobiliesiems įrenginiams.</string>
     <string name="supporters_contributors_supporters_copy">Rėmėjai ir aukotojai padeda projektui judėti į priekį, finansuoja infrastruktūrą ir suteikia vietos ambicingoms funkcijoms.</string>
-    <string name="supporters_contributors_donate_copy">„Notflix“ išliks nemokama ir atviro kodo sistema. Jei norite paremti projektą, galite padėti padengti laiką ir infrastruktūrą už jo.</string>
-    <string name="supporters_contributors_donate_button">Paaukoti „Notflix“</string>
+    <string name="supporters_contributors_donate_copy">„Xalflix“ išliks nemokama ir atviro kodo sistema. Jei norite paremti projektą, galite padėti padengti laiką ir infrastruktūrą už jo.</string>
+    <string name="supporters_contributors_donate_button">Paaukoti „Xalflix“</string>
     <string name="supporters_contributors_qr_title">Skenuoti, kad paaukotumėte</string>
-    <string name="supporters_contributors_qr_subtitle">Atidarykite nuorodą telefone ir paremkite „Notflix“.</string>
+    <string name="supporters_contributors_qr_subtitle">Atidarykite nuorodą telefone ir paremkite „Xalflix“.</string>
     <string name="supporters_contributors_qr_hint">Nukreipkite kamerą į QR kodą arba naudokite žemiau esantį mygtuką.</string>
     <string name="supporters_contributors_back_button">Grįžti į informaciją</string>
     <string name="supporters_tab">Rėmėjai</string>
@@ -531,11 +531,11 @@
     <string name="trakt_watch_progress_title">Žiūrėjimo pažanga</string>
     <string name="trakt_watch_progress_subtitle">Pasirinkite, kuris pažangos šaltinis valdys atkūrimo tęsimą ir „Tęsti žiūrėjimą“</string>
     <string name="trakt_watch_progress_dialog_title">Žiūrėjimo pažanga</string>
-    <string name="trakt_watch_progress_dialog_subtitle">Pasirinkite, ar tęsimui ir „Tęsti žiūrėjimą“ naudoti „Trakt“, ar „Notflix Sync“. „Trakt“ peržiūrų registravimas (scrobbling) vis tiek išliks aktyvus.</string>
+    <string name="trakt_watch_progress_dialog_subtitle">Pasirinkite, ar tęsimui ir „Tęsti žiūrėjimą“ naudoti „Trakt“, ar „Xalflix Sync“. „Trakt“ peržiūrų registravimas (scrobbling) vis tiek išliks aktyvus.</string>
     <string name="trakt_watch_progress_source_trakt">Trakt</string>
-    <string name="trakt_watch_progress_source_nuvio">Notflix Sync</string>
+    <string name="trakt_watch_progress_source_nuvio">Xalflix Sync</string>
     <string name="trakt_watch_progress_trakt_selected">Žiūrėjimo pažangos šaltinis nustatytas į „Trakt“</string>
-    <string name="trakt_watch_progress_nuvio_selected">Žiūrėjimo pažangos šaltinis nustatytas į „Notflix Sync“</string>
+    <string name="trakt_watch_progress_nuvio_selected">Žiūrėjimo pažangos šaltinis nustatytas į „Xalflix Sync“</string>
     <string name="trakt_continue_watching_window">„Tęsti žiūrėjimą“ langas</string>
     <string name="trakt_continue_watching_subtitle">„Trakt“ istorija, naudojama „Tęsti žiūrėjimą“ skilčiai</string>
     <string name="trakt_unaired_next_up">Neišleistos „Kitas“ serijos</string>
@@ -551,7 +551,7 @@
     <string name="trakt_stat_watched_hours">Žiūrėta valandų</string>
     <string name="trakt_disconnect">Atsijungti</string>
     <string name="trakt_disconnect_title">Atsijungti nuo „Trakt“?</string>
-    <string name="trakt_disconnect_subtitle">Tai atsies jūsų „Trakt“ paskyrą nuo „Notflix“.</string>
+    <string name="trakt_disconnect_subtitle">Tai atsies jūsų „Trakt“ paskyrą nuo „Xalflix“.</string>
     <string name="trakt_login">Prisijungti</string>
     <string name="trakt_retry">Bandyti dar kartą</string>
     <string name="trakt_back">Atgal</string>
@@ -827,10 +827,10 @@ Klaida: Bandomoji simuliuojama klaida — tai nėra tikras gedimas. Šaltinis gr
 
     <!-- AccountSettingsContent -->
     <string name="account_loading">Įkeliama…</string>
-    <string name="account_sync_description">Jūsų paskyra sinchronizuojama per „Notflix Sync“.</string>
+    <string name="account_sync_description">Jūsų paskyra sinchronizuojama per „Xalflix Sync“.</string>
     <string name="account_sync_restart_note">Pakeitimų įsigaliojimui gali reikėti paleisti programą iš naujo.</string>
     <string name="account_signin_qr_title">Prisijungti</string>
-    <string name="account_signin_qr_subtitle">„Notflix“ naudoja „Supabase“ sinchronizavimui</string>
+    <string name="account_signin_qr_subtitle">„Xalflix“ naudoja „Supabase“ sinchronizavimui</string>
     <string name="account_signed_in_label">Prisijungta kaip</string>
     <string name="account_total_label">Iš viso</string>
     <string name="account_loading_sync">Sinchronizuojama…</string>
@@ -924,7 +924,7 @@ Klaida: Bandomoji simuliuojama klaida — tai nėra tikras gedimas. Šaltinis gr
     <string name="catalog_see_all_empty_subtitle">Šiame kataloge turinio nerasta</string>
 
     <!-- LayoutSelectionScreen -->
-    <string name="layout_selection_welcome">Sveiki atvykę į Notflix</string>
+    <string name="layout_selection_welcome">Sveiki atvykę į Xalflix</string>
     <string name="layout_selection_subtitle">Pasirinkite, kaip norite matyti pradinį ekraną</string>
     <string name="layout_selection_continue">Tęsti</string>
 
@@ -936,7 +936,7 @@ Klaida: Bandomoji simuliuojama klaida — tai nėra tikras gedimas. Šaltinis gr
     <string name="update_unknown_sources">Leisti diegti iš nežinomų šaltinių</string>
     <!-- AccountScreen -->
     <string name="account_title">Paskyra</string>
-    <string name="account_sign_in_description">Prisijunkite, kad sinchronizuotumėte biblioteką, pažangą ir priedus tarp įrenginių. Biblioteka sinchronizuojama per „Notflix Sync“, kai „Trakt“ neprijungta.</string>
+    <string name="account_sign_in_description">Prisijunkite, kad sinchronizuotumėte biblioteką, pažangą ir priedus tarp įrenginių. Biblioteka sinchronizuojama per „Xalflix Sync“, kai „Trakt“ neprijungta.</string>
     <string name="account_sync_code_title">Sinchronizavimo kodas</string>
     <string name="account_sync_code_description">Susiekite savo įrenginius naudodami kodą</string>
     <string name="account_linked_devices">Susieti įrenginiai (%1$d)</string>
@@ -1038,7 +1038,7 @@ Klaida: Bandomoji simuliuojama klaida — tai nėra tikras gedimas. Šaltinis gr
     <string name="notflix_wikipedia_fetched">Gauta: %1$s (UTC)</string>
     <string name="notflix_wikipedia_changes">Atrinktos pastraipos ir ištisi sakiniai; nuorodos ir netekstiniai elementai pašalinti. Tai ne Rotten Tomatoes konsensusas ir ne AI santrauka. Be automatinio vertimo.</string>
     <string name="notflix_wikipedia_close">Uždaryti</string>
-    <string name="notflix_home_collection_title">Notflix pagrindinis</string>
+    <string name="notflix_home_collection_title">Xalflix pagrindinis</string>
     <string name="notflix_home_folder_popular_movies">Populiarūs filmai</string>
     <string name="notflix_home_folder_popular_series">Populiarios serijos</string>
     <string name="notflix_home_folder_animated_movies">Animaciniai filmai</string>
@@ -1074,7 +1074,7 @@ Klaida: Bandomoji simuliuojama klaida — tai nėra tikras gedimas. Šaltinis gr
     <string name="notflix_billboard_play_description">Leisti %1$s</string>
     <string name="notflix_billboard_info_description">Daugiau informacijos: %1$s</string>
     <string name="notflix_billboard_select">Pasirinkti pavadinimą %1$d iš %2$d</string>
-    <string name="playback_unavailable_message">Nė vienas šaltinių priedas negali paleisti šio įrašo. Įdiekite jį Nustatymai › Priedai (gidai: r/NotflixTV).</string>
+    <string name="playback_unavailable_message">Nė vienas šaltinių priedas negali paleisti šio įrašo. Įdiekite jį Nustatymai › Priedai (gidai: r/XalflixTV).</string>
     <string name="settings_p2p_cache_memory_only">Tik atmintis</string>
     <string name="settings_p2p_cache_memory_only_description">Torrento duomenys lieka RAM ir niekada neįrašomi į saugyklą. Atsukus atgal, jie atsisiunčiami iš naujo.</string>
     <string name="subtitle_style_customize_ass">Tinkinti ASS/SSA stilių</string>
@@ -1088,7 +1088,7 @@ Klaida: Bandomoji simuliuojama klaida — tai nėra tikras gedimas. Šaltinis gr
     <string name="notflix_direct_play_title">Reproducción directa (Solo Play)</string>
     <string name="notflix_direct_play_sub">Empieza a reproducir al instante al elegir un título. Mantén pulsado para abrir la ficha.</string>
     <string name="addon_tracking_consent_title">Sekimo priedas</string>
-    <string name="addon_tracking_consent_body">%1$s yra sekimo priedas. Notflix jam siųs jūsų veiklą: ką paleidžiate, pristabdote ir sustabdote kartu su atkūrimo vieta, ką pridedate į biblioteką ar iš jos šalinate ir ką pažymite kaip žiūrėtą ar nežiūrėtą. Šie duomenys palieka Notflix ir juos tvarko priedo kūrėjas bei paslauga, prie kurios jis jungiasi.</string>
+    <string name="addon_tracking_consent_body">%1$s yra sekimo priedas. Xalflix jam siųs jūsų veiklą: ką paleidžiate, pristabdote ir sustabdote kartu su atkūrimo vieta, ką pridedate į biblioteką ar iš jos šalinate ir ką pažymite kaip žiūrėtą ar nežiūrėtą. Šie duomenys palieka Xalflix ir juos tvarko priedo kūrėjas bei paslauga, prie kurios jis jungiasi.</string>
     <string name="addon_tracking_consent_checkbox">Sutinku dalytis savo veikla ir biblioteka su šiuo priedu</string>
     <string name="addon_tracking_consent_checked">Pažymėta</string>
     <string name="addon_tracking_consent_unchecked">Nepažymėta</string>

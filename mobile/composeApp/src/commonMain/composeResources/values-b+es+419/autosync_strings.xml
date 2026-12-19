@@ -2,7 +2,7 @@
 <resources>
     <string name="settings_playback_subtitle_auto_sync_description">Ajusta el subtítulo del addon seleccionado al tiempo de los subtítulos integrados en el video.</string>
     <string name="settings_playback_auto_sync_tolerance_off">Desactivado</string>
-    <!-- Notflix: Spanish base fallback for es-419 -->
+    <!-- Xalflix: Spanish base fallback for es-419 -->
     <string name="settings_playback_subtitle_auto_sync">Sincronizar subtítulos automáticamente</string>
     <string name="settings_playback_auto_sync_mode_aggressive">Búsqueda de sincronización automática: exhaustiva</string>
     <string name="settings_playback_auto_sync_mode_aggressive_description">Compara otros subtítulos y pistas integradas para encontrar una coincidencia más precisa antes de sincronizar. Solo aplica coincidencias fiables.</string>

@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">NotFlix</string>
+    <string name="app_name">Xalflix</string>
     <string name="type_movie">Film</string>
     <string name="type_series">Serial</string>
 
@@ -431,7 +431,7 @@
     <string name="trakt_stat_watched_hours">Ore vizionate</string>
     <string name="trakt_disconnect">Deconectare</string>
     <string name="trakt_disconnect_title">Deconectare Trakt?</string>
-    <string name="trakt_disconnect_subtitle">Aceasta va deconecta contul tău Trakt de Notflix.</string>
+    <string name="trakt_disconnect_subtitle">Aceasta va deconecta contul tău Trakt de Xalflix.</string>
     <string name="trakt_login">Autentificare</string>
     <string name="trakt_retry">Reîncercare</string>
     <string name="trakt_back">Înapoi</string>
@@ -758,7 +758,7 @@
     <string name="catalog_see_all_empty_subtitle">Încearcă un catalog diferit sau revino mai târziu</string>
 
     <!-- LayoutSelectionScreen -->
-    <string name="layout_selection_welcome">Bine ai venit la Notflix</string>
+    <string name="layout_selection_welcome">Bine ai venit la Xalflix</string>
     <string name="layout_selection_subtitle">Alege aspectul ecranului de pornire</string>
     <string name="layout_selection_continue">Continuă</string>
 
@@ -866,7 +866,7 @@
     <string name="notflix_wikipedia_fetched">Preluat: %1$s (UTC)</string>
     <string name="notflix_wikipedia_changes">Paragrafe selectate și propoziții complete; referințele și elementele non-text au fost eliminate. Nu este un consens Rotten Tomatoes și nici un rezumat AI. Fără traducere automată.</string>
     <string name="notflix_wikipedia_close">Închide</string>
-    <string name="notflix_home_collection_title">Acasă Notflix</string>
+    <string name="notflix_home_collection_title">Acasă Xalflix</string>
     <string name="notflix_home_folder_popular_movies">Filme populare</string>
     <string name="notflix_home_folder_popular_series">Seriale populare</string>
     <string name="notflix_home_folder_animated_movies">Filme animate</string>
@@ -902,7 +902,7 @@
     <string name="notflix_billboard_play_description">Redă %1$s</string>
     <string name="notflix_billboard_info_description">Mai multe informații: %1$s</string>
     <string name="notflix_billboard_select">Selectează titlul %1$d din %2$d</string>
-    <string name="playback_unavailable_message">Nicio extensie de surse nu poate reda acest titlu. Instalează una în Setări › Extensii (ghiduri pe r/NotflixTV).</string>
+    <string name="playback_unavailable_message">Nicio extensie de surse nu poate reda acest titlu. Instalează una în Setări › Extensii (ghiduri pe r/XalflixTV).</string>
     <string name="settings_p2p_cache_memory_only">Doar memorie</string>
     <string name="settings_p2p_cache_memory_only_description">Datele torrentului rămân în RAM și nu sunt scrise niciodată în stocare. Derularea înapoi le descarcă din nou.</string>
     <string name="subtitle_style_customize_ass">Personalizează stilul ASS/SSA</string>
@@ -916,7 +916,7 @@
     <string name="notflix_direct_play_title">Reproducción directa (Solo Play)</string>
     <string name="notflix_direct_play_sub">Empieza a reproducir al instante al elegir un título. Mantén pulsado para abrir la ficha.</string>
     <string name="addon_tracking_consent_title">Addon de urmărire</string>
-    <string name="addon_tracking_consent_body">%1$s este un addon de urmărire. Notflix îi va trimite activitatea ta: ce redai, pui pe pauză și oprești împreună cu poziția de redare, ce adaugi sau elimini din Bibliotecă și ce marchezi ca vizionat sau nevizionat. Aceste date părăsesc Notflix și sunt gestionate de dezvoltatorul addon-ului și de serviciul la care se conectează.</string>
+    <string name="addon_tracking_consent_body">%1$s este un addon de urmărire. Xalflix îi va trimite activitatea ta: ce redai, pui pe pauză și oprești împreună cu poziția de redare, ce adaugi sau elimini din Bibliotecă și ce marchezi ca vizionat sau nevizionat. Aceste date părăsesc Xalflix și sunt gestionate de dezvoltatorul addon-ului și de serviciul la care se conectează.</string>
     <string name="addon_tracking_consent_checkbox">Sunt de acord să partajez activitatea de vizionare și Biblioteca cu acest addon</string>
     <string name="addon_tracking_consent_checked">Bifat</string>
     <string name="addon_tracking_consent_unchecked">Nebifat</string>

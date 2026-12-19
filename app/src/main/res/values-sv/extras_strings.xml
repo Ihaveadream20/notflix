@@ -21,7 +21,7 @@
     <string name="quick_pick_details">Mer info</string>
     <string name="quick_pick_empty">Inga matchande titlar inlästa ännu.</string>
     <string name="companion_title">Mobilfjärr &amp; tangentbord</string>
-    <string name="companion_subtitle">Skanna med mobilen eller öppna adressen på samma Wi-Fi för att söka, styra uppspelning eller skicka från Notflix Mobile.</string>
+    <string name="companion_subtitle">Skanna med mobilen eller öppna adressen på samma Wi-Fi för att söka, styra uppspelning eller skicka från Xalflix Mobile.</string>
     <string name="companion_pair_code">Kod: %1$s</string>
     <string name="companion_no_wifi">Anslut TV:n till Wi-Fi eller Ethernet för att para en mobil.</string>
     <string name="companion_blocked_kids">Blockerad av barnprofilens åldersgräns.</string>
@@ -63,8 +63,8 @@
     <string name="extras_accent_orange">Orange</string>
     <string name="extras_accent_pink">Rosa</string>
     <string name="extras_search_keyboard_title">Söktangentbord</string>
-    <string name="extras_search_keyboard_desc">Notflix-tangentbord på skärmen, eller ett textfält som öppnar tv:ns tangentbord (Gboard och mikrofonen)</string>
-    <string name="extras_search_keyboard_notflix">Notflix-tangentbord</string>
+    <string name="extras_search_keyboard_desc">Xalflix-tangentbord på skärmen, eller ett textfält som öppnar tv:ns tangentbord (Gboard och mikrofonen)</string>
+    <string name="extras_search_keyboard_notflix">Xalflix-tangentbord</string>
     <string name="extras_search_keyboard_system">Systemtangentbord</string>
     <string name="companion_web_enter_code">Ange den 6-teckenskod som visas på TV:n för att ansluta fjärrkontrollen.</string>
     <string name="companion_web_code_placeholder">Kod (t.ex. A1B2C3)</string>

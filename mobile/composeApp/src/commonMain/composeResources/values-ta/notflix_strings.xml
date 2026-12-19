@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Notflix mobile translations. -->
+    <!-- Xalflix mobile translations. -->
     <string name="notflix_nav_home">முகப்பு</string>
     <string name="notflix_nav_search">தேடு</string>
-    <string name="notflix_nav_my">என் Notflix</string>
+    <string name="notflix_nav_my">என் Xalflix</string>
     <string name="notflix_nav_settings">அமைப்புகள்</string>
     <string name="notflix_appearance_section">தோற்றம்</string>
-    <string name="notflix_appearance_notflix">Notflix</string>
+    <string name="notflix_appearance_notflix">Xalflix</string>
     <string name="notflix_appearance_nuvio">Nuvio</string>
-    <string name="notflix_appearance_description">Notflix இயல்புத் தோற்றம். Nuvio-வுடன் செயலி Nuvio Mobile போலவே தோன்றும்.</string>
+    <string name="notflix_appearance_description">Xalflix இயல்புத் தோற்றம். Nuvio-வுடன் செயலி Nuvio Mobile போலவே தோன்றும்.</string>
     <string name="notflix_appearance_active">செயலில்: %1$s</string>
     <string name="notflix_home_series">தொடர்கள்</string>
     <string name="notflix_home_movies">திரைப்படங்கள்</string>
@@ -160,7 +160,7 @@
     <string name="notflix_tv_trakt_error_failed_start_code">Trakt அங்கீகாரத்தைத் தொடங்க முடியவில்லை (%1$d)</string>
     <string name="notflix_tv_trakt_error_token_polling_failed_code">டோக்கன் சரிபார்ப்பு தோல்வியடைந்தது (%1$d)</string>
     <string name="notflix_tv_airing_this_week">இந்த வாரம் ஒளிபரப்பு</string>
-    <string name="notflix_tv_home_collection_title">Notflix முகப்பு</string>
+    <string name="notflix_tv_home_collection_title">Xalflix முகப்பு</string>
     <string name="notflix_tv_home_folder_popular_movies">பிரபல திரைப்படங்கள்</string>
     <string name="notflix_tv_home_folder_popular_series">பிரபல தொடர்கள்</string>
     <string name="notflix_tv_home_folder_animated_movies">அனிமேஷன் திரைப்படங்கள்</string>
@@ -197,7 +197,7 @@
     <string name="notflix_tv_wikipedia_help">இந்த சுயவிவரம் மற்றும் சாதனம் மட்டும். தகுதியான விவரங்களைத் திறக்கும்போது அதன் பொது அடையாளம் மற்றும் கட்டுரைத் தலைப்புடன் Wikidata மற்றும் Wikipediaவை வினவும். இந்த வெளிப்புறக் கோரிக்கைகளை நிறுத்த அணைக்கவும்.</string>
     <string name="notflix_tv_calendar_title">நாட்காட்டி</string>
     <string name="notflix_tv_calendar_source_trakt">உங்கள் Trakt கணக்கிலிருந்து</string>
-    <string name="notflix_tv_calendar_source_nuvio">உங்கள் Notflix தொடர்களிலிருந்து</string>
+    <string name="notflix_tv_calendar_source_nuvio">உங்கள் Xalflix தொடர்களிலிருந்து</string>
     <string name="notflix_tv_calendar_empty">அடுத்த 30 நாட்களில் உங்கள் தொடர்களின் வெளியீடுகள் இல்லை</string>
     <string name="notflix_tv_calendar_today">இன்று</string>
     <string name="notflix_tv_calendar_tomorrow">நாளை</string>

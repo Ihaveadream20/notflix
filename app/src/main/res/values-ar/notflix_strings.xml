@@ -4,16 +4,16 @@
     <string name="notflix_appearance_active">مفعّل: %1$s</string>
     <string name="notflix_save_failed">لم يتم حفظ التغيير</string>
     <string name="notflix_home_motion_title">الحركة في الشاشة الرئيسية</string>
-    <string name="notflix_home_motion_help">ينطبق على شاشة Notflix الرئيسية فقط. تقليل يزيل تكبير البطاقات وحركتها؛ تبقى المعلومات الموسّعة والتركيز متاحة.</string>
+    <string name="notflix_home_motion_help">ينطبق على شاشة Xalflix الرئيسية فقط. تقليل يزيل تكبير البطاقات وحركتها؛ تبقى المعلومات الموسّعة والتركيز متاحة.</string>
     <string name="notflix_home_motion_normal">عادي</string>
     <string name="notflix_home_motion_reduced">مخفّض</string>
     <string name="notflix_card_open_title">فتح البطاقة</string>
-    <string name="notflix_card_open_help">المدة التي يجب أن يبقى فيها العنوان في التركيز قبل أن تُفتح بطاقته. ينطبق على شاشة Notflix الرئيسية فقط.</string>
+    <string name="notflix_card_open_help">المدة التي يجب أن يبقى فيها العنوان في التركيز قبل أن تُفتح بطاقته. ينطبق على شاشة Xalflix الرئيسية فقط.</string>
     <string name="notflix_card_open_instant">فوري</string>
     <string name="notflix_card_open_normal">عادي</string>
     <string name="notflix_card_open_slow">بطيء</string>
     <string name="notflix_card_size_title">حجم البطاقات</string>
-    <string name="notflix_card_size_help">يُطبق على شاشة Notflix الرئيسية فقط. يغيّر حجم الملصقات ومحتوى «متابعة المشاهدة»؛ تبقى تفاصيل البطاقة مقروءة.</string>
+    <string name="notflix_card_size_help">يُطبق على شاشة Xalflix الرئيسية فقط. يغيّر حجم الملصقات ومحتوى «متابعة المشاهدة»؛ تبقى تفاصيل البطاقة مقروءة.</string>
     <string name="notflix_card_size_small">صغير</string>
     <string name="notflix_card_size_medium">متوسط</string>
     <string name="notflix_card_size_large">كبير</string>
@@ -68,7 +68,7 @@
     <string name="notflix_search_backspace">حذف</string>
     <string name="notflix_search_retry">إعادة المحاولة</string>
     <string name="notflix_search_prompt">بحث</string>
-    <string name="notflix_provider_title">Notflix</string>
+    <string name="notflix_provider_title">Xalflix</string>
     <string name="notflix_provider_subtitle">مفاتيح اختيارية لمزوّدي خدمة خارجيين</string>
     <string name="notflix_provider_tmdb_title">مفتاح TMDB API</string>
     <string name="notflix_provider_tmdb_subtitle">يُستخدم للصور والبيانات الوصفية. يُرسل إلى TMDB فقط.</string>
@@ -76,7 +76,7 @@
     <string name="notflix_provider_introdb_subtitle">يُستخدم لبيانات تخطي المقدمة. يُرسل إلى خادم IntroDB ذلك فقط.</string>
     <string name="notflix_provider_not_set">غير مُهيّأ</string>
     <string name="notflix_provider_introdb_default">خدمة عامة</string>
-    <string name="notflix_provider_tmdb_missing">TMDB مفعّل لكن لا يوجد مفتاح API. أضفه في الإعدادات › التكامل › Notflix.</string>
+    <string name="notflix_provider_tmdb_missing">TMDB مفعّل لكن لا يوجد مفتاح API. أضفه في الإعدادات › التكامل › Xalflix.</string>
     <string name="notflix_provider_dialog_tmdb_title">مفتاح TMDB API</string>
     <string name="notflix_provider_dialog_introdb_title">عنوان IntroDB</string>
     <string name="notflix_provider_dialog_subtitle">يُحفظ على هذا الجهاز فقط.</string>
@@ -85,7 +85,7 @@
     <string name="notflix_provider_phone_subtitle">امسح رمز QR بالهاتف واكتب المفاتيح بلوحة مفاتيحه.</string>
     <string name="notflix_provider_phone_instruction">يجب أن يكون الهاتف والتلفاز على شبكة Wi-Fi نفسها. أغلق هذه النافذة عند الانتهاء.</string>
     <string name="notflix_provider_phone_error">لا توجد شبكة لفتح صفحة الهاتف.</string>
-    <string name="notflix_keys_page_title">NOTFLIX · المفاتيح</string>
+    <string name="notflix_keys_page_title">XALFLIX · المفاتيح</string>
     <string name="notflix_keys_page_subtitle">اكتب المفاتيح هنا بلوحة مفاتيح الهاتف. تُحفظ على هذا التلفاز فقط. اترك الحقل فارغًا للاحتفاظ بالمفتاح المحفوظ.</string>
     <string name="notflix_keys_page_tmdb">مفتاح TMDB</string>
     <string name="notflix_keys_page_trakt_id">Trakt · Client ID</string>
@@ -103,7 +103,7 @@
     <string name="notflix_collection_created_account">تم الإنشاء والمزامنة مع حسابك.</string>
     <string name="notflix_calendar_title">التقويم</string>
     <string name="notflix_calendar_source_trakt">من حساب Trakt الخاص بك</string>
-    <string name="notflix_calendar_source_nuvio">من مسلسلاتك على Notflix</string>
+    <string name="notflix_calendar_source_nuvio">من مسلسلاتك على Xalflix</string>
     <string name="notflix_calendar_empty">لا إصدارات لمسلسلاتك في الثلاثين يومًا القادمة</string>
     <string name="notflix_calendar_today">اليوم</string>
     <string name="notflix_calendar_tomorrow">غدًا</string>
@@ -157,12 +157,12 @@
     <string name="notflix_category_empty">هذا المجلد لا يحتوي على عناوين بعد</string>
     <string name="notflix_category_error_title">تعذّر تحميل هذا التبويب</string>
     <string name="notflix_settings_about_based_on">مبني على NuvioTV</string>
-    <string name="notflix_settings_about_credit">يُوزّع NuvioTV تحت رخصة GNU GPL-3.0. يضيف Notflix واجهته الخاصة فقط.</string>
+    <string name="notflix_settings_about_credit">يُوزّع NuvioTV تحت رخصة GNU GPL-3.0. يضيف Xalflix واجهته الخاصة فقط.</string>
     <string name="notflix_ambient_type_movie">فيلم</string>
     <string name="notflix_ambient_type_series">مسلسل</string>
     <string name="notflix_party_title">مشاهدة جماعية</string>
     <string name="notflix_profile_add_title">إضافة ملف شخصي</string>
-    <string name="notflix_profile_add_subtitle">أنشئ ملفًا شخصيًا لشخص آخر يشاهد Notflix.</string>
+    <string name="notflix_profile_add_subtitle">أنشئ ملفًا شخصيًا لشخص آخر يشاهد Xalflix.</string>
     <string name="notflix_profile_name_label">الاسم</string>
     <string name="notflix_profile_kids_label">ملف للأطفال</string>
     <string name="notflix_profile_kids_hint">فقط العناوين المناسبة لكل الأعمار (TP). يمكنك تغييره لاحقًا.</string>
@@ -183,15 +183,15 @@
     <string name="notflix_avatar_category_other">أخرى</string>
     <string name="notflix_avatar_xperience_hint">امسح بالهاتف، واختر صورة رمزية، واضغط «تعيين» في ملفك الشخصي (تحتاج إلى ربط حساب Nuvio في Xperience).</string>
     <string name="notflix_avatar_close">إغلاق</string>
-    <string name="notflix_settings_updates_unavailable">تحديثات Notflix: متاحة بعد نشر المستودع.</string>
-    <string name="notflix_settings_privacy_body">لا يجمع Notflix بيانات خاصة به. الحساب والملفات الشخصية ومزامنتها تخص Nuvio.</string>
+    <string name="notflix_settings_updates_unavailable">تحديثات Xalflix: متاحة بعد نشر المستودع.</string>
+    <string name="notflix_settings_privacy_body">لا يجمع Xalflix بيانات خاصة به. الحساب والملفات الشخصية ومزامنتها تخص Nuvio.</string>
     <string name="notflix_settings_privacy_plugins">الإضافات التي تثبتها لها سياسات خصوصية خاصة بها.</string>
     <string name="notflix_settings_privacy_nuvio_link">سياسة خصوصية Nuvio</string>
     <string name="notflix_settings_privacy_close">إغلاق</string>
-    <string name="notflix_licenses_notflix_title">Notflix — GPL-3.0</string>
-    <string name="notflix_licenses_notflix_body">شفرة Notflix المصدرية، بموجب رخصة GNU General Public License v3.0.</string>
+    <string name="notflix_licenses_notflix_title">Xalflix — GPL-3.0</string>
+    <string name="notflix_licenses_notflix_body">شفرة Xalflix المصدرية، بموجب رخصة GNU General Public License v3.0.</string>
     <string name="notflix_licenses_nuvio_title">مبني على NuvioTV، من NuvioMedia — GPL-3.0</string>
-    <string name="notflix_whats_new_title">الجديد في Notflix</string>
+    <string name="notflix_whats_new_title">الجديد في Xalflix</string>
     <string name="notflix_whats_new_version">الإصدار %1$s</string>
     <string name="notflix_whats_new_ack">فهمت</string>
     <string name="notflix_whats_new_about_title">الجديد في هذا الإصدار</string>
@@ -204,7 +204,7 @@
         <item>إصلاح شاشات إنشاء الملف الشخصي وتعديله: زرا الحفظ والإلغاء ظاهران دائمًا.</item>
         <item>مشغل mpv محدَّث، وتسجيل الدخول إلى Premiumize بمفتاح API، وتشغيل أكثر موثوقية.</item>
     </string-array>
-    <string name="notflix_provider_tmdb_built_in">مفتاح Notflix</string>
+    <string name="notflix_provider_tmdb_built_in">مفتاح Xalflix</string>
     <string name="notflix_tmdb_attribution">يستخدم هذا المنتج واجهة برمجة تطبيقات TMDB ولكنه غير معتمد أو مصادق عليه من TMDB.</string>
     <string name="notflix_no_stream_addons_title">لا توجد إضافة من إضافاتك توفر مقاطع فيديو</string>
     <string name="notflix_show_watch_today_title">Show "Watch today" button</string>

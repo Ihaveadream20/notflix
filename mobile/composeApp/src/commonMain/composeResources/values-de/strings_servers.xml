@@ -23,7 +23,7 @@
     <string name="plex_pin_wrong">Falsche PIN. Versuche es erneut.</string>
     <string name="plex_signing_in">Anmeldung läuft…</string>
     <string name="plex_add_description">Melde dich mit deinem Plex-Konto an.</string>
-    <string name="plex_sign_in_subtitle">Melde dich auf plex.tv an. Dein Plex-Passwort wird nie in Notflix eingegeben.</string>
+    <string name="plex_sign_in_subtitle">Melde dich auf plex.tv an. Dein Plex-Passwort wird nie in Xalflix eingegeben.</string>
     <string name="plex_code_starting">Wird vorbereitet…</string>
     <string name="plex_code_instructions">Öffne auf einem anderen Gerät %1$s, melde dich bei Plex an und gib diesen Code ein.</string>
     <string name="plex_code_expired">Diese Anmeldung ist abgelaufen.</string>

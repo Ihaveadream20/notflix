@@ -24,7 +24,7 @@
     <string name="extras_quick_pick_empty">Brak pasujących tytułów na ekranie.</string>
     <string name="extras_send_to_tv">Wyślij na TV</string>
     <string name="extras_tv_remote_title">Pilot i klawiatura TV</string>
-    <string name="extras_tv_pair_hint">Wpisz adres i kod widoczne w Notflix TV (Szukaj → ikona QR)</string>
+    <string name="extras_tv_pair_hint">Wpisz adres i kod widoczne w Xalflix TV (Szukaj → ikona QR)</string>
     <string name="extras_tv_address_label">Adres TV (np. 192.168.1.50:8097)</string>
     <string name="extras_tv_code_label">Kod parowania</string>
     <string name="extras_tv_connect">Zapisz i połącz</string>

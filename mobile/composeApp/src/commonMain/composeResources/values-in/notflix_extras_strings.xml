@@ -24,7 +24,7 @@
     <string name="extras_quick_pick_empty">Belum ada judul yang cocok dimuat.</string>
     <string name="extras_send_to_tv">Kirim ke TV</string>
     <string name="extras_tv_remote_title">Remote &amp; Keyboard TV</string>
-    <string name="extras_tv_pair_hint">Masukkan alamat dan kode dari Notflix TV (Cari → ikon QR)</string>
+    <string name="extras_tv_pair_hint">Masukkan alamat dan kode dari Xalflix TV (Cari → ikon QR)</string>
     <string name="extras_tv_address_label">Alamat TV (mis. 192.168.1.50:8097)</string>
     <string name="extras_tv_code_label">Kode pemasangan</string>
     <string name="extras_tv_connect">Simpan &amp; hubungkan</string>

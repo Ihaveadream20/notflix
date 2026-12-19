@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Notflix mobile translations. -->
-    <string name="notflix_tv_whats_new_title">Kas naujo Notflix</string>
+    <!-- Xalflix mobile translations. -->
+    <string name="notflix_tv_whats_new_title">Kas naujo Xalflix</string>
     <string name="notflix_tv_whats_new_version">Versija %1$s</string>
     <string name="notflix_tv_whats_new_ack">Supratau</string>
     <string-array name="notflix_tv_whats_new_items">
@@ -10,6 +10,6 @@
         <item>Išmanesnė paieška: randa, ko ieškote, net su rašybos klaidomis, be diakritinių ženklų ar skyrybos.</item>
         <item>Subtitrai atsukant atgal (pasirinktinai), o vertėjo pastabos riestiniuose skliaustuose neberodomos.</item>
         <item>Pasirenkama plaukiojanti apatinė juosta ir mastelio keitimas dviem pirštais grotuve.</item>
-        <item>Pataisytas prisijungimas prie Simkl, o Notflix dabar veikia šalia Nuvio.</item>
+        <item>Pataisytas prisijungimas prie Simkl, o Xalflix dabar veikia šalia Nuvio.</item>
     </string-array>
 </resources>

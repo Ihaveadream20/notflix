@@ -21,7 +21,7 @@
     <string name="quick_pick_details">Mai multe detalii</string>
     <string name="quick_pick_empty">Nu există încă titluri potrivite încărcate.</string>
     <string name="companion_title">Telecomandă și tastatură pe telefon</string>
-    <string name="companion_subtitle">Scanează cu telefonul sau deschide adresa pe același Wi-Fi pentru a căuta, controla redarea sau trimite din Notflix Mobile.</string>
+    <string name="companion_subtitle">Scanează cu telefonul sau deschide adresa pe același Wi-Fi pentru a căuta, controla redarea sau trimite din Xalflix Mobile.</string>
     <string name="companion_pair_code">Cod: %1$s</string>
     <string name="companion_no_wifi">Conectează televizorul la Wi-Fi sau Ethernet pentru a asocia un telefon.</string>
     <string name="companion_blocked_kids">Blocat de limita de vârstă a profilului Copii.</string>
@@ -63,8 +63,8 @@
     <string name="extras_accent_orange">Portocaliu</string>
     <string name="extras_accent_pink">Roz</string>
     <string name="extras_search_keyboard_title">Tastatură de căutare</string>
-    <string name="extras_search_keyboard_desc">Tastatura Notflix pe ecran sau un câmp de text care deschide tastatura televizorului (Gboard și microfonul)</string>
-    <string name="extras_search_keyboard_notflix">Tastatura Notflix</string>
+    <string name="extras_search_keyboard_desc">Tastatura Xalflix pe ecran sau un câmp de text care deschide tastatura televizorului (Gboard și microfonul)</string>
+    <string name="extras_search_keyboard_notflix">Tastatura Xalflix</string>
     <string name="extras_search_keyboard_system">Tastatura sistemului</string>
     <string name="companion_web_enter_code">Introdu codul de 6 caractere afișat pe TV pentru a conecta telecomanda.</string>
     <string name="companion_web_code_placeholder">Cod (ex. A1B2C3)</string>

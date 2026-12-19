@@ -23,7 +23,7 @@
     <string name="plex_pin_wrong">Pogrešan PIN. Pokušajte ponovo.</string>
     <string name="plex_signing_in">Prijava…</string>
     <string name="plex_add_description">Prijavite se Plex računom.</string>
-    <string name="plex_sign_in_subtitle">Prijavite se na plex.tv. Plex lozinka se nikada ne unosi u Notflix.</string>
+    <string name="plex_sign_in_subtitle">Prijavite se na plex.tv. Plex lozinka se nikada ne unosi u Xalflix.</string>
     <string name="plex_code_starting">Priprema…</string>
     <string name="plex_code_instructions">Na drugom uređaju otvorite %1$s, prijavite se na Plex i unesite ovaj kod.</string>
     <string name="plex_code_expired">Ova prijava je istekla.</string>

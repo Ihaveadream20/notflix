@@ -78,7 +78,7 @@
     <string name="plex_pin_wrong">Onjuiste pincode. Probeer het opnieuw.</string>
     <string name="plex_signing_in">Aanmelden…</string>
     <string name="plex_add_description">Meld je aan met je Plex-account.</string>
-    <string name="plex_sign_in_subtitle">Meld je aan op plex.tv. Je Plex-wachtwoord wordt nooit in Notflix ingevoerd.</string>
+    <string name="plex_sign_in_subtitle">Meld je aan op plex.tv. Je Plex-wachtwoord wordt nooit in Xalflix ingevoerd.</string>
     <string name="plex_code_starting">Voorbereiden…</string>
     <string name="plex_code_instructions">Open op een ander apparaat %1$s, meld je aan bij Plex en voer deze code in.</string>
     <string name="plex_code_expired">Deze aanmelding is verlopen.</string>

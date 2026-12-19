@@ -21,7 +21,7 @@
     <string name="quick_pick_details">Več informacij</string>
     <string name="quick_pick_empty">Še ni naloženih ujemajočih se naslovov.</string>
     <string name="companion_title">Daljinec in tipkovnica na telefonu</string>
-    <string name="companion_subtitle">Optično preberite s telefonom ali odprite ta naslov v istem omrežju Wi-Fi za iskanje, upravljanje ali pošiljanje iz Notflix Mobile.</string>
+    <string name="companion_subtitle">Optično preberite s telefonom ali odprite ta naslov v istem omrežju Wi-Fi za iskanje, upravljanje ali pošiljanje iz Xalflix Mobile.</string>
     <string name="companion_pair_code">Koda: %1$s</string>
     <string name="companion_no_wifi">Povežite TV z omrežjem Wi-Fi ali Ethernet za seznanitev telefona.</string>
     <string name="companion_blocked_kids">Blokirano zaradi starostne omejitve otroškega profila.</string>
@@ -63,8 +63,8 @@
     <string name="extras_accent_orange">Oranžna</string>
     <string name="extras_accent_pink">Roza</string>
     <string name="extras_search_keyboard_title">Tipkovnica za iskanje</string>
-    <string name="extras_search_keyboard_desc">Tipkovnica Notflix na zaslonu ali besedilno polje, ki odpre tipkovnico televizorja (Gboard in mikrofon)</string>
-    <string name="extras_search_keyboard_notflix">Tipkovnica Notflix</string>
+    <string name="extras_search_keyboard_desc">Tipkovnica Xalflix na zaslonu ali besedilno polje, ki odpre tipkovnico televizorja (Gboard in mikrofon)</string>
+    <string name="extras_search_keyboard_notflix">Tipkovnica Xalflix</string>
     <string name="extras_search_keyboard_system">Sistemska tipkovnica</string>
     <string name="companion_web_enter_code">Vnesite 6-mestno kodo, prikazano na TV-ju, za povezavo daljinca.</string>
     <string name="companion_web_code_placeholder">Koda (npr. A1B2C3)</string>

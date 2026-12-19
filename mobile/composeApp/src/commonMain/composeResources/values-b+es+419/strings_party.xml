@@ -4,7 +4,7 @@
     <string name="party_start_title">Ver en grupo</string>
     <string name="party_start_description">Invita a tus amigos. Cada quien reproduce desde sus propias fuentes y todos se mantienen sincronizados.</string>
     <string name="party_start_action">Iniciar sesión para ver en grupo</string>
-    <string name="party_sign_in_required">Inicia sesión en tu cuenta de Notflix para usar las sesiones para ver en grupo.</string>
+    <string name="party_sign_in_required">Inicia sesión en tu cuenta de Xalflix para usar las sesiones para ver en grupo.</string>
     <string name="party_experimental">Las sesiones para ver en grupo son experimentales y podrían no funcionar como se espera.</string>
     <string name="party_code_label">Código del grupo</string>
     <string name="party_seats">%1$d de %2$d lugares</string>
@@ -63,11 +63,11 @@
     <string name="party_share_title">Compartir mi stream</string>
     <string name="party_share_description">Tus amigos pueden reproducir tu enlace en lugar de elegir uno propio. El enlace podría incluir tu clave de Debrid.</string>
     <string name="party_shared_by">Compartido por %1$s</string>
-    <!-- Notflix: Spanish base fallback for es-419 -->
+    <!-- Xalflix: Spanish base fallback for es-419 -->
     <string name="party_unavailable">Las sesiones para ver en grupo no están disponibles en este momento.</string>
     <string name="party_copy_invite">Copiar invitación</string>
     <string name="party_invite_copied">Invitación copiada</string>
-    <string name="party_invite_message">Únete a mi sesión de Notflix para ver en grupo con el código %1$s\n%2$s</string>
+    <string name="party_invite_message">Únete a mi sesión de Xalflix para ver en grupo con el código %1$s\n%2$s</string>
     <string name="party_remove_message">No podrá volver a unirse a este grupo.</string>
     <string name="party_error_removed">No puedes unirte a esta sesión para ver en grupo.</string>
     <string name="party_error_network">No se ha podido conectar con la sesión para ver en grupo. Comprueba tu conexión.</string>

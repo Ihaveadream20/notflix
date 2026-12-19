@@ -1686,7 +1686,7 @@ open class MainActivity : ComponentActivity() {
                                         try {
                                             appOnboardingDataStore.setNotflixWhatsNewVersionCode(code)
                                         } catch (error: java.io.IOException) {
-                                            android.util.Log.w("NotflixWhatsNew", "Could not store seen version", error)
+                                            android.util.Log.w("XalflixWhatsNew", "Could not store seen version", error)
                                         }
                                     }
                                 }

@@ -23,7 +23,7 @@
     <string name="plex_pin_wrong">Неверный PIN. Попробуйте ещё раз.</string>
     <string name="plex_signing_in">Вход…</string>
     <string name="plex_add_description">Войдите в аккаунт Plex.</string>
-    <string name="plex_sign_in_subtitle">Войдите на plex.tv. Пароль Plex никогда не вводится в Notflix.</string>
+    <string name="plex_sign_in_subtitle">Войдите на plex.tv. Пароль Plex никогда не вводится в Xalflix.</string>
     <string name="plex_code_starting">Подготовка…</string>
     <string name="plex_code_instructions">На другом устройстве откройте %1$s, войдите в Plex и введите этот код.</string>
     <string name="plex_code_expired">Срок входа истёк.</string>

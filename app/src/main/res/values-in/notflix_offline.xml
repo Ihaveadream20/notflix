@@ -4,7 +4,7 @@
     <string name="notflix_offline_receive">Terima dari ponsel</string>
     <string name="notflix_offline_new_code">Perbarui kode</string>
     <string name="notflix_offline_pairing">Entri manual: %1$s · %2$s. Kode berlaku selama 5 menit.</string>
-    <string name="notflix_offline_scan">Pindai dengan kamera ponsel untuk membuka Unduhan Notflix.</string>
+    <string name="notflix_offline_scan">Pindai dengan kamera ponsel untuk membuka Unduhan Xalflix.</string>
     <string name="notflix_offline_expired">Sesi telah berakhir. Pilih Terima dari ponsel untuk menyambung kembali.</string>
     <string name="notflix_offline_empty">Unduh video dari Sumber atau kirim dari ponsel Anda.</string>
     <string name="notflix_offline_profile">Unduhan tidak tersedia di profil ini.</string>

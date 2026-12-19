@@ -23,7 +23,7 @@
     <string name="plex_pin_wrong">PIN 错误，请重试。</string>
     <string name="plex_signing_in">正在登录…</string>
     <string name="plex_add_description">使用你的 Plex 账号登录。</string>
-    <string name="plex_sign_in_subtitle">在 plex.tv 登录。你的 Plex 密码绝不会在 Notflix 中输入。</string>
+    <string name="plex_sign_in_subtitle">在 plex.tv 登录。你的 Plex 密码绝不会在 Xalflix 中输入。</string>
     <string name="plex_code_starting">正在准备…</string>
     <string name="plex_code_instructions">在另一台设备上打开 %1$s，登录 Plex 并输入此代码。</string>
     <string name="plex_code_expired">此次登录已过期。</string>

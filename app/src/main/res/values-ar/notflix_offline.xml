@@ -4,7 +4,7 @@
     <string name="notflix_offline_receive">استلام من الهاتف</string>
     <string name="notflix_offline_new_code">تحديث الرمز</string>
     <string name="notflix_offline_pairing">إدخال يدوي: %1$s · %2$s. الرمز صالح لمدة 5 دقائق.</string>
-    <string name="notflix_offline_scan">امسح بكاميرا هاتفك لفتح تنزيلات Notflix.</string>
+    <string name="notflix_offline_scan">امسح بكاميرا هاتفك لفتح تنزيلات Xalflix.</string>
     <string name="notflix_offline_expired">انتهت الجلسة. اختر «استلام من الهاتف» لإعادة الاتصال.</string>
     <string name="notflix_offline_empty">نزّل فيديو من «المصادر» أو أرسله من هاتفك.</string>
     <string name="notflix_offline_profile">التنزيلات غير متاحة في هذا الملف الشخصي.</string>

@@ -21,7 +21,7 @@
     <string name="quick_pick_details">Daugiau informacijos</string>
     <string name="quick_pick_empty">Atitinkančių įrašų dar neįkelta.</string>
     <string name="companion_title">Telefono pultas ir klaviatūra</string>
-    <string name="companion_subtitle">Nuskaitykite telefonu arba atidarykite šį adresą tame pačiame Wi-Fi tinkle, kad galėtumėte ieškoti, valdyti ar siųsti iš Notflix Mobile.</string>
+    <string name="companion_subtitle">Nuskaitykite telefonu arba atidarykite šį adresą tame pačiame Wi-Fi tinkle, kad galėtumėte ieškoti, valdyti ar siųsti iš Xalflix Mobile.</string>
     <string name="companion_pair_code">Kodas: %1$s</string>
     <string name="companion_no_wifi">Prijunkite TV prie Wi-Fi arba Ethernet, kad susietumėte telefoną.</string>
     <string name="companion_blocked_kids">Užblokuota pagal aktyvaus vaikų profilio amžiaus ribą.</string>
@@ -63,8 +63,8 @@
     <string name="extras_accent_orange">Oranžinė</string>
     <string name="extras_accent_pink">Rožinė</string>
     <string name="extras_search_keyboard_title">Paieškos klaviatūra</string>
-    <string name="extras_search_keyboard_desc">Notflix klaviatūra ekrane arba teksto laukas, atidarantis televizoriaus klaviatūrą (Gboard ir mikrofonas)</string>
-    <string name="extras_search_keyboard_notflix">Notflix klaviatūra</string>
+    <string name="extras_search_keyboard_desc">Xalflix klaviatūra ekrane arba teksto laukas, atidarantis televizoriaus klaviatūrą (Gboard ir mikrofonas)</string>
+    <string name="extras_search_keyboard_notflix">Xalflix klaviatūra</string>
     <string name="extras_search_keyboard_system">Sistemos klaviatūra</string>
     <string name="companion_web_enter_code">Įveskite 6 simbolių kodą, rodomą televizoriuje, kad prijungtumėte pultelį.</string>
     <string name="companion_web_code_placeholder">Kodas (pvz., A1B2C3)</string>

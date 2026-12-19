@@ -21,7 +21,7 @@
     <string name="quick_pick_details">Viac informácií</string>
     <string name="quick_pick_empty">Zatiaľ nie sú načítané žiadne vhodné tituly.</string>
     <string name="companion_title">Ovládač a klávesnica v telefóne</string>
-    <string name="companion_subtitle">Naskenujte telefónom alebo otvorte adresu na rovnakej Wi-Fi na písanie vyhľadávania, ovládanie prehrávania či odosielanie z Notflix Mobile.</string>
+    <string name="companion_subtitle">Naskenujte telefónom alebo otvorte adresu na rovnakej Wi-Fi na písanie vyhľadávania, ovládanie prehrávania či odosielanie z Xalflix Mobile.</string>
     <string name="companion_pair_code">Kód: %1$s</string>
     <string name="companion_no_wifi">Pripojte TV k Wi-Fi alebo Ethernetu na spárovanie telefónu.</string>
     <string name="companion_blocked_kids">Blokované vekovým limitom detského profilu.</string>
@@ -63,8 +63,8 @@
     <string name="extras_accent_orange">Oranžová</string>
     <string name="extras_accent_pink">Ružová</string>
     <string name="extras_search_keyboard_title">Klávesnica vyhľadávania</string>
-    <string name="extras_search_keyboard_desc">Klávesnica Notflix na obrazovke alebo textové pole, ktoré otvorí klávesnicu televízora (Gboard a mikrofón)</string>
-    <string name="extras_search_keyboard_notflix">Klávesnica Notflix</string>
+    <string name="extras_search_keyboard_desc">Klávesnica Xalflix na obrazovke alebo textové pole, ktoré otvorí klávesnicu televízora (Gboard a mikrofón)</string>
+    <string name="extras_search_keyboard_notflix">Klávesnica Xalflix</string>
     <string name="extras_search_keyboard_system">Systémová klávesnica</string>
     <string name="companion_web_enter_code">Zadajte 6-znakový kód zobrazený na TV na pripojenie ovládača.</string>
     <string name="companion_web_code_placeholder">Kód (napr. A1B2C3)</string>

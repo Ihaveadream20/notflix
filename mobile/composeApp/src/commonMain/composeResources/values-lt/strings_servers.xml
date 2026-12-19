@@ -23,7 +23,7 @@
     <string name="plex_pin_wrong">Neteisingas PIN. Bandykite dar kartą.</string>
     <string name="plex_signing_in">Prisijungiama…</string>
     <string name="plex_add_description">Prisijunkite su Plex paskyra.</string>
-    <string name="plex_sign_in_subtitle">Prisijunkite plex.tv. Plex slaptažodis niekada neįvedamas Notflix.</string>
+    <string name="plex_sign_in_subtitle">Prisijunkite plex.tv. Plex slaptažodis niekada neįvedamas Xalflix.</string>
     <string name="plex_code_starting">Ruošiama…</string>
     <string name="plex_code_instructions">Kitame įrenginyje atidarykite %1$s, prisijunkite prie Plex ir įveskite šį kodą.</string>
     <string name="plex_code_expired">Šio prisijungimo galiojimas baigėsi.</string>

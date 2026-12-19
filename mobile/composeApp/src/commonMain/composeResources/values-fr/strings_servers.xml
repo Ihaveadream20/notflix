@@ -78,7 +78,7 @@
     <string name="plex_pin_wrong">PIN incorrect. Réessayez.</string>
     <string name="plex_signing_in">Connexion…</string>
     <string name="plex_add_description">Connectez-vous avec votre compte Plex.</string>
-    <string name="plex_sign_in_subtitle">Connectez-vous sur plex.tv. Votre mot de passe Plex n'est jamais saisi dans Notflix.</string>
+    <string name="plex_sign_in_subtitle">Connectez-vous sur plex.tv. Votre mot de passe Plex n'est jamais saisi dans Xalflix.</string>
     <string name="plex_code_starting">Préparation…</string>
     <string name="plex_code_instructions">Sur un autre appareil, ouvrez %1$s, connectez-vous à Plex et saisissez ce code.</string>
     <string name="plex_code_expired">Cette connexion a expiré.</string>

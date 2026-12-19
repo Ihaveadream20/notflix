@@ -24,7 +24,7 @@
     <string name="extras_quick_pick_empty">Chưa có tiêu đề phù hợp nào được tải.</string>
     <string name="extras_send_to_tv">Gửi lên TV</string>
     <string name="extras_tv_remote_title">Điều khiển &amp; bàn phím TV</string>
-    <string name="extras_tv_pair_hint">Nhập địa chỉ và mã từ Notflix TV (Tìm kiếm → biểu tượng QR)</string>
+    <string name="extras_tv_pair_hint">Nhập địa chỉ và mã từ Xalflix TV (Tìm kiếm → biểu tượng QR)</string>
     <string name="extras_tv_address_label">Địa chỉ TV (vd. 192.168.1.50:8097)</string>
     <string name="extras_tv_code_label">Mã ghép nối</string>
     <string name="extras_tv_connect">Lưu &amp; kết nối</string>

@@ -27,7 +27,7 @@ import androidx.compose.ui.semantics.semantics
 import com.nuvio.tv.ui.appearance.NotflixVisualSpec
 import com.nuvio.tv.R
 
-internal val NotflixEpisodeImageBlurApplied = SemanticsPropertyKey<Boolean>("NotflixEpisodeImageBlurApplied")
+internal val NotflixEpisodeImageBlurApplied = SemanticsPropertyKey<Boolean>("XalflixEpisodeImageBlurApplied")
 
 /** Pixels only; the wrapping EpisodeCard still owns official keys, options and restoration. */
 @Composable

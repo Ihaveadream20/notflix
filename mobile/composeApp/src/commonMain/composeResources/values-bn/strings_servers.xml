@@ -79,7 +79,7 @@
     <string name="plex_pin_wrong">ভুল PIN। আবার চেষ্টা করুন।</string>
     <string name="plex_signing_in">সাইন ইন হচ্ছে…</string>
     <string name="plex_add_description">আপনার Plex অ্যাকাউন্ট দিয়ে সাইন ইন করুন।</string>
-    <string name="plex_sign_in_subtitle">plex.tv-তে সাইন ইন করুন। আপনার Plex পাসওয়ার্ড Notflix-এ কখনো লেখা হয় না।</string>
+    <string name="plex_sign_in_subtitle">plex.tv-তে সাইন ইন করুন। আপনার Plex পাসওয়ার্ড Xalflix-এ কখনো লেখা হয় না।</string>
     <string name="plex_code_starting">প্রস্তুত হচ্ছে…</string>
     <string name="plex_code_instructions">অন্য একটি ডিভাইসে %1$s খুলুন, Plex-এ সাইন ইন করুন এবং এই কোডটি লিখুন।</string>
     <string name="plex_code_expired">এই সাইন-ইনের মেয়াদ শেষ।</string>

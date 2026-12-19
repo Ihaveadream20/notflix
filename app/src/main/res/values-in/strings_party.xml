@@ -8,7 +8,7 @@
     <string name="party_start_title">Nonton bareng</string>
     <string name="party_start_description">Ajak teman Anda. Semua orang memutar dari sumbernya masing-masing dan tetap sinkron.</string>
     <string name="party_start_action">Mulai tonton bersama</string>
-    <string name="party_sign_in_required">Masuk ke akun Notflix Anda untuk memakai tonton bersama.</string>
+    <string name="party_sign_in_required">Masuk ke akun Xalflix Anda untuk memakai tonton bersama.</string>
     <string name="party_unavailable">Tonton bersama tidak tersedia saat ini.</string>
     <string name="party_experimental">Tonton bersama masih eksperimental dan mungkin tidak berjalan seperti yang diharapkan.</string>
     <string name="party_code_label">Kode tonton bersama</string>
@@ -76,7 +76,7 @@
     <string name="party_share_unavailable">Stream ini tidak dapat dibagikan.</string>
     <string name="party_shared_by">Dibagikan oleh %1$s</string>
     <string name="party_invite_scan">Pindai dengan ponsel untuk bergabung</string>
-    <string name="party_invite_share">Atau bagikan kodenya. Teman dapat memasukkannya di Tonton bersama pada aplikasi Notflix mana pun.</string>
+    <string name="party_invite_share">Atau bagikan kodenya. Teman dapat memasukkannya di Tonton bersama pada aplikasi Xalflix mana pun.</string>
     <string name="party_invite_qr">Kode QR undangan tonton bersama</string>
     <string name="party_phone_chat_note">Buka Tonton bersama di ponsel Anda dengan profil ini untuk mengobrol.</string>
 </resources>

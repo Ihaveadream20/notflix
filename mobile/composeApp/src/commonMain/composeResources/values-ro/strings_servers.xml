@@ -23,7 +23,7 @@
     <string name="plex_pin_wrong">PIN greșit. Încearcă din nou.</string>
     <string name="plex_signing_in">Se conectează…</string>
     <string name="plex_add_description">Conectează-te cu contul Plex.</string>
-    <string name="plex_sign_in_subtitle">Conectează-te pe plex.tv. Parola Plex nu se introduce niciodată în Notflix.</string>
+    <string name="plex_sign_in_subtitle">Conectează-te pe plex.tv. Parola Plex nu se introduce niciodată în Xalflix.</string>
     <string name="plex_code_starting">Se pregătește…</string>
     <string name="plex_code_instructions">Pe alt dispozitiv, deschide %1$s, conectează-te la Plex și introdu acest cod.</string>
     <string name="plex_code_expired">Această conectare a expirat.</string>

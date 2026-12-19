@@ -5,7 +5,7 @@
     <string name="party_start_title">Birlikte izleyin</string>
     <string name="party_start_description">Arkadaşlarını davet et. Herkes kendi kaynaklarından oynatır ve senkronize kalır.</string>
     <string name="party_start_action">Birlikte izlemeyi başlat</string>
-    <string name="party_sign_in_required">Birlikte izle özelliğini kullanmak için Notflix hesabınla giriş yap.</string>
+    <string name="party_sign_in_required">Birlikte izle özelliğini kullanmak için Xalflix hesabınla giriş yap.</string>
     <string name="party_unavailable">Birlikte izle şu anda kullanılamıyor.</string>
     <string name="party_experimental">Birlikte izle deneyseldir ve beklendiği gibi çalışmayabilir.</string>
     <string name="party_code_label">Oda kodu</string>
@@ -73,7 +73,7 @@
     <string name="party_share_unavailable">Bu yayın paylaşılamaz.</string>
     <string name="party_shared_by">Paylaşan: %1$s</string>
     <string name="party_invite_scan">Katılmak için telefonla tara</string>
-    <string name="party_invite_share">Ya da kodu paylaş. Arkadaşların bunu herhangi bir Notflix uygulamasında Birlikte izle bölümüne girebilir.</string>
+    <string name="party_invite_share">Ya da kodu paylaş. Arkadaşların bunu herhangi bir Xalflix uygulamasında Birlikte izle bölümüne girebilir.</string>
     <string name="party_invite_qr">Birlikte izle davet QR kodu</string>
     <string name="party_phone_chat_note">Sohbet etmek için telefonunda bu profille Birlikte izle\'yi aç.</string>
     <string name="party_pause_requested">Telefondan duraklatıldı</string>

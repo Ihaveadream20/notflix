@@ -23,7 +23,7 @@
     <string name="plex_pin_wrong">PIN salah. Coba lagi.</string>
     <string name="plex_signing_in">Masuk…</string>
     <string name="plex_add_description">Masuk dengan akun Plex Anda.</string>
-    <string name="plex_sign_in_subtitle">Masuk di plex.tv. Kata sandi Plex Anda tidak pernah dimasukkan di Notflix.</string>
+    <string name="plex_sign_in_subtitle">Masuk di plex.tv. Kata sandi Plex Anda tidak pernah dimasukkan di Xalflix.</string>
     <string name="plex_code_starting">Menyiapkan…</string>
     <string name="plex_code_instructions">Di perangkat lain, buka %1$s, masuk ke Plex, lalu masukkan kode ini.</string>
     <string name="plex_code_expired">Proses masuk ini sudah kedaluwarsa.</string>

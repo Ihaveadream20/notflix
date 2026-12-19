@@ -37,7 +37,7 @@ class AppearanceSnapshot @Inject constructor(
             profiles.activeProfileReady.first { it }
         }
         if (ready == null) {
-            Log.w(TAG, "Profile state unavailable after ${PROFILE_READY_TIMEOUT_MS} ms; assuming Notflix")
+            Log.w(TAG, "Profile state unavailable after ${PROFILE_READY_TIMEOUT_MS} ms; assuming Xalflix")
             return true
         }
         val profileId = profiles.persistedAppearanceProfile.value?.profileId
@@ -49,7 +49,7 @@ class AppearanceSnapshot @Inject constructor(
             // A read error arrives as failed=true (the store emits a fallback instead of throwing);
             // treating it as Nuvio would let the background job fetch NuvioTV under Notflix.
             if (read.failed) {
-                Log.w(TAG, "Appearance read failed for profile $profileId; assuming Notflix")
+                Log.w(TAG, "Appearance read failed for profile $profileId; assuming Xalflix")
                 true
             } else {
                 AppearancePolicy.effective(read.requested) == AppAppearance.NOTFLIX
@@ -57,7 +57,7 @@ class AppearanceSnapshot @Inject constructor(
         } catch (error: CancellationException) {
             throw error
         } catch (error: Exception) {
-            Log.w(TAG, "Appearance read failed for profile $profileId; assuming Notflix", error)
+            Log.w(TAG, "Appearance read failed for profile $profileId; assuming Xalflix", error)
             true
         }
     }

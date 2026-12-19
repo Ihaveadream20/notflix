@@ -24,7 +24,7 @@
     <string name="extras_quick_pick_empty">பொருந்தும் தலைப்புகள் இன்னும் ஏற்றப்படவில்லை.</string>
     <string name="extras_send_to_tv">TV-க்கு அனுப்பு</string>
     <string name="extras_tv_remote_title">TV ரிமோட் &amp; விசைப்பலகை</string>
-    <string name="extras_tv_pair_hint">Notflix TV (தேடல் → QR ஐகான்) முகவரி மற்றும் குறியீட்டை உள்ளிடவும்</string>
+    <string name="extras_tv_pair_hint">Xalflix TV (தேடல் → QR ஐகான்) முகவரி மற்றும் குறியீட்டை உள்ளிடவும்</string>
     <string name="extras_tv_address_label">TV முகவரி (எ.கா. 192.168.1.50:8097)</string>
     <string name="extras_tv_code_label">இணைப்புக் குறியீடு</string>
     <string name="extras_tv_connect">சேமித்து இணை</string>

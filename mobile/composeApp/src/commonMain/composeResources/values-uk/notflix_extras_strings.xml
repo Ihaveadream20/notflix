@@ -24,7 +24,7 @@
     <string name="extras_quick_pick_empty">Відповідних фільмів поки не завантажено.</string>
     <string name="extras_send_to_tv">Надіслати на ТБ</string>
     <string name="extras_tv_remote_title">Пульт і клавіатура ТБ</string>
-    <string name="extras_tv_pair_hint">Введіть адресу та код із Notflix TV (Пошук → значок QR)</string>
+    <string name="extras_tv_pair_hint">Введіть адресу та код із Xalflix TV (Пошук → значок QR)</string>
     <string name="extras_tv_address_label">Адреса ТБ (напр. 192.168.1.50:8097)</string>
     <string name="extras_tv_code_label">Код прив'язки</string>
     <string name="extras_tv_connect">Зберегти й підключити</string>

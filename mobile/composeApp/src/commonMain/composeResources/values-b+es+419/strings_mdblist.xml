@@ -36,7 +36,7 @@
     <string name="library_list_delete_failed">No se pudo eliminar la lista</string>
     <string name="library_list_link">Enlace</string>
     <string name="library_list_friends">Amigos</string>
-    <!-- Notflix: Spanish base fallback for es-419 -->
+    <!-- Xalflix: Spanish base fallback for es-419 -->
     <string name="settings_mdb_ratings_credentials_required">Conecta MDBList en Seguimiento o introduce una clave API para obtener calificaciones.</string>
     <string name="settings_mdb_ratings_key_override_description">La clave API sustituye a tu cuenta conectada para obtener calificaciones. Bórrala y guarda para volver a usar la cuenta conectada.</string>
     <string name="tracking_source_mdblist">MDBList</string>

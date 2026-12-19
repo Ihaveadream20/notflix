@@ -21,7 +21,7 @@
     <string name="quick_pick_details">詳細を見る</string>
     <string name="quick_pick_empty">条件に合う作品がまだ読み込まれていません。</string>
     <string name="companion_title">スマホリモコン＆キーボード</string>
-    <string name="companion_subtitle">スマホでスキャンするか同じWi-Fiでこのアドレスを開くと、検索入力・再生操作・Notflix Mobileからのキャストが使えます。</string>
+    <string name="companion_subtitle">スマホでスキャンするか同じWi-Fiでこのアドレスを開くと、検索入力・再生操作・Xalflix Mobileからのキャストが使えます。</string>
     <string name="companion_pair_code">コード: %1$s</string>
     <string name="companion_no_wifi">スマホを連携するにはTVをWi-Fiまたは有線LANに接続してください。</string>
     <string name="companion_blocked_kids">キッズプロフィールの年齢制限によりブロックされました。</string>
@@ -63,8 +63,8 @@
     <string name="extras_accent_orange">オレンジ</string>
     <string name="extras_accent_pink">ピンク</string>
     <string name="extras_search_keyboard_title">検索キーボード</string>
-    <string name="extras_search_keyboard_desc">画面上のNotflixキーボード、またはテレビのキーボード（Gboardとマイク）を開くテキスト欄</string>
-    <string name="extras_search_keyboard_notflix">Notflixキーボード</string>
+    <string name="extras_search_keyboard_desc">画面上のXalflixキーボード、またはテレビのキーボード（Gboardとマイク）を開くテキスト欄</string>
+    <string name="extras_search_keyboard_notflix">Xalflixキーボード</string>
     <string name="extras_search_keyboard_system">システムキーボード</string>
     <string name="companion_web_enter_code">リモコンを接続するには、テレビに表示されている6文字のコードを入力してください。</string>
     <string name="companion_web_code_placeholder">コード (例: A1B2C3)</string>

@@ -31,7 +31,7 @@
     <!-- Send to TV + Remote -->
     <string name="extras_send_to_tv">Send to TV</string>
     <string name="extras_tv_remote_title">TV Remote &amp; Keyboard</string>
-    <string name="extras_tv_pair_hint">Enter your TV address and code from Notflix TV Search → QR icon</string>
+    <string name="extras_tv_pair_hint">Enter your TV address and code from Xalflix TV Search → QR icon</string>
     <string name="extras_tv_address_label">TV address (e.g. 192.168.1.50:8097)</string>
     <string name="extras_tv_code_label">Pairing code</string>
     <string name="extras_tv_connect">Save &amp; Connect</string>

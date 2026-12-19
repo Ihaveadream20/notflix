@@ -5,7 +5,7 @@
     <string name="party_start_title">Assistir juntos</string>
     <string name="party_start_description">Convide seus amigos. Cada um reproduz a partir das próprias fontes e todos ficam sincronizados.</string>
     <string name="party_start_action">Iniciar sessão</string>
-    <string name="party_sign_in_required">Entre na sua conta Notflix para assistir juntos.</string>
+    <string name="party_sign_in_required">Entre na sua conta Xalflix para assistir juntos.</string>
     <string name="party_unavailable">O recurso Assistir juntos não está disponível agora.</string>
     <string name="party_experimental">O recurso Assistir juntos é experimental e pode não funcionar como esperado.</string>
     <string name="party_code_label">Código da sessão</string>
@@ -73,7 +73,7 @@
     <string name="party_share_unavailable">Esta fonte não pode ser compartilhada.</string>
     <string name="party_shared_by">Compartilhado por %1$s</string>
     <string name="party_invite_scan">Escaneie com um celular para entrar</string>
-    <string name="party_invite_share">Ou compartilhe o código. Seus amigos podem digitá-lo em Assistir juntos em qualquer app Notflix.</string>
+    <string name="party_invite_share">Ou compartilhe o código. Seus amigos podem digitá-lo em Assistir juntos em qualquer app Xalflix.</string>
     <string name="party_invite_qr">QR code de convite para assistir juntos</string>
     <string name="party_phone_chat_note">Abra Assistir juntos no celular com este perfil para conversar.</string>
     <string name="party_pause_requested">Pausado pelo celular</string>

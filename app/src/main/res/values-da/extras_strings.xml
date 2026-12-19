@@ -21,7 +21,7 @@
     <string name="quick_pick_details">Flere oplysninger</string>
     <string name="quick_pick_empty">Ingen matchende titler indlæst endnu.</string>
     <string name="companion_title">Mobilfjernbetjening &amp; tastatur</string>
-    <string name="companion_subtitle">Scan med telefonen eller åbn adressen på samme Wi-Fi for at søge, styre afspilning eller sende fra Notflix Mobile.</string>
+    <string name="companion_subtitle">Scan med telefonen eller åbn adressen på samme Wi-Fi for at søge, styre afspilning eller sende fra Xalflix Mobile.</string>
     <string name="companion_pair_code">Kode: %1$s</string>
     <string name="companion_no_wifi">Forbind TV\'et til Wi-Fi eller Ethernet for at parre en telefon.</string>
     <string name="companion_blocked_kids">Blokeret af børneprofilens aldersgrænse.</string>
@@ -63,8 +63,8 @@
     <string name="extras_accent_orange">Orange</string>
     <string name="extras_accent_pink">Pink</string>
     <string name="extras_search_keyboard_title">Søgetastatur</string>
-    <string name="extras_search_keyboard_desc">Notflix-tastatur på skærmen eller et tekstfelt, der åbner tv’ets tastatur (Gboard og mikrofon)</string>
-    <string name="extras_search_keyboard_notflix">Notflix-tastatur</string>
+    <string name="extras_search_keyboard_desc">Xalflix-tastatur på skærmen eller et tekstfelt, der åbner tv’ets tastatur (Gboard og mikrofon)</string>
+    <string name="extras_search_keyboard_notflix">Xalflix-tastatur</string>
     <string name="extras_search_keyboard_system">Systemtastatur</string>
     <string name="companion_web_enter_code">Indtast den 6-tegns kode, der vises på dit TV, for at tilslutte fjernbetjeningen.</string>
     <string name="companion_web_code_placeholder">Kode (f.eks. A1B2C3)</string>

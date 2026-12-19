@@ -79,7 +79,7 @@
     <string name="plex_pin_wrong">رمز PIN غير صحيح. حاول مرة أخرى.</string>
     <string name="plex_signing_in">جارٍ تسجيل الدخول…</string>
     <string name="plex_add_description">سجّل الدخول بحسابك في Plex.</string>
-    <string name="plex_sign_in_subtitle">سجّل الدخول على plex.tv. لا تُدخل كلمة مرور Plex في Notflix أبدًا.</string>
+    <string name="plex_sign_in_subtitle">سجّل الدخول على plex.tv. لا تُدخل كلمة مرور Plex في Xalflix أبدًا.</string>
     <string name="plex_code_starting">جارٍ التحضير…</string>
     <string name="plex_code_instructions">على جهاز آخر، افتح %1$s وسجّل الدخول إلى Plex وأدخل هذا الرمز.</string>
     <string name="plex_code_expired">انتهت صلاحية تسجيل الدخول هذا.</string>

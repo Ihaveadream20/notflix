@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Notflix mobile translations. -->
+    <!-- Xalflix mobile translations. -->
     <string name="notflix_nav_home">الرئيسية</string>
     <string name="notflix_nav_search">بحث</string>
-    <string name="notflix_nav_my">Notflix الخاص بي</string>
+    <string name="notflix_nav_my">Xalflix الخاص بي</string>
     <string name="notflix_nav_settings">الإعدادات</string>
     <string name="notflix_appearance_section">المظهر</string>
-    <string name="notflix_appearance_notflix">Notflix</string>
+    <string name="notflix_appearance_notflix">Xalflix</string>
     <string name="notflix_appearance_nuvio">Nuvio</string>
-    <string name="notflix_appearance_description">Notflix هو المظهر الافتراضي. مع Nuvio يظهر التطبيق تمامًا مثل Nuvio Mobile.</string>
+    <string name="notflix_appearance_description">Xalflix هو المظهر الافتراضي. مع Nuvio يظهر التطبيق تمامًا مثل Nuvio Mobile.</string>
     <string name="notflix_appearance_active">مفعّل: %1$s</string>
     <string name="notflix_home_series">مسلسلات</string>
     <string name="notflix_home_movies">أفلام</string>
@@ -164,7 +164,7 @@
     <string name="notflix_tv_trakt_error_failed_start_code">فشل بدء ربط Trakt (%1$d)</string>
     <string name="notflix_tv_trakt_error_token_polling_failed_code">فشل فحص رمز الدخول (%1$d)</string>
     <string name="notflix_tv_airing_this_week">يُبث هذا الأسبوع</string>
-    <string name="notflix_tv_home_collection_title">رئيسية Notflix</string>
+    <string name="notflix_tv_home_collection_title">رئيسية Xalflix</string>
     <string name="notflix_tv_home_folder_popular_movies">أفلام شائعة</string>
     <string name="notflix_tv_home_folder_popular_series">مسلسلات شائعة</string>
     <string name="notflix_tv_home_folder_animated_movies">أفلام رسوم متحركة</string>
@@ -201,7 +201,7 @@
     <string name="notflix_tv_wikipedia_help">هذا الملف الشخصي والجهاز فقط. فتح تفاصيل مؤهلة يستعلم Wikidata وWikipedia بمعرّفه العلني وعنوان المقال. أوقفه لإيقاف هذه الطلبات الخارجية.</string>
     <string name="notflix_tv_calendar_title">التقويم</string>
     <string name="notflix_tv_calendar_source_trakt">من حساب Trakt الخاص بك</string>
-    <string name="notflix_tv_calendar_source_nuvio">من مسلسلاتك على Notflix</string>
+    <string name="notflix_tv_calendar_source_nuvio">من مسلسلاتك على Xalflix</string>
     <string name="notflix_tv_calendar_empty">لا إصدارات لمسلسلاتك في الثلاثين يومًا القادمة</string>
     <string name="notflix_tv_calendar_today">اليوم</string>
     <string name="notflix_tv_calendar_tomorrow">غدًا</string>

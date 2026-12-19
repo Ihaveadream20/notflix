@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Notflix mobile translations. -->
+    <!-- Xalflix mobile translations. -->
     <string name="notflix_nav_home">首页</string>
     <string name="notflix_nav_search">搜索</string>
-    <string name="notflix_nav_my">我的 Notflix</string>
+    <string name="notflix_nav_my">我的 Xalflix</string>
     <string name="notflix_nav_settings">设置</string>
     <string name="notflix_appearance_section">外观</string>
-    <string name="notflix_appearance_notflix">Notflix</string>
+    <string name="notflix_appearance_notflix">Xalflix</string>
     <string name="notflix_appearance_nuvio">Nuvio</string>
-    <string name="notflix_appearance_description">Notflix 是默认外观。Nuvio 外观与 Nuvio Mobile 完全一致。</string>
+    <string name="notflix_appearance_description">Xalflix 是默认外观。Nuvio 外观与 Nuvio Mobile 完全一致。</string>
     <string name="notflix_appearance_active">启用：%1$s</string>
     <string name="notflix_home_series">剧集</string>
     <string name="notflix_home_movies">电影</string>
@@ -159,7 +159,7 @@
     <string name="notflix_tv_trakt_error_failed_start_code">启动 Trakt 验证失败 (%1$d)</string>
     <string name="notflix_tv_trakt_error_token_polling_failed_code">令牌轮询失败 (%1$d)</string>
     <string name="notflix_tv_airing_this_week">本周播出</string>
-    <string name="notflix_tv_home_collection_title">Notflix 首页</string>
+    <string name="notflix_tv_home_collection_title">Xalflix 首页</string>
     <string name="notflix_tv_home_folder_popular_movies">热门电影</string>
     <string name="notflix_tv_home_folder_popular_series">热门剧集</string>
     <string name="notflix_tv_home_folder_animated_movies">动画电影</string>
@@ -196,7 +196,7 @@
     <string name="notflix_tv_wikipedia_help">仅此配置文件和设备。打开符合条件的详情页时，会使用其公开标识符和条目标题查询 Wikidata 和Wikipedia。关闭以停止这些外部请求。</string>
     <string name="notflix_tv_calendar_title">日历</string>
     <string name="notflix_tv_calendar_source_trakt">来自你的 Trakt 账户</string>
-    <string name="notflix_tv_calendar_source_nuvio">来自你的 Notflix 剧集</string>
+    <string name="notflix_tv_calendar_source_nuvio">来自你的 Xalflix 剧集</string>
     <string name="notflix_tv_calendar_empty">未来 30 天内你的剧集没有新上线</string>
     <string name="notflix_tv_calendar_today">今天</string>
     <string name="notflix_tv_calendar_tomorrow">明天</string>

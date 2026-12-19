@@ -5,7 +5,7 @@
     <string name="party_start_title">Смотрите вместе</string>
     <string name="party_start_description">Пригласите друзей. Каждый воспроизводит из своих источников, и просмотр остаётся синхронным.</string>
     <string name="party_start_action">Начать совместный просмотр</string>
-    <string name="party_sign_in_required">Войдите в аккаунт Notflix, чтобы смотреть вместе.</string>
+    <string name="party_sign_in_required">Войдите в аккаунт Xalflix, чтобы смотреть вместе.</string>
     <string name="party_unavailable">Совместный просмотр сейчас недоступен.</string>
     <string name="party_experimental">Совместный просмотр экспериментальный и может работать не так, как ожидается.</string>
     <string name="party_code_label">Код комнаты</string>
@@ -73,7 +73,7 @@
     <string name="party_share_unavailable">Этим потоком нельзя поделиться.</string>
     <string name="party_shared_by">Поделился(-ась): %1$s</string>
     <string name="party_invite_scan">Отсканируйте телефоном, чтобы присоединиться</string>
-    <string name="party_invite_share">Или поделитесь кодом. Друзья могут ввести его в разделе «Смотреть вместе» в любом приложении Notflix.</string>
+    <string name="party_invite_share">Или поделитесь кодом. Друзья могут ввести его в разделе «Смотреть вместе» в любом приложении Xalflix.</string>
     <string name="party_invite_qr">QR-код приглашения на совместный просмотр</string>
     <string name="party_phone_chat_note">Чтобы общаться в чате, откройте «Смотреть вместе» на телефоне с этим профилем.</string>
     <string name="party_pause_requested">Пауза с телефона</string>

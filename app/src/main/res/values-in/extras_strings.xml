@@ -21,7 +21,7 @@
     <string name="quick_pick_details">Info selengkapnya</string>
     <string name="quick_pick_empty">Belum ada judul yang cocok dimuat.</string>
     <string name="companion_title">Remote &amp; Keyboard Ponsel</string>
-    <string name="companion_subtitle">Pindai dengan ponsel atau buka alamat ini di Wi-Fi yang sama untuk mengetik pencarian, mengontrol pemutaran, atau kirim dari Notflix Mobile.</string>
+    <string name="companion_subtitle">Pindai dengan ponsel atau buka alamat ini di Wi-Fi yang sama untuk mengetik pencarian, mengontrol pemutaran, atau kirim dari Xalflix Mobile.</string>
     <string name="companion_pair_code">Kode: %1$s</string>
     <string name="companion_no_wifi">Hubungkan TV ke Wi-Fi atau Ethernet untuk memasangkan ponsel.</string>
     <string name="companion_blocked_kids">Diblokir oleh batas usia profil Anak yang aktif.</string>
@@ -63,8 +63,8 @@
     <string name="extras_accent_orange">Oranye</string>
     <string name="extras_accent_pink">Merah muda</string>
     <string name="extras_search_keyboard_title">Keyboard pencarian</string>
-    <string name="extras_search_keyboard_desc">Keyboard Notflix di layar, atau kolom teks yang membuka keyboard TV-mu (Gboard dan mikrofonnya)</string>
-    <string name="extras_search_keyboard_notflix">Keyboard Notflix</string>
+    <string name="extras_search_keyboard_desc">Keyboard Xalflix di layar, atau kolom teks yang membuka keyboard TV-mu (Gboard dan mikrofonnya)</string>
+    <string name="extras_search_keyboard_notflix">Keyboard Xalflix</string>
     <string name="extras_search_keyboard_system">Keyboard sistem</string>
     <string name="companion_web_enter_code">Masukkan kode 6 karakter yang tampil di TV untuk menghubungkan remote.</string>
     <string name="companion_web_code_placeholder">Kode (mis. A1B2C3)</string>

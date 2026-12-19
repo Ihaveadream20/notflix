@@ -21,7 +21,7 @@ internal data class NotflixSettingsRowFilter(val ids: Set<String>, val hideLabel
 internal val LocalNotflixSettingsRows = staticCompositionLocalOf<NotflixSettingsRowFilter?> { null }
 internal val LocalNotflixSettingsFrame = staticCompositionLocalOf { false }
 internal val LocalNotflixSettingsFocus = staticCompositionLocalOf<NotflixSettingsFocus?> { null }
-internal val NotflixSettingsRowId = SemanticsPropertyKey<String>("NotflixSettingsRowId")
+internal val NotflixSettingsRowId = SemanticsPropertyKey<String>("XalflixSettingsRowId")
 
 /** Non-snapshot focus bookkeeping: moving the remote does not invalidate the whole settings pane. */
 internal class NotflixSettingsFocus(val rememberRow: (String) -> Unit) {

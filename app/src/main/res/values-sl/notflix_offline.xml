@@ -4,7 +4,7 @@
     <string name="notflix_offline_receive">Prejmi iz telefona</string>
     <string name="notflix_offline_new_code">Osveži kodo</string>
     <string name="notflix_offline_pairing">Ročni vnos: %1$s · %2$s. Koda velja 5 minut.</string>
-    <string name="notflix_offline_scan">Skenirajte s kamero telefona, da odprete prenose Notflix.</string>
+    <string name="notflix_offline_scan">Skenirajte s kamero telefona, da odprete prenose Xalflix.</string>
     <string name="notflix_offline_expired">Seja je potekla. Za ponovno povezavo izberite Prejmi iz telefona.</string>
     <string name="notflix_offline_empty">Prenesite videoposnetek iz Virov ali ga pošljite s telefona.</string>
     <string name="notflix_offline_profile">Prenosi v tem profilu niso na voljo.</string>

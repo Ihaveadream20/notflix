@@ -24,7 +24,7 @@
     <string name="extras_quick_pick_empty">Nog geen passende titels geladen.</string>
     <string name="extras_send_to_tv">Stuur naar tv</string>
     <string name="extras_tv_remote_title">Tv-afstandsbediening &amp; toetsenbord</string>
-    <string name="extras_tv_pair_hint">Voer het adres en de code in uit Notflix TV (Zoeken → QR-icoon)</string>
+    <string name="extras_tv_pair_hint">Voer het adres en de code in uit Xalflix TV (Zoeken → QR-icoon)</string>
     <string name="extras_tv_address_label">Tv-adres (bijv. 192.168.1.50:8097)</string>
     <string name="extras_tv_code_label">Koppelcode</string>
     <string name="extras_tv_connect">Opslaan &amp; verbinden</string>

@@ -21,7 +21,7 @@
     <string name="quick_pick_details">مزيد من المعلومات</string>
     <string name="quick_pick_empty">لم يتم تحميل عناوين مطابقة بعد.</string>
     <string name="companion_title">ريموت ولوحة مفاتيح من الهاتف</string>
-    <string name="companion_subtitle">امسح الرمز بهاتفك أو افتح العنوان على نفس شبكة Wi-Fi للبحث أو التحكم بالتشغيل أو الإرسال من Notflix Mobile.</string>
+    <string name="companion_subtitle">امسح الرمز بهاتفك أو افتح العنوان على نفس شبكة Wi-Fi للبحث أو التحكم بالتشغيل أو الإرسال من Xalflix Mobile.</string>
     <string name="companion_pair_code">الرمز: %1$s</string>
     <string name="companion_no_wifi">صِل التلفاز بشبكة Wi-Fi أو Ethernet لاقتران الهاتف.</string>
     <string name="companion_blocked_kids">محظور بواسطة حد العمر لملف الأطفال.</string>
@@ -63,8 +63,8 @@
     <string name="extras_accent_orange">برتقالي</string>
     <string name="extras_accent_pink">وردي</string>
     <string name="extras_search_keyboard_title">لوحة مفاتيح البحث</string>
-    <string name="extras_search_keyboard_desc">لوحة مفاتيح Notflix على الشاشة، أو حقل نص يفتح لوحة مفاتيح التلفزيون (Gboard والميكروفون)</string>
-    <string name="extras_search_keyboard_notflix">لوحة مفاتيح Notflix</string>
+    <string name="extras_search_keyboard_desc">لوحة مفاتيح Xalflix على الشاشة، أو حقل نص يفتح لوحة مفاتيح التلفزيون (Gboard والميكروفون)</string>
+    <string name="extras_search_keyboard_notflix">لوحة مفاتيح Xalflix</string>
     <string name="extras_search_keyboard_system">لوحة مفاتيح النظام</string>
     <string name="companion_web_enter_code">أدخل الرمز المكوّن من 6 أحرف الظاهر على التلفاز لتوصيل الريموت.</string>
     <string name="companion_web_code_placeholder">الرمز (مثال A1B2C3)</string>

@@ -21,7 +21,7 @@
     <string name="quick_pick_details">Më shumë informacion</string>
     <string name="quick_pick_empty">Nuk është ngarkuar ende asnjë titull që përputhet.</string>
     <string name="companion_title">Telekomandë dhe tastierë nga telefoni</string>
-    <string name="companion_subtitle">Skanoni me telefon ose hapni këtë adresë në të njëjtin Wi-Fi për të kërkuar, kontrolluar luajtjen ose dërguar nga Notflix Mobile.</string>
+    <string name="companion_subtitle">Skanoni me telefon ose hapni këtë adresë në të njëjtin Wi-Fi për të kërkuar, kontrolluar luajtjen ose dërguar nga Xalflix Mobile.</string>
     <string name="companion_pair_code">Kodi: %1$s</string>
     <string name="companion_no_wifi">Lidhni TV me Wi-Fi ose Ethernet për të çiftuar një telefon.</string>
     <string name="companion_blocked_kids">Bllokuar nga kufiri i moshës së profilit të fëmijëve.</string>
@@ -63,8 +63,8 @@
     <string name="extras_accent_orange">Portokalli</string>
     <string name="extras_accent_pink">Rozë</string>
     <string name="extras_search_keyboard_title">Tastiera e kërkimit</string>
-    <string name="extras_search_keyboard_desc">Tastiera e Notflix në ekran, ose një fushë teksti që hap tastierën e televizorit (Gboard dhe mikrofoni)</string>
-    <string name="extras_search_keyboard_notflix">Tastiera e Notflix</string>
+    <string name="extras_search_keyboard_desc">Tastiera e Xalflix në ekran, ose një fushë teksti që hap tastierën e televizorit (Gboard dhe mikrofoni)</string>
+    <string name="extras_search_keyboard_notflix">Tastiera e Xalflix</string>
     <string name="extras_search_keyboard_system">Tastiera e sistemit</string>
     <string name="companion_web_enter_code">Shkruani kodin 6-karakterësh të shfaqur në TV për të lidhur telekomandën.</string>
     <string name="companion_web_code_placeholder">Kodi (p.sh. A1B2C3)</string>

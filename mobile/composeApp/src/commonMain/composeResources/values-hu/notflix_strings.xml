@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Notflix mobile translations. -->
+    <!-- Xalflix mobile translations. -->
     <string name="notflix_nav_home">Kezdőlap</string>
     <string name="notflix_nav_search">Keresés</string>
-    <string name="notflix_nav_my">Saját Notflix</string>
+    <string name="notflix_nav_my">Saját Xalflix</string>
     <string name="notflix_nav_settings">Beállítások</string>
     <string name="notflix_appearance_section">Megjelenés</string>
-    <string name="notflix_appearance_notflix">Notflix</string>
+    <string name="notflix_appearance_notflix">Xalflix</string>
     <string name="notflix_appearance_nuvio">Nuvio</string>
-    <string name="notflix_appearance_description">A Notflix az alapértelmezett megjelenés. Nuvióval az alkalmazás pontosan úgy néz ki, mint a Nuvio Mobile.</string>
+    <string name="notflix_appearance_description">A Xalflix az alapértelmezett megjelenés. Nuvióval az alkalmazás pontosan úgy néz ki, mint a Nuvio Mobile.</string>
     <string name="notflix_appearance_active">Aktív: %1$s</string>
     <string name="notflix_home_series">Sorozatok</string>
     <string name="notflix_home_movies">Filmek</string>
@@ -160,7 +160,7 @@
     <string name="notflix_tv_trakt_error_failed_start_code">A Trakt hitelesítés indítása sikertelen (%1$d)</string>
     <string name="notflix_tv_trakt_error_token_polling_failed_code">A token lekérése sikertelen (%1$d)</string>
     <string name="notflix_tv_airing_this_week">Ezen a héten sugározzák</string>
-    <string name="notflix_tv_home_collection_title">Notflix kezdőlap</string>
+    <string name="notflix_tv_home_collection_title">Xalflix kezdőlap</string>
     <string name="notflix_tv_home_folder_popular_movies">Népszerű filmek</string>
     <string name="notflix_tv_home_folder_popular_series">Népszerű sorozatok</string>
     <string name="notflix_tv_home_folder_animated_movies">Animációs filmek</string>
@@ -197,7 +197,7 @@
     <string name="notflix_tv_wikipedia_help">Csak ez a profil és eszköz. Egy megfelelő részletoldal megnyitásakor a Wikidata és a Wikipedia lekérdezése történik a nyilvános azonosítóval és a szócikk címével. Kapcsolja ki ezeknek a külső kéréseknek a leállításához.</string>
     <string name="notflix_tv_calendar_title">Naptár</string>
     <string name="notflix_tv_calendar_source_trakt">A Trakt-fiókjából</string>
-    <string name="notflix_tv_calendar_source_nuvio">A Notflix-sorozataiból</string>
+    <string name="notflix_tv_calendar_source_nuvio">A Xalflix-sorozataiból</string>
     <string name="notflix_tv_calendar_empty">Nincs megjelenés a sorozataiból a következő 30 napban</string>
     <string name="notflix_tv_calendar_today">Ma</string>
     <string name="notflix_tv_calendar_tomorrow">Holnap</string>

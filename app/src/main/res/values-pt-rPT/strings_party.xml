@@ -5,7 +5,7 @@
     <string name="party_start_title">Ver em conjunto</string>
     <string name="party_start_description">Convida os teus amigos. Cada um reproduz a partir das suas próprias fontes e todos ficam sincronizados.</string>
     <string name="party_start_action">Iniciar sessão de grupo</string>
-    <string name="party_sign_in_required">Inicia sessão na tua conta Notflix para ver em grupo.</string>
+    <string name="party_sign_in_required">Inicia sessão na tua conta Xalflix para ver em grupo.</string>
     <string name="party_unavailable">Ver em grupo não está disponível neste momento.</string>
     <string name="party_experimental">Ver em grupo é experimental e pode não funcionar como esperado.</string>
     <string name="party_code_label">Código do grupo</string>
@@ -73,7 +73,7 @@
     <string name="party_share_unavailable">Este stream não pode ser partilhado.</string>
     <string name="party_shared_by">Partilhado por %1$s</string>
     <string name="party_invite_scan">Lê com um telemóvel para entrar</string>
-    <string name="party_invite_share">Ou partilha o código. Os amigos podem introduzi-lo em Ver em grupo em qualquer app Notflix.</string>
+    <string name="party_invite_share">Ou partilha o código. Os amigos podem introduzi-lo em Ver em grupo em qualquer app Xalflix.</string>
     <string name="party_invite_qr">Código QR de convite para ver em grupo</string>
     <string name="party_phone_chat_note">Abre Ver em grupo no telemóvel com este perfil para conversar.</string>
     <string name="party_pause_requested">Pausado a partir do telemóvel</string>

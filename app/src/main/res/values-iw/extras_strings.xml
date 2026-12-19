@@ -21,7 +21,7 @@
     <string name="quick_pick_details">מידע נוסף</string>
     <string name="quick_pick_empty">עדיין לא נטענו כותרים מתאימים.</string>
     <string name="companion_title">שלט ומקלדת מהטלפון</string>
-    <string name="companion_subtitle">סרקו בטלפון או פתחו את הכתובת באותו Wi-Fi כדי לחפש, לשלוט בניגון או לשדר מ-Notflix Mobile.</string>
+    <string name="companion_subtitle">סרקו בטלפון או פתחו את הכתובת באותו Wi-Fi כדי לחפש, לשלוט בניגון או לשדר מ-Xalflix Mobile.</string>
     <string name="companion_pair_code">קוד: %1$s</string>
     <string name="companion_no_wifi">חברו את הטלוויזיה ל-Wi-Fi או Ethernet כדי לקשר טלפון.</string>
     <string name="companion_blocked_kids">נחסם לפי מגבלת הגיל של פרופיל הילדים.</string>
@@ -63,8 +63,8 @@
     <string name="extras_accent_orange">כתום</string>
     <string name="extras_accent_pink">ורוד</string>
     <string name="extras_search_keyboard_title">מקלדת חיפוש</string>
-    <string name="extras_search_keyboard_desc">מקלדת Notflix על המסך, או שדה טקסט שפותח את המקלדת של הטלוויזיה (Gboard והמיקרופון)</string>
-    <string name="extras_search_keyboard_notflix">מקלדת Notflix</string>
+    <string name="extras_search_keyboard_desc">מקלדת Xalflix על המסך, או שדה טקסט שפותח את המקלדת של הטלוויזיה (Gboard והמיקרופון)</string>
+    <string name="extras_search_keyboard_notflix">מקלדת Xalflix</string>
     <string name="extras_search_keyboard_system">מקלדת המערכת</string>
     <string name="companion_web_enter_code">הזן את הקוד בן 6 התווים המוצג בטלוויזיה כדי לחבר את השלט.</string>
     <string name="companion_web_code_placeholder">קוד (למשל A1B2C3)</string>
