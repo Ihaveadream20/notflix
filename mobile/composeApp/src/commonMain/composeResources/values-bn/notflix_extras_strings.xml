@@ -24,7 +24,7 @@
     <string name="extras_quick_pick_empty">এখনও মানানসই কোনো শিরোনাম লোড হয়নি।</string>
     <string name="extras_send_to_tv">TV-তে পাঠান</string>
     <string name="extras_tv_remote_title">TV রিমোট ও কীবোর্ড</string>
-    <string name="extras_tv_pair_hint">Notflix TV (খুঁজুন → QR আইকন) থেকে TV ঠিকানা ও কোড লিখুন</string>
+    <string name="extras_tv_pair_hint">Xalflix TV (খুঁজুন → QR আইকন) থেকে TV ঠিকানা ও কোড লিখুন</string>
     <string name="extras_tv_address_label">TV ঠিকানা (যেমন 192.168.1.50:8097)</string>
     <string name="extras_tv_code_label">পেয়ারিং কোড</string>
     <string name="extras_tv_connect">সংরক্ষণ ও সংযোগ</string>

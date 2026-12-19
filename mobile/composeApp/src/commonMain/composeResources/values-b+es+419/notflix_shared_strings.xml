@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Notflix mobile translations. -->
+    <!-- Xalflix mobile translations. -->
     <string name="action_back">Atrás</string>
     <string name="settings_appearance_app_language_device">Idioma del dispositivo</string>
     <string name="lang_albanian">albanés</string>

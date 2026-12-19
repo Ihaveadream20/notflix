@@ -24,7 +24,7 @@
     <string name="extras_quick_pick_empty">Még nincs betöltve megfelelő cím.</string>
     <string name="extras_send_to_tv">Küldés TV-re</string>
     <string name="extras_tv_remote_title">TV távirányító és billentyűzet</string>
-    <string name="extras_tv_pair_hint">Add meg a Notflix TV-n látható címet és kódot (Keresés → QR ikon)</string>
+    <string name="extras_tv_pair_hint">Add meg a Xalflix TV-n látható címet és kódot (Keresés → QR ikon)</string>
     <string name="extras_tv_address_label">TV cím (pl. 192.168.1.50:8097)</string>
     <string name="extras_tv_code_label">Párosítási kód</string>
     <string name="extras_tv_connect">Mentés és csatlakozás</string>

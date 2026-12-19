@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Notflix mobile translations. -->
+    <!-- Xalflix mobile translations. -->
     <string name="notflix_nav_home">Главная</string>
     <string name="notflix_nav_search">Поиск</string>
-    <string name="notflix_nav_my">Мой Notflix</string>
+    <string name="notflix_nav_my">Мой Xalflix</string>
     <string name="notflix_nav_settings">Настройки</string>
     <string name="notflix_appearance_section">Внешний вид</string>
-    <string name="notflix_appearance_notflix">Notflix</string>
+    <string name="notflix_appearance_notflix">Xalflix</string>
     <string name="notflix_appearance_nuvio">Nuvio</string>
-    <string name="notflix_appearance_description">Notflix — оформление по умолчанию. С Nuvio приложение выглядит точно как Nuvio Mobile.</string>
+    <string name="notflix_appearance_description">Xalflix — оформление по умолчанию. С Nuvio приложение выглядит точно как Nuvio Mobile.</string>
     <string name="notflix_appearance_active">Активно: %1$s</string>
     <string name="notflix_home_series">Сериалы</string>
     <string name="notflix_home_movies">Фильмы</string>
@@ -162,7 +162,7 @@
     <string name="notflix_tv_trakt_error_failed_start_code">Не удалось запустить авторизацию Trakt (%1$d)</string>
     <string name="notflix_tv_trakt_error_token_polling_failed_code">Ошибка получения токена (%1$d)</string>
     <string name="notflix_tv_airing_this_week">В эфире на этой неделе</string>
-    <string name="notflix_tv_home_collection_title">Главная Notflix</string>
+    <string name="notflix_tv_home_collection_title">Главная Xalflix</string>
     <string name="notflix_tv_home_folder_popular_movies">Популярные фильмы</string>
     <string name="notflix_tv_home_folder_popular_series">Популярные сериалы</string>
     <string name="notflix_tv_home_folder_animated_movies">Анимационные фильмы</string>
@@ -199,7 +199,7 @@
     <string name="notflix_tv_wikipedia_help">Только этот профиль и устройство. При открытии подходящей страницы выполняются запросы к Wikidata и Wikipedia с публичным идентификатором и названием статьи. Отключите, чтобы остановить эти внешние запросы.</string>
     <string name="notflix_tv_calendar_title">Календарь</string>
     <string name="notflix_tv_calendar_source_trakt">Из вашего аккаунта Trakt</string>
-    <string name="notflix_tv_calendar_source_nuvio">Из ваших сериалов в Notflix</string>
+    <string name="notflix_tv_calendar_source_nuvio">Из ваших сериалов в Xalflix</string>
     <string name="notflix_tv_calendar_empty">Нет премьер ваших сериалов в ближайшие 30 дней</string>
     <string name="notflix_tv_calendar_today">Сегодня</string>
     <string name="notflix_tv_calendar_tomorrow">Завтра</string>

@@ -4,13 +4,13 @@
     <string name="party_title">Gemeinsam ansehen</string>
     <string name="party_start_description">Laden Sie Ihre Freunde ein. Alle spielen von ihren eigenen Quellen ab und bleiben synchron.</string>
     <string name="party_start_action">Watch Party starten</string>
-    <string name="party_sign_in_required">Melden Sie sich bei Ihrem Notflix-Konto an, um Watch Partys zu nutzen.</string>
+    <string name="party_sign_in_required">Melden Sie sich bei Ihrem Xalflix-Konto an, um Watch Partys zu nutzen.</string>
     <string name="party_unavailable">Watch Partys sind derzeit nicht verfügbar.</string>
     <string name="party_experimental">Watch Partys sind experimentell und funktionieren möglicherweise nicht wie erwartet.</string>
     <string name="party_code_label">Party-Code</string>
     <string name="party_copy_invite">Einladung kopieren</string>
     <string name="party_invite_copied">Einladung kopiert</string>
-    <string name="party_invite_message">Tritt meiner Notflix Watch Party mit dem Code %1$s bei\n%2$s</string>
+    <string name="party_invite_message">Tritt meiner Xalflix Watch Party mit dem Code %1$s bei\n%2$s</string>
     <string name="party_seats">%1$d von %2$d Plätzen</string>
     <string name="party_host">Host</string>
     <string name="party_you">Sie</string>

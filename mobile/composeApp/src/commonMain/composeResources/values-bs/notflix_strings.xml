@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Notflix mobile translations. -->
+    <!-- Xalflix mobile translations. -->
     <string name="notflix_nav_home">Početna</string>
     <string name="notflix_nav_search">Pretraga</string>
-    <string name="notflix_nav_my">Moj Notflix</string>
+    <string name="notflix_nav_my">Moj Xalflix</string>
     <string name="notflix_nav_settings">Postavke</string>
     <string name="notflix_appearance_section">Izgled</string>
-    <string name="notflix_appearance_notflix">Notflix</string>
+    <string name="notflix_appearance_notflix">Xalflix</string>
     <string name="notflix_appearance_nuvio">Nuvio</string>
-    <string name="notflix_appearance_description">Notflix je zadani izgled. Nuvio prikazuje aplikaciju tačno kao Nuvio Mobile.</string>
+    <string name="notflix_appearance_description">Xalflix je zadani izgled. Nuvio prikazuje aplikaciju tačno kao Nuvio Mobile.</string>
     <string name="notflix_appearance_active">Aktivno: %1$s</string>
     <string name="notflix_home_series">Serije</string>
     <string name="notflix_home_movies">Filmovi</string>
@@ -161,7 +161,7 @@
     <string name="notflix_tv_trakt_error_failed_start_code">Pokretanje Trakt prijave nije uspjelo (%1$d)</string>
     <string name="notflix_tv_trakt_error_token_polling_failed_code">Provjera tokena nije uspjela (%1$d)</string>
     <string name="notflix_tv_airing_this_week">Emituje se ove sedmice</string>
-    <string name="notflix_tv_home_collection_title">Notflix početna</string>
+    <string name="notflix_tv_home_collection_title">Xalflix početna</string>
     <string name="notflix_tv_home_folder_popular_movies">Popularni filmovi</string>
     <string name="notflix_tv_home_folder_popular_series">Popularne serije</string>
     <string name="notflix_tv_home_folder_animated_movies">Animirani filmovi</string>
@@ -198,7 +198,7 @@
     <string name="notflix_tv_wikipedia_help">Samo ovaj profil i uređaj. Otvaranje odgovarajuće stranice detalja upućuje upite na Wikidata i Wikipedia s javnim identifikatorom i naslovom članka. Isključite da biste zaustavili te vanjske zahtjeve.</string>
     <string name="notflix_tv_calendar_title">Kalendar</string>
     <string name="notflix_tv_calendar_source_trakt">S vašeg Trakt računa</string>
-    <string name="notflix_tv_calendar_source_nuvio">Iz vaših serija na Notflixu</string>
+    <string name="notflix_tv_calendar_source_nuvio">Iz vaših serija na Xalflixu</string>
     <string name="notflix_tv_calendar_empty">Nema izlazaka vaših serija u narednih 30 dana</string>
     <string name="notflix_tv_calendar_today">Danas</string>
     <string name="notflix_tv_calendar_tomorrow">Sutra</string>

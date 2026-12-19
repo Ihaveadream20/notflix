@@ -128,7 +128,7 @@ internal fun notflixBecauseCandidates(
 /** Rows inserted by Home: My list after Continue watching, Because after the first catalogue row. */
 internal fun notflixPersonalRow(key: String, title: String, items: List<MetaPreview>): NotflixCatalogRow? =
     items.takeIf { it.isNotEmpty() }?.let {
-        NotflixCatalogRow(key, key, title, NotflixRowPhase.READY, CatalogRow(addonId = "notflix", addonName = "Notflix",
+        NotflixCatalogRow(key, key, title, NotflixRowPhase.READY, CatalogRow(addonId = "notflix", addonName = "Xalflix",
             addonBaseUrl = "", catalogId = key, catalogName = title, type = it.first().type, items = it, hasMore = false))
     }
 

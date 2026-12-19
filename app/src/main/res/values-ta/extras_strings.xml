@@ -21,7 +21,7 @@
     <string name="quick_pick_details">மேலும் தகவல்</string>
     <string name="quick_pick_empty">பொருந்தும் தலைப்புகள் இன்னும் ஏற்றப்படவில்லை.</string>
     <string name="companion_title">தொலைபேசி ரிமோட் &amp; விசைப்பலகை</string>
-    <string name="companion_subtitle">தேடல்களைத் தட்டச்சு செய்ய, இயக்கத்தைக் கட்டுப்படுத்த அல்லது Notflix Mobile இலிருந்து அனுப்ப அதே Wi-Fi இல் ஸ்கேன் செய்யவும்.</string>
+    <string name="companion_subtitle">தேடல்களைத் தட்டச்சு செய்ய, இயக்கத்தைக் கட்டுப்படுத்த அல்லது Xalflix Mobile இலிருந்து அனுப்ப அதே Wi-Fi இல் ஸ்கேன் செய்யவும்.</string>
     <string name="companion_pair_code">குறியீடு: %1$s</string>
     <string name="companion_no_wifi">தொலைபேசியை இணைக்க TV-ஐ Wi-Fi அல்லது ஈதர்நெட்டில் இணைக்கவும்.</string>
     <string name="companion_blocked_kids">குழந்தைகள் சுயவிவர வயது வரம்பால் தடுக்கப்பட்டது.</string>
@@ -63,8 +63,8 @@
     <string name="extras_accent_orange">ஆரஞ்சு</string>
     <string name="extras_accent_pink">இளஞ்சிவப்பு</string>
     <string name="extras_search_keyboard_title">தேடல் விசைப்பலகை</string>
-    <string name="extras_search_keyboard_desc">திரையில் Notflix விசைப்பலகை, அல்லது உங்கள் டிவியின் விசைப்பலகையைத் திறக்கும் உரைப் புலம் (Gboard மற்றும் மைக்ரோஃபோன்)</string>
-    <string name="extras_search_keyboard_notflix">Notflix விசைப்பலகை</string>
+    <string name="extras_search_keyboard_desc">திரையில் Xalflix விசைப்பலகை, அல்லது உங்கள் டிவியின் விசைப்பலகையைத் திறக்கும் உரைப் புலம் (Gboard மற்றும் மைக்ரோஃபோன்)</string>
+    <string name="extras_search_keyboard_notflix">Xalflix விசைப்பலகை</string>
     <string name="extras_search_keyboard_system">சிஸ்டம் விசைப்பலகை</string>
     <string name="companion_web_enter_code">ரிமோட்டை இணைக்க உங்கள் டிவியில் காட்டப்படும் 6-எழுத்து குறியீட்டை உள்ளிடவும்.</string>
     <string name="companion_web_code_placeholder">குறியீடு (எ.கா. A1B2C3)</string>

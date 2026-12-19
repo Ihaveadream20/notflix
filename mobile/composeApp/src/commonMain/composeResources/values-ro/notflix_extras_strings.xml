@@ -24,7 +24,7 @@
     <string name="extras_quick_pick_empty">Nu există încă titluri potrivite încărcate.</string>
     <string name="extras_send_to_tv">Trimite la TV</string>
     <string name="extras_tv_remote_title">Telecomandă și tastatură TV</string>
-    <string name="extras_tv_pair_hint">Introdu adresa și codul din Notflix TV (Căutare → pictograma QR)</string>
+    <string name="extras_tv_pair_hint">Introdu adresa și codul din Xalflix TV (Căutare → pictograma QR)</string>
     <string name="extras_tv_address_label">Adresă TV (ex. 192.168.1.50:8097)</string>
     <string name="extras_tv_code_label">Cod de asociere</string>
     <string name="extras_tv_connect">Salvează și conectează</string>

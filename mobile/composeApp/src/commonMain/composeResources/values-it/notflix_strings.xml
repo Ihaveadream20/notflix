@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Notflix mobile translations. -->
+    <!-- Xalflix mobile translations. -->
     <string name="notflix_nav_home">Home</string>
     <string name="notflix_nav_search">Cerca</string>
-    <string name="notflix_nav_my">Il mio Notflix</string>
+    <string name="notflix_nav_my">Il mio Xalflix</string>
     <string name="notflix_nav_settings">Impostazioni</string>
     <string name="notflix_appearance_section">Aspetto</string>
-    <string name="notflix_appearance_notflix">Notflix</string>
+    <string name="notflix_appearance_notflix">Xalflix</string>
     <string name="notflix_appearance_nuvio">Nuvio</string>
-    <string name="notflix_appearance_description">Notflix è l&apos;aspetto predefinito. Con Nuvio l&apos;app appare esattamente come Nuvio Mobile.</string>
+    <string name="notflix_appearance_description">Xalflix è l&apos;aspetto predefinito. Con Nuvio l&apos;app appare esattamente come Nuvio Mobile.</string>
     <string name="notflix_appearance_active">Attivo: %1$s</string>
     <string name="notflix_home_series">Serie</string>
     <string name="notflix_home_movies">Film</string>
@@ -160,7 +160,7 @@
     <string name="notflix_tv_trakt_error_failed_start_code">Impossibile avviare l&apos;autenticazione Trakt (%1$d)</string>
     <string name="notflix_tv_trakt_error_token_polling_failed_code">Polling del token fallito (%1$d)</string>
     <string name="notflix_tv_airing_this_week">In onda questa settimana</string>
-    <string name="notflix_tv_home_collection_title">Pagina iniziale Notflix</string>
+    <string name="notflix_tv_home_collection_title">Pagina iniziale Xalflix</string>
     <string name="notflix_tv_home_folder_popular_movies">Film popolari</string>
     <string name="notflix_tv_home_folder_popular_series">Serie popolari</string>
     <string name="notflix_tv_home_folder_animated_movies">Film animati</string>
@@ -197,7 +197,7 @@
     <string name="notflix_tv_wikipedia_help">Solo questo profilo e dispositivo. Aprendo una scheda idonea si interrogano Wikidata e Wikipedia con il suo identificatore pubblico e il titolo della voce. Disattiva per fermare queste richieste esterne.</string>
     <string name="notflix_tv_calendar_title">Calendario</string>
     <string name="notflix_tv_calendar_source_trakt">Dal tuo account Trakt</string>
-    <string name="notflix_tv_calendar_source_nuvio">Dalle tue serie su Notflix</string>
+    <string name="notflix_tv_calendar_source_nuvio">Dalle tue serie su Xalflix</string>
     <string name="notflix_tv_calendar_empty">Nessuna uscita delle tue serie nei prossimi 30 giorni</string>
     <string name="notflix_tv_calendar_today">Oggi</string>
     <string name="notflix_tv_calendar_tomorrow">Domani</string>

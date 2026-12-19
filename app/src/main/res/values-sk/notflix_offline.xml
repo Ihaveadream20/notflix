@@ -4,7 +4,7 @@
     <string name="notflix_offline_receive">Prijať z telefónu</string>
     <string name="notflix_offline_new_code">Obnoviť kód</string>
     <string name="notflix_offline_pairing">Ručné zadanie: %1$s · %2$s. Kód platí 5 minút.</string>
-    <string name="notflix_offline_scan">Naskenujte fotoaparátom telefónu a otvorte Stiahnuté v Notflixe.</string>
+    <string name="notflix_offline_scan">Naskenujte fotoaparátom telefónu a otvorte Stiahnuté v Xalflixe.</string>
     <string name="notflix_offline_expired">Relácia vypršala. Ak sa chcete znova pripojiť, vyberte Prijať z telefónu.</string>
     <string name="notflix_offline_empty">Stiahnite video zo Zdrojov alebo ho pošlite z telefónu.</string>
     <string name="notflix_offline_profile">Sťahovanie nie je v tomto profile dostupné.</string>

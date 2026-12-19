@@ -79,7 +79,7 @@
     <string name="plex_pin_wrong">Yanlış PIN. Tekrar dene.</string>
     <string name="plex_signing_in">Oturum açılıyor…</string>
     <string name="plex_add_description">Plex hesabınla oturum aç.</string>
-    <string name="plex_sign_in_subtitle">plex.tv'de oturum aç. Plex şifren Notflix'e asla girilmez.</string>
+    <string name="plex_sign_in_subtitle">plex.tv'de oturum aç. Plex şifren Xalflix'e asla girilmez.</string>
     <string name="plex_code_starting">Hazırlanıyor…</string>
     <string name="plex_code_instructions">Başka bir cihazda %1$s adresini aç, Plex'te oturum aç ve bu kodu gir.</string>
     <string name="plex_code_expired">Bu oturum açmanın süresi doldu.</string>

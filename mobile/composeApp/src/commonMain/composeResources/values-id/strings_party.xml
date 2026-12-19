@@ -12,13 +12,13 @@
     <string name="party_title">Tonton bersama</string>
     <string name="party_start_description">Ajak teman Anda. Semua orang memutar dari sumbernya masing-masing dan tetap sinkron.</string>
     <string name="party_start_action">Mulai tonton bersama</string>
-    <string name="party_sign_in_required">Masuk ke akun Notflix Anda untuk memakai tonton bersama.</string>
+    <string name="party_sign_in_required">Masuk ke akun Xalflix Anda untuk memakai tonton bersama.</string>
     <string name="party_unavailable">Tonton bersama tidak tersedia saat ini.</string>
     <string name="party_experimental">Tonton bersama masih eksperimental dan mungkin tidak berjalan seperti yang diharapkan.</string>
     <string name="party_code_label">Kode tonton bersama</string>
     <string name="party_copy_invite">Salin undangan</string>
     <string name="party_invite_copied">Undangan disalin</string>
-    <string name="party_invite_message">Gabung tonton bersama Notflix saya dengan kode %1$s\n%2$s</string>
+    <string name="party_invite_message">Gabung tonton bersama Xalflix saya dengan kode %1$s\n%2$s</string>
     <string name="party_seats">%1$d dari %2$d kursi</string>
     <string name="party_host">Host</string>
     <string name="party_you">Anda</string>

@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Notflix mobile translations. -->
+    <!-- Xalflix mobile translations. -->
     <string name="notflix_nav_home">Головна</string>
     <string name="notflix_nav_search">Пошук</string>
-    <string name="notflix_nav_my">Мій Notflix</string>
+    <string name="notflix_nav_my">Мій Xalflix</string>
     <string name="notflix_nav_settings">Налаштування</string>
     <string name="notflix_appearance_section">Зовнішній вигляд</string>
-    <string name="notflix_appearance_notflix">Notflix</string>
+    <string name="notflix_appearance_notflix">Xalflix</string>
     <string name="notflix_appearance_nuvio">Nuvio</string>
-    <string name="notflix_appearance_description">Notflix — стандартний вигляд. Nuvio показує застосунок точно як Nuvio Mobile.</string>
+    <string name="notflix_appearance_description">Xalflix — стандартний вигляд. Nuvio показує застосунок точно як Nuvio Mobile.</string>
     <string name="notflix_appearance_active">Активно: %1$s</string>
     <string name="notflix_home_series">Серіали</string>
     <string name="notflix_home_movies">Фільми</string>
@@ -162,7 +162,7 @@
     <string name="notflix_tv_trakt_error_failed_start_code">Не вдалося запустити авторизацію Trakt (%1$d)</string>
     <string name="notflix_tv_trakt_error_token_polling_failed_code">Помилка отримання токена (%1$d)</string>
     <string name="notflix_tv_airing_this_week">У ефірі цього тижня</string>
-    <string name="notflix_tv_home_collection_title">Головна Notflix</string>
+    <string name="notflix_tv_home_collection_title">Головна Xalflix</string>
     <string name="notflix_tv_home_folder_popular_movies">Популярні фільми</string>
     <string name="notflix_tv_home_folder_popular_series">Популярні серіали</string>
     <string name="notflix_tv_home_folder_animated_movies">Анімаційні фільми</string>
@@ -199,7 +199,7 @@
     <string name="notflix_tv_wikipedia_help">Лише цей профіль і пристрій. Відкриття відповідної сторінки робить запити до Wikidata і Wikipedia з публічним ідентифікатором і назвою статті. Вимкніть, щоб зупинити ці зовнішні запити.</string>
     <string name="notflix_tv_calendar_title">Календар</string>
     <string name="notflix_tv_calendar_source_trakt">З вашого акаунта Trakt</string>
-    <string name="notflix_tv_calendar_source_nuvio">З ваших серіалів у Notflix</string>
+    <string name="notflix_tv_calendar_source_nuvio">З ваших серіалів у Xalflix</string>
     <string name="notflix_tv_calendar_empty">Немає прем’єр ваших серіалів у наступні 30 днів</string>
     <string name="notflix_tv_calendar_today">Сьогодні</string>
     <string name="notflix_tv_calendar_tomorrow">Завтра</string>

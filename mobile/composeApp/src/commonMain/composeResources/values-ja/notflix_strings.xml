@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Notflix mobile translations. -->
+    <!-- Xalflix mobile translations. -->
     <string name="notflix_nav_home">ホーム</string>
     <string name="notflix_nav_search">検索</string>
-    <string name="notflix_nav_my">マイNotflix</string>
+    <string name="notflix_nav_my">マイXalflix</string>
     <string name="notflix_nav_settings">設定</string>
     <string name="notflix_appearance_section">外観</string>
-    <string name="notflix_appearance_notflix">Notflix</string>
+    <string name="notflix_appearance_notflix">Xalflix</string>
     <string name="notflix_appearance_nuvio">Nuvio</string>
-    <string name="notflix_appearance_description">Notflixが標準の外観です。Nuvioを選ぶとアプリはNuvio Mobileとまったく同じ見た目になります。</string>
+    <string name="notflix_appearance_description">Xalflixが標準の外観です。Nuvioを選ぶとアプリはNuvio Mobileとまったく同じ見た目になります。</string>
     <string name="notflix_appearance_active">有効: %1$s</string>
     <string name="notflix_home_series">ドラマ</string>
     <string name="notflix_home_movies">映画</string>
@@ -160,7 +160,7 @@
     <string name="notflix_tv_trakt_error_failed_start_code">Trakt認証の開始に失敗しました (%1$d)</string>
     <string name="notflix_tv_trakt_error_token_polling_failed_code">トークンポーリングに失敗しました (%1$d)</string>
     <string name="notflix_tv_airing_this_week">今週の放送</string>
-    <string name="notflix_tv_home_collection_title">Notflix ホーム</string>
+    <string name="notflix_tv_home_collection_title">Xalflix ホーム</string>
     <string name="notflix_tv_home_folder_popular_movies">人気の映画</string>
     <string name="notflix_tv_home_folder_popular_series">人気のシリーズ</string>
     <string name="notflix_tv_home_folder_animated_movies">アニメ映画</string>
@@ -197,7 +197,7 @@
     <string name="notflix_tv_wikipedia_help">このプロフィールとデバイスのみ。対象の詳細を開くと、公開識別子と記事タイトルでWikidataとWikipediaに問い合わせます。これらの外部リクエストを止めるにはオフにしてください。</string>
     <string name="notflix_tv_calendar_title">カレンダー</string>
     <string name="notflix_tv_calendar_source_trakt">Traktアカウントから</string>
-    <string name="notflix_tv_calendar_source_nuvio">Notflixのドラマから</string>
+    <string name="notflix_tv_calendar_source_nuvio">Xalflixのドラマから</string>
     <string name="notflix_tv_calendar_empty">今後30日間に視聴中のドラマの新エピソードはありません</string>
     <string name="notflix_tv_calendar_today">今日</string>
     <string name="notflix_tv_calendar_tomorrow">明日</string>

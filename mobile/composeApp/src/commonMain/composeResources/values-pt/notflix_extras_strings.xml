@@ -24,7 +24,7 @@
     <string name="extras_quick_pick_empty">Ainda não há títulos carregados com este filtro.</string>
     <string name="extras_send_to_tv">Enviar para a TV</string>
     <string name="extras_tv_remote_title">Comando e teclado da TV</string>
-    <string name="extras_tv_pair_hint">Introduz o endereço e o código mostrados no Notflix TV (Pesquisar → ícone QR)</string>
+    <string name="extras_tv_pair_hint">Introduz o endereço e o código mostrados no Xalflix TV (Pesquisar → ícone QR)</string>
     <string name="extras_tv_address_label">Endereço da TV (ex. 192.168.1.50:8097)</string>
     <string name="extras_tv_code_label">Código de emparelhamento</string>
     <string name="extras_tv_connect">Guardar e ligar</string>

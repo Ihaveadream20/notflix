@@ -4,7 +4,7 @@
     <string name="notflix_offline_receive">Recibir del celular</string>
     <string name="notflix_offline_new_code">Refrescar código</string>
     <string name="notflix_offline_pairing">Entrada manual: %1$s · %2$s. El código es válido por 5 minutos.</string>
-    <string name="notflix_offline_scan">Escanea con la cámara de tu celular para abrir Descargas de Notflix.</string>
+    <string name="notflix_offline_scan">Escanea con la cámara de tu celular para abrir Descargas de Xalflix.</string>
     <string name="notflix_offline_expired">La sesión expiró. Selecciona Recibir del celular para volver a conectarte.</string>
     <string name="notflix_offline_empty">Descarga un video desde Fuentes o envíalo desde tu celular.</string>
     <string name="notflix_offline_profile">Las descargas no están disponibles en este perfil.</string>

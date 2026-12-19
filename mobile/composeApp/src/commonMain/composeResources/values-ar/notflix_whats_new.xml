@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- 10.10: «What&apos;s new», texts of the TV (the items the phone also has). -->
-    <string name="notflix_tv_whats_new_title">الجديد في Notflix</string>
+    <string name="notflix_tv_whats_new_title">الجديد في Xalflix</string>
     <string name="notflix_tv_whats_new_version">الإصدار %1$s</string>
     <string name="notflix_tv_whats_new_ack">فهمت</string>
     <string-array name="notflix_tv_whats_new_items">
@@ -10,6 +10,6 @@
         <item>بحث أذكى: يجد ما تقصده حتى مع الأخطاء الإملائية أو بدون تشكيل أو علامات ترقيم.</item>
         <item>الترجمة عند الرجوع (اختياري)، ولم تعد ملاحظات المترجم بين الأقواس المعقوفة تظهر.</item>
         <item>شريط سفلي عائم اختياري، والتكبير بإصبعين في المشغل.</item>
-        <item>إصلاح تسجيل الدخول إلى Simkl، وأصبح Notflix يعمل جنبًا إلى جنب مع Nuvio.</item>
+        <item>إصلاح تسجيل الدخول إلى Simkl، وأصبح Xalflix يعمل جنبًا إلى جنب مع Nuvio.</item>
     </string-array>
 </resources>

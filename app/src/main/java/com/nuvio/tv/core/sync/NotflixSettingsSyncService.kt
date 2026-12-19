@@ -59,7 +59,7 @@ import kotlinx.serialization.json.put
 import javax.inject.Inject
 import javax.inject.Singleton
 
-private const val TAG = "NotflixSettingsSync"
+private const val TAG = "XalflixSettingsSync"
 private const val NOTFLIX_SYNC_PLATFORM = "notflix_tv"
 private const val PUSH_DEBOUNCE_MS = 1500L
 
@@ -169,7 +169,7 @@ class NotflixSettingsSyncService @Inject constructor(
             put("p_origin_client_id", syncClientIdentity.currentClientId())
         })
         syncedSignatures[profileId] = signature(features)
-        Log.d(TAG, "Pushed Notflix settings for profile $profileId")
+        Log.d(TAG, "Pushed Xalflix settings for profile $profileId")
     }
 
     @OptIn(ExperimentalCoroutinesApi::class, FlowPreview::class)

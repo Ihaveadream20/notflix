@@ -63,7 +63,7 @@ object WikipediaPolicy {
     const val PARSER_VERSION = 2
     val IMDB = Regex("tt[0-9]{7,12}")
     const val LICENSE_URL = "https://creativecommons.org/licenses/by-sa/4.0/"
-    const val USER_AGENT = "NotflixLab/0.1 (private local evaluation; operator contact not published)"
+    const val USER_AGENT = "XalflixLab/0.1 (private local evaluation; operator contact not published)"
     const val MAX_RESPONSE_BYTES = 1024 * 1024
     const val MAX_URL_LENGTH = 8192
     val hosts = setOf("query.wikidata.org", "es.wikipedia.org", "en.wikipedia.org")

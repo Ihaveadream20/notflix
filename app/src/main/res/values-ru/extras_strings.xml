@@ -21,7 +21,7 @@
     <string name="quick_pick_details">Подробнее</string>
     <string name="quick_pick_empty">Подходящие фильмы пока не загружены.</string>
     <string name="companion_title">Пульт и клавиатура на телефоне</string>
-    <string name="companion_subtitle">Отсканируйте телефоном или откройте адрес в той же сети Wi-Fi, чтобы искать, управлять воспроизведением или отправлять из Notflix Mobile.</string>
+    <string name="companion_subtitle">Отсканируйте телефоном или откройте адрес в той же сети Wi-Fi, чтобы искать, управлять воспроизведением или отправлять из Xalflix Mobile.</string>
     <string name="companion_pair_code">Код: %1$s</string>
     <string name="companion_no_wifi">Подключите ТВ к Wi-Fi или Ethernet, чтобы привязать телефон.</string>
     <string name="companion_blocked_kids">Заблокировано возрастным ограничением детского профиля.</string>
@@ -63,8 +63,8 @@
     <string name="extras_accent_orange">Оранжевый</string>
     <string name="extras_accent_pink">Розовый</string>
     <string name="extras_search_keyboard_title">Клавиатура поиска</string>
-    <string name="extras_search_keyboard_desc">Клавиатура Notflix на экране или текстовое поле, которое открывает клавиатуру телевизора (Gboard и микрофон)</string>
-    <string name="extras_search_keyboard_notflix">Клавиатура Notflix</string>
+    <string name="extras_search_keyboard_desc">Клавиатура Xalflix на экране или текстовое поле, которое открывает клавиатуру телевизора (Gboard и микрофон)</string>
+    <string name="extras_search_keyboard_notflix">Клавиатура Xalflix</string>
     <string name="extras_search_keyboard_system">Системная клавиатура</string>
     <string name="companion_web_enter_code">Введите 6-значный код с экрана ТВ, чтобы подключить пульт.</string>
     <string name="companion_web_code_placeholder">Код (напр. A1B2C3)</string>

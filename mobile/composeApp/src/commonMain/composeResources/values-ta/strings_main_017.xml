@@ -85,7 +85,7 @@
     <string name="streams_empty_load_failed_message">நிறுவப்பட்ட ஸ்ட்ரீம் துணைநிரல்கள் சரியான ஸ்ட்ரீம் பதிலை வழங்கவில்லை.</string>
     <string name="streams_empty_load_failed_title">ஸ்ட்ரீம்களை ஏற்ற முடியவில்லை</string>
     <string name="playback_unavailable">பிளேபேக் கிடைக்கவில்லை</string>
-    <string name="playback_unavailable_message">இந்தத் தலைப்பை இயக்க எந்த மூல ஆட்-ஆனாலும் முடியவில்லை. அமைப்புகள் › ஆட்-ஆன்கள் இல் ஒன்றை நிறுவவும் (வழிகாட்டிகள் r/NotflixTV இல்).</string>
+    <string name="playback_unavailable_message">இந்தத் தலைப்பை இயக்க எந்த மூல ஆட்-ஆனாலும் முடியவில்லை. அமைப்புகள் › ஆட்-ஆன்கள் இல் ஒன்றை நிறுவவும் (வழிகாட்டிகள் r/XalflixTV இல்).</string>
     <string name="streams_empty_no_addons_message">இந்தத் தலைப்பிற்கான ஸ்ட்ரீம்களை ஏற்ற முதலில் ஒரு துணைநிரலை நிறுவவும்.</string>
     <string name="streams_empty_no_stream_addon_message">இந்த வகை தலைப்பிற்கான ஸ்ட்ரீம்களை உங்கள் நிறுவப்பட்ட துணைநிரல்கள் வழங்கவில்லை.</string>
     <string name="streams_empty_no_stream_addon_title">ஸ்ட்ரீம் துணைநிரல் இல்லை</string>

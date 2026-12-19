@@ -23,7 +23,7 @@
     <string name="plex_pin_wrong">Feil PIN-kode. Prøv igjen.</string>
     <string name="plex_signing_in">Logger på…</string>
     <string name="plex_add_description">Logg på med Plex-kontoen din.</string>
-    <string name="plex_sign_in_subtitle">Logg på på plex.tv. Plex-passordet ditt skrives aldri inn i Notflix.</string>
+    <string name="plex_sign_in_subtitle">Logg på på plex.tv. Plex-passordet ditt skrives aldri inn i Xalflix.</string>
     <string name="plex_code_starting">Gjør klar…</string>
     <string name="plex_code_instructions">Åpne %1$s på en annen enhet, logg på Plex og skriv inn denne koden.</string>
     <string name="plex_code_expired">Påloggingen har utløpt.</string>

@@ -402,7 +402,7 @@ class NuvioMpvSurfaceView @JvmOverloads constructor(
     fun applyNotflixSharpen(): Boolean {
         if (!initialized) return false
         if (!isNotflixSharpenSupported()) {
-            Log.w(TAG, "Notflix sharpen is not supported by vo=${readVideoOutputName()}")
+            Log.w(TAG, "Xalflix sharpen is not supported by vo=${readVideoOutputName()}")
             return false
         }
         val shaderFile = ensureNotflixSharpenShaderFile() ?: return false
@@ -412,13 +412,13 @@ class NuvioMpvSurfaceView @JvmOverloads constructor(
             mpv.command("change-list", NOTFLIX_SHARPEN_SHADER_LIST, "append", path)
             val listed = isNotflixSharpenListed(path)
             if (!listed) {
-                Log.w(TAG, "mpv did not list the Notflix sharpen shader after appending it")
+                Log.w(TAG, "mpv did not list the Xalflix sharpen shader after appending it")
             } else {
                 notflixSharpenShaderPath = path
             }
             listed
         }.onFailure {
-            Log.w(TAG, "Failed to enable the Notflix sharpen shader: ${it.message}")
+            Log.w(TAG, "Failed to enable the Xalflix sharpen shader: ${it.message}")
         }.getOrDefault(false)
     }
 
@@ -431,7 +431,7 @@ class NuvioMpvSurfaceView @JvmOverloads constructor(
             mpv.command("change-list", NOTFLIX_SHARPEN_SHADER_LIST, "remove", path)
             true
         }.onFailure {
-            Log.w(TAG, "Failed to disable the Notflix sharpen shader: ${it.message}")
+            Log.w(TAG, "Failed to disable the Xalflix sharpen shader: ${it.message}")
         }.getOrDefault(false)
     }
 
@@ -440,7 +440,7 @@ class NuvioMpvSurfaceView @JvmOverloads constructor(
     /** A new file starts with the experiment off; only the enabled case touches mpv. */
     private fun clearNotflixSharpenForNewMedia() {
         if (notflixSharpenShaderPath == null) return
-        Log.d(TAG, "Clearing the Notflix sharpen shader for a new media load")
+        Log.d(TAG, "Clearing the Xalflix sharpen shader for a new media load")
         removeNotflixSharpen()
     }
 
@@ -459,7 +459,7 @@ class NuvioMpvSurfaceView @JvmOverloads constructor(
         }
         target
     }.onFailure {
-        Log.w(TAG, "Failed to stage the Notflix sharpen shader asset: ${it.message}")
+        Log.w(TAG, "Failed to stage the Xalflix sharpen shader asset: ${it.message}")
     }.getOrNull()
 
     fun setSubtitleDelayMs(delayMs: Int) {

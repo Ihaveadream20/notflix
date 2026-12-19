@@ -21,7 +21,7 @@
     <string name="quick_pick_details">Mehr Infos</string>
     <string name="quick_pick_empty">Noch keine passenden Titel geladen.</string>
     <string name="companion_title">Handy-Fernbedienung &amp; Tastatur</string>
-    <string name="companion_subtitle">Mit dem Handy scannen oder die Adresse im selben WLAN öffnen, um zu suchen, die Wiedergabe zu steuern oder von Notflix Mobil zu senden.</string>
+    <string name="companion_subtitle">Mit dem Handy scannen oder die Adresse im selben WLAN öffnen, um zu suchen, die Wiedergabe zu steuern oder von Xalflix Mobil zu senden.</string>
     <string name="companion_pair_code">Code: %1$s</string>
     <string name="companion_no_wifi">Verbinde den TV mit WLAN oder Ethernet, um ein Handy zu koppeln.</string>
     <string name="companion_blocked_kids">Durch die Altersgrenze des Kinderprofils blockiert.</string>
@@ -63,8 +63,8 @@
     <string name="extras_accent_orange">Orange</string>
     <string name="extras_accent_pink">Pink</string>
     <string name="extras_search_keyboard_title">Suchtastatur</string>
-    <string name="extras_search_keyboard_desc">Notflix-Tastatur auf dem Bildschirm oder ein Textfeld, das die Tastatur deines Fernsehers öffnet (Gboard und Mikrofon)</string>
-    <string name="extras_search_keyboard_notflix">Notflix-Tastatur</string>
+    <string name="extras_search_keyboard_desc">Xalflix-Tastatur auf dem Bildschirm oder ein Textfeld, das die Tastatur deines Fernsehers öffnet (Gboard und Mikrofon)</string>
+    <string name="extras_search_keyboard_notflix">Xalflix-Tastatur</string>
     <string name="extras_search_keyboard_system">Systemtastatur</string>
     <string name="companion_web_enter_code">Gib den 6-stelligen Code auf deinem TV ein, um die Fernbedienung zu verbinden.</string>
     <string name="companion_web_code_placeholder">Code (z. B. A1B2C3)</string>

@@ -24,7 +24,7 @@
     <string name="extras_quick_pick_empty">Bu filtreyle eşleşen içerik henüz yüklenmedi.</string>
     <string name="extras_send_to_tv">TV'ye gönder</string>
     <string name="extras_tv_remote_title">TV Kumandası ve Klavyesi</string>
-    <string name="extras_tv_pair_hint">Notflix TV'deki adres ve kodu girin (Ara → QR simgesi)</string>
+    <string name="extras_tv_pair_hint">Xalflix TV'deki adres ve kodu girin (Ara → QR simgesi)</string>
     <string name="extras_tv_address_label">TV adresi (örn. 192.168.1.50:8097)</string>
     <string name="extras_tv_code_label">Eşleştirme kodu</string>
     <string name="extras_tv_connect">Kaydet ve bağlan</string>

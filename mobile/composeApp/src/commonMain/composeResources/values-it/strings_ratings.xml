@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="settings_tracking_ratings">Valutazioni</string>
-    <!-- Notflix: completed visible translations -->
+    <!-- Xalflix: completed visible translations -->
     <string name="rating_failed">Impossibile aggiornare la valutazione su %1$s</string>
     <string name="rating_rate">Valuta</string>
     <string name="rating_rate_episode">Valuta episodio</string>

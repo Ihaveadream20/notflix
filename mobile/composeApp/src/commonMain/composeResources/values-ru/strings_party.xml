@@ -9,13 +9,13 @@
     <string name="party_title">Смотреть вместе</string>
     <string name="party_start_description">Пригласите друзей. Каждый воспроизводит из своих источников, и просмотр остаётся синхронным.</string>
     <string name="party_start_action">Начать совместный просмотр</string>
-    <string name="party_sign_in_required">Войдите в аккаунт Notflix, чтобы смотреть вместе.</string>
+    <string name="party_sign_in_required">Войдите в аккаунт Xalflix, чтобы смотреть вместе.</string>
     <string name="party_unavailable">Совместный просмотр сейчас недоступен.</string>
     <string name="party_experimental">Совместный просмотр экспериментальный и может работать не так, как ожидается.</string>
     <string name="party_code_label">Код комнаты</string>
     <string name="party_copy_invite">Копировать приглашение</string>
     <string name="party_invite_copied">Приглашение скопировано</string>
-    <string name="party_invite_message">Присоединяйтесь к моему совместному просмотру в Notflix с кодом %1$s\n%2$s</string>
+    <string name="party_invite_message">Присоединяйтесь к моему совместному просмотру в Xalflix с кодом %1$s\n%2$s</string>
     <string name="party_seats">Мест: %1$d из %2$d</string>
     <string name="party_you">Вы</string>
     <string name="party_status_buffering">Буферизация</string>

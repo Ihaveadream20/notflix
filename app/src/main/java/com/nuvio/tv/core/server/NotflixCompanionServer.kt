@@ -136,12 +136,12 @@ class NotflixCompanionServer private constructor(
     private fun cors(response: Response): Response {
         response.addHeader("Access-Control-Allow-Origin", "*")
         response.addHeader("Access-Control-Allow-Methods", "GET, POST, OPTIONS")
-        response.addHeader("Access-Control-Allow-Headers", "Content-Type, X-Notflix-Code")
+        response.addHeader("Access-Control-Allow-Headers", "Content-Type, X-Xalflix-Code")
         return response
     }
 
     companion object {
-        private const val TAG = "NotflixCompanionServer"
+        private const val TAG = "XalflixCompanionServer"
         private const val ALPHABET = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789"
         private val random = SecureRandom()
 
@@ -195,7 +195,7 @@ class NotflixCompanionServer private constructor(
             <head>
               <meta charset="utf-8" />
               <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1" />
-              <title>Notflix TV Remote</title>
+              <title>Xalflix TV Remote</title>
               <style>
                 body{margin:0;background:#0b0b0d;color:#f4f4f5;font-family:-apple-system,BlinkMacSystemFont,sans-serif;padding:28px 20px;max-width:420px;margin:0 auto;}
                 h1{font-size:22px;margin:0 0 12px;color:#e50914;letter-spacing:1.2px;}
@@ -208,7 +208,7 @@ class NotflixCompanionServer private constructor(
               </style>
             </head>
             <body>
-              <h1>NOTFLIX TV REMOTE</h1>
+              <h1>XALFLIX TV REMOTE</h1>
               <p>${escHtml(s.enterCode)}</p>
               ${if (invalidCode) """<div class="err">${escHtml(s.invalidCode)}</div>""" else ""}
               <form method="GET" action="/">
@@ -225,7 +225,7 @@ class NotflixCompanionServer private constructor(
             <head>
               <meta charset="utf-8" />
               <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1" />
-              <title>Notflix TV Remote</title>
+              <title>Xalflix TV Remote</title>
               <style>
                 body{margin:0;background:#0b0b0d;color:#f4f4f5;font-family:-apple-system,BlinkMacSystemFont,sans-serif;padding:20px;max-width:440px;margin:0 auto;}
                 h1{font-size:20px;margin:0 0 14px;color:#e50914;letter-spacing:1px;}
@@ -241,7 +241,7 @@ class NotflixCompanionServer private constructor(
               </style>
             </head>
             <body>
-              <h1>NOTFLIX TV REMOTE</h1>
+              <h1>XALFLIX TV REMOTE</h1>
               <div class="row">
                 <input id="q" type="search" placeholder="${escHtml(s.placeholder)}" />
                 <button class="primary" onclick="sendSearch()">${escHtml(s.search)}</button>
@@ -264,7 +264,7 @@ class NotflixCompanionServer private constructor(
                 const MSG_OFFLINE='${escJs(s.offline)}';
                 async function post(path,data){
                   try{
-                    const r=await fetch(path+'?code='+CODE,{method:'POST',headers:{'Content-Type':'application/json','X-Notflix-Code':CODE},body:JSON.stringify(data)});
+                    const r=await fetch(path+'?code='+CODE,{method:'POST',headers:{'Content-Type':'application/json','X-Xalflix-Code':CODE},body:JSON.stringify(data)});
                     document.getElementById('st').textContent=r.ok?MSG_SENT:(MSG_ERR+' ('+r.status+')');
                   }catch(e){document.getElementById('st').textContent=MSG_OFFLINE;}
                 }

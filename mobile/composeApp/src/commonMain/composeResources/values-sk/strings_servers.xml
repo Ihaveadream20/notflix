@@ -78,7 +78,7 @@
     <string name="plex_pin_wrong">Nesprávny PIN. Skúste to znova.</string>
     <string name="plex_signing_in">Prihlasuje sa…</string>
     <string name="plex_add_description">Prihláste sa účtom Plex.</string>
-    <string name="plex_sign_in_subtitle">Prihláste sa na plex.tv. Heslo k Plexu sa do Notflixu nikdy nezadáva.</string>
+    <string name="plex_sign_in_subtitle">Prihláste sa na plex.tv. Heslo k Plexu sa do Xalflixu nikdy nezadáva.</string>
     <string name="plex_code_starting">Pripravuje sa…</string>
     <string name="plex_code_instructions">Na inom zariadení otvorte %1$s, prihláste sa do Plexu a zadajte tento kód.</string>
     <string name="plex_code_expired">Platnosť prihlásenia vypršala.</string>

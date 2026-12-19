@@ -19,5 +19,5 @@
     <string name="notflix_settings_help_trailers">Controla los tráileres automáticos en Inicio y fichas, o activa y desactiva la pestaña Tráileres.</string>
     <string name="notflix_settings_help_custom_posters">Pega una URL de pósters propios (como BetterPoster o RPDB) para sustituir las carátulas en tele y móvil.</string>
     <string name="notflix_settings_help_experience">Elige entre la vista Esencial más limpia o el modo Avanzado con todos los controles visibles.</string>
-    <string name="notflix_settings_help_config_transfer">Exporta o importa tus preferencias locales de Notflix en un archivo JSON. Nunca incluye complementos ni claves privadas.</string>
+    <string name="notflix_settings_help_config_transfer">Exporta o importa tus preferencias locales de Xalflix en un archivo JSON. Nunca incluye complementos ni claves privadas.</string>
 </resources>

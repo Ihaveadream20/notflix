@@ -24,7 +24,7 @@
     <string name="extras_quick_pick_empty">Все още няма заредени подходящи заглавия.</string>
     <string name="extras_send_to_tv">Изпрати на TV</string>
     <string name="extras_tv_remote_title">TV дистанционно и клавиатура</string>
-    <string name="extras_tv_pair_hint">Въведете адреса и кода от Notflix TV (Търсене → икона QR)</string>
+    <string name="extras_tv_pair_hint">Въведете адреса и кода от Xalflix TV (Търсене → икона QR)</string>
     <string name="extras_tv_address_label">TV адрес (напр. 192.168.1.50:8097)</string>
     <string name="extras_tv_code_label">Код за сдвояване</string>
     <string name="extras_tv_connect">Запази и свържи</string>

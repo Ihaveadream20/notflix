@@ -4,16 +4,16 @@
     <string name="notflix_appearance_active">有効: %1$s</string>
     <string name="notflix_save_failed">変更を保存できませんでした</string>
     <string name="notflix_home_motion_title">ホームの動き</string>
-    <string name="notflix_home_motion_help">Notflixホームにのみ適用されます。軽減するとカードのズームとアニメーションがなくなりますが、展開された情報とフォーカスは利用できます。</string>
+    <string name="notflix_home_motion_help">Xalflixホームにのみ適用されます。軽減するとカードのズームとアニメーションがなくなりますが、展開された情報とフォーカスは利用できます。</string>
     <string name="notflix_home_motion_normal">標準</string>
     <string name="notflix_home_motion_reduced">軽減</string>
     <string name="notflix_card_open_title">カードの開き方</string>
-    <string name="notflix_card_open_help">カードが開くまでタイトルをフォーカスし続ける時間。Notflixホームにのみ適用されます。</string>
+    <string name="notflix_card_open_help">カードが開くまでタイトルをフォーカスし続ける時間。Xalflixホームにのみ適用されます。</string>
     <string name="notflix_card_open_instant">即時</string>
     <string name="notflix_card_open_normal">標準</string>
     <string name="notflix_card_open_slow">ゆっくり</string>
     <string name="notflix_card_size_title">カードのサイズ</string>
-    <string name="notflix_card_size_help">Notflix ホームのみに適用されます。ポスターと「続きを見る」のサイズを変更します。カードの詳細は読みやすいままです。</string>
+    <string name="notflix_card_size_help">Xalflix ホームのみに適用されます。ポスターと「続きを見る」のサイズを変更します。カードの詳細は読みやすいままです。</string>
     <string name="notflix_card_size_small">小</string>
     <string name="notflix_card_size_medium">中</string>
     <string name="notflix_card_size_large">大</string>
@@ -68,7 +68,7 @@
     <string name="notflix_search_backspace">削除</string>
     <string name="notflix_search_retry">再試行</string>
     <string name="notflix_search_prompt">検索</string>
-    <string name="notflix_provider_title">Notflix</string>
+    <string name="notflix_provider_title">Xalflix</string>
     <string name="notflix_provider_subtitle">サードパーティプロバイダーの任意キー</string>
     <string name="notflix_provider_tmdb_title">TMDB APIキー</string>
     <string name="notflix_provider_tmdb_subtitle">アートワークとメタデータに使用されます。TMDBにのみ送信されます。</string>
@@ -76,7 +76,7 @@
     <string name="notflix_provider_introdb_subtitle">イントロスキップのデータに使用されます。そのIntroDBサーバーにのみ送信されます。</string>
     <string name="notflix_provider_not_set">未設定</string>
     <string name="notflix_provider_introdb_default">公開サービス</string>
-    <string name="notflix_provider_tmdb_missing">TMDBは有効ですがAPIキーがありません。設定 › 連携 › Notflix で追加してください。</string>
+    <string name="notflix_provider_tmdb_missing">TMDBは有効ですがAPIキーがありません。設定 › 連携 › Xalflix で追加してください。</string>
     <string name="notflix_provider_dialog_tmdb_title">TMDB APIキー</string>
     <string name="notflix_provider_dialog_introdb_title">IntroDB URL</string>
     <string name="notflix_provider_dialog_subtitle">このデバイスにのみ保存されます。</string>
@@ -85,7 +85,7 @@
     <string name="notflix_provider_phone_subtitle">スマートフォンでQRをスキャンし、そのキーボードでキーを入力してください。</string>
     <string name="notflix_provider_phone_instruction">スマートフォンとテレビは同じWi-Fiネットワークに接続する必要があります。終了したらこのウィンドウを閉じてください。</string>
     <string name="notflix_provider_phone_error">スマートフォン用ページを開くネットワークがありません。</string>
-    <string name="notflix_keys_page_title">NOTFLIX · キー</string>
+    <string name="notflix_keys_page_title">XALFLIX · キー</string>
     <string name="notflix_keys_page_subtitle">ここでスマートフォンのキーボードからキーを入力します。このテレビにのみ保存されます。空欄のままにすると保存済みのキーが維持されます。</string>
     <string name="notflix_keys_page_tmdb">TMDBキー</string>
     <string name="notflix_keys_page_trakt_id">Trakt · Client ID</string>
@@ -103,7 +103,7 @@
     <string name="notflix_collection_created_account">作成し、アカウントと同期しました。</string>
     <string name="notflix_calendar_title">カレンダー</string>
     <string name="notflix_calendar_source_trakt">Traktアカウントから</string>
-    <string name="notflix_calendar_source_nuvio">Notflixのドラマから</string>
+    <string name="notflix_calendar_source_nuvio">Xalflixのドラマから</string>
     <string name="notflix_calendar_empty">今後30日間に視聴中のドラマの新エピソードはありません</string>
     <string name="notflix_calendar_today">今日</string>
     <string name="notflix_calendar_tomorrow">明日</string>
@@ -149,12 +149,12 @@
     <string name="notflix_category_empty">このフォルダにはまだタイトルがありません</string>
     <string name="notflix_category_error_title">このタブを読み込めませんでした</string>
     <string name="notflix_settings_about_based_on">NuvioTVをベースにしています</string>
-    <string name="notflix_settings_about_credit">NuvioTVはGNU GPL-3.0で配布されています。Notflixは独自のインターフェースを追加するだけです。</string>
+    <string name="notflix_settings_about_credit">NuvioTVはGNU GPL-3.0で配布されています。Xalflixは独自のインターフェースを追加するだけです。</string>
     <string name="notflix_ambient_type_movie">映画</string>
     <string name="notflix_ambient_type_series">ドラマ</string>
     <string name="notflix_party_title">一緒に視聴</string>
     <string name="notflix_profile_add_title">プロフィールを追加</string>
-    <string name="notflix_profile_add_subtitle">Notflixを視聴する別の人のプロフィールを作成します。</string>
+    <string name="notflix_profile_add_subtitle">Xalflixを視聴する別の人のプロフィールを作成します。</string>
     <string name="notflix_profile_name_label">名前</string>
     <string name="notflix_profile_kids_label">キッズプロフィール</string>
     <string name="notflix_profile_kids_hint">全年齢向け（TP）のタイトルのみ。後で変更できます。</string>
@@ -175,15 +175,15 @@
     <string name="notflix_avatar_category_other">その他</string>
     <string name="notflix_avatar_xperience_hint">スマートフォンでスキャンし、アバターを選んでプロフィールで「割り当て」を押します（XperienceでNuvioアカウントを連携する必要があります）。</string>
     <string name="notflix_avatar_close">閉じる</string>
-    <string name="notflix_settings_updates_unavailable">Notflixの更新: リポジトリ公開後に利用可能になります。</string>
-    <string name="notflix_settings_privacy_body">Notflixは独自のデータを収集しません。アカウント、プロフィールとその同期はNuvioのものです。</string>
+    <string name="notflix_settings_updates_unavailable">Xalflixの更新: リポジトリ公開後に利用可能になります。</string>
+    <string name="notflix_settings_privacy_body">Xalflixは独自のデータを収集しません。アカウント、プロフィールとその同期はNuvioのものです。</string>
     <string name="notflix_settings_privacy_plugins">インストールしたアドオンには独自のプライバシーポリシーがあります。</string>
     <string name="notflix_settings_privacy_nuvio_link">Nuvio プライバシーポリシー</string>
     <string name="notflix_settings_privacy_close">閉じる</string>
-    <string name="notflix_licenses_notflix_title">Notflix — GPL-3.0</string>
-    <string name="notflix_licenses_notflix_body">Notflixのソースコード、GNU General Public License v3.0でライセンスされています。</string>
+    <string name="notflix_licenses_notflix_title">Xalflix — GPL-3.0</string>
+    <string name="notflix_licenses_notflix_body">Xalflixのソースコード、GNU General Public License v3.0でライセンスされています。</string>
     <string name="notflix_licenses_nuvio_title">NuvioMediaによるNuvioTVをベースにしています — GPL-3.0</string>
-    <string name="notflix_whats_new_title">Notflixの新機能</string>
+    <string name="notflix_whats_new_title">Xalflixの新機能</string>
     <string name="notflix_whats_new_version">バージョン %1$s</string>
     <string name="notflix_whats_new_ack">了解</string>
     <string name="notflix_whats_new_about_title">このバージョンの新機能</string>
@@ -196,7 +196,7 @@
         <item>プロフィールの作成・編集画面を修正：「保存」と「キャンセル」が常に表示されます。</item>
         <item>mpvプレーヤーを更新し、APIキーでのPremiumizeログインに対応、再生もより安定しました。</item>
     </string-array>
-    <string name="notflix_provider_tmdb_built_in">Notflixキー</string>
+    <string name="notflix_provider_tmdb_built_in">Xalflixキー</string>
     <string name="notflix_tmdb_attribution">この製品はTMDB APIを使用していますが、TMDBによって承認または認定されていません。</string>
     <string name="notflix_no_stream_addons_title">どのアドオンも動画を提供していません</string>
     <string name="notflix_show_watch_today_title">Show "Watch today" button</string>

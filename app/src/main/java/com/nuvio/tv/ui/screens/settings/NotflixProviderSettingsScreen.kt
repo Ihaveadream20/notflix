@@ -93,7 +93,7 @@ fun NotflixProviderSettingsContent(
                 ) {
                     item(key = "notflix_provider_phone") {
                         SettingsActionRow(
-                            settingId = "NotflixProviderSettingsScreen.notflix_provider_phone_title",
+                            settingId = "XalflixProviderSettingsScreen.notflix_provider_phone_title",
                             title = stringResource(R.string.notflix_provider_phone_title),
                             subtitle = phoneError ?: stringResource(R.string.notflix_provider_phone_subtitle),
                             onClick = { viewModel.startPhoneEntry() },
@@ -113,7 +113,7 @@ fun NotflixProviderSettingsContent(
                     }
                     item(key = "notflix_provider_introdb") {
                         SettingsActionRow(
-                            settingId = "NotflixProviderSettingsScreen.notflix_provider_introdb_title",
+                            settingId = "XalflixProviderSettingsScreen.notflix_provider_introdb_title",
                             title = stringResource(R.string.notflix_provider_introdb_title),
                             subtitle = stringResource(R.string.notflix_provider_introdb_subtitle),
                             // Blank uses the public IntroDB service, so it is not "not configured".
@@ -282,7 +282,7 @@ internal fun NotflixProviderTmdbRow(
     onClick: () -> Unit
 ) {
     SettingsActionRow(
-        settingId = "NotflixProviderSettingsScreen.notflix_provider_tmdb_title",
+        settingId = "XalflixProviderSettingsScreen.notflix_provider_tmdb_title",
         title = stringResource(R.string.notflix_provider_tmdb_title),
         subtitle = stringResource(R.string.notflix_provider_tmdb_subtitle),
         value = value,

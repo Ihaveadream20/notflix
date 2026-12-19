@@ -24,7 +24,7 @@
     <string name="extras_quick_pick_empty">Δεν έχουν φορτωθεί ακόμα αντίστοιχοι τίτλοι.</string>
     <string name="extras_send_to_tv">Αποστολή στην TV</string>
     <string name="extras_tv_remote_title">Τηλεχειριστήριο &amp; πληκτρολόγιο TV</string>
-    <string name="extras_tv_pair_hint">Εισαγάγετε διεύθυνση και κωδικό από το Notflix TV (Αναζήτηση → εικονίδιο QR)</string>
+    <string name="extras_tv_pair_hint">Εισαγάγετε διεύθυνση και κωδικό από το Xalflix TV (Αναζήτηση → εικονίδιο QR)</string>
     <string name="extras_tv_address_label">Διεύθυνση TV (π.χ. 192.168.1.50:8097)</string>
     <string name="extras_tv_code_label">Κωδικός σύζευξης</string>
     <string name="extras_tv_connect">Αποθήκευση &amp; σύνδεση</string>

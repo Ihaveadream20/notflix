@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">NotFlix</string>
+    <string name="app_name">Xalflix</string>
     <string name="tv_channel_continue_watching">視聴を続ける</string>
     <string name="type_movie">映画</string>
     <string name="type_movies">映画</string>
@@ -347,11 +347,11 @@
     <string name="about_licenses_attributions">ライセンス &amp; 帰属</string>
     <string name="about_licenses_attributions_subtitle">データソース、謝辞、Androidライセンス</string>
     <string name="licenses_attributions_title">ライセンス &amp; 帰属</string>
-    <string name="licenses_attributions_subtitle">Notflix TVが使用するデータプロバイダー、サービス、Android再生ライセンス</string>
+    <string name="licenses_attributions_subtitle">Xalflix TVが使用するデータプロバイダー、サービス、Android再生ライセンス</string>
     <string name="licenses_attributions_section_app">アプリライセンス</string>
     <string name="licenses_attributions_section_data">データ &amp; サービス</string>
     <string name="licenses_attributions_section_playback">Android再生ライセンス</string>
-    <string name="licenses_attributions_nuvio_title">Notflix TV</string>
+    <string name="licenses_attributions_nuvio_title">Xalflix TV</string>
     <string name="licenses_attributions_nuvio_body">ソースコードとライセンス条項はプロジェクトリポジトリで入手可能です。GNU General Public License v3.0 の下でライセンスされています。</string>
     <string name="licenses_attributions_tmdb_title">The Movie Database (TMDB)</string>
     <string name="licenses_attributions_tmdb_body">Nuvioは映画・TVのメタデータ、アートワーク、予告編、キャスト、制作詳細、コレクション、レコメンドにTMDB APIを使用しています。この製品はTMDB APIを使用していますが、TMDBによって承認または認定されていません。</string>
@@ -598,7 +598,7 @@
     <string name="playback_player_auto">自動（コンテンツに最適化）</string>
     <string name="playback_player_auto_desc">映画やドラマにはExoPlayer・アニメにはMPV</string>
     <string name="playback_engine_exoplayer_desc">現在のNuvio機能との互換性が最も高い。</string>
-    <string name="playback_engine_mvplayer_desc">Notflix OSDコントロール付きのlibmpvを使用。実験的。</string>
+    <string name="playback_engine_mvplayer_desc">Xalflix OSDコントロール付きのlibmpvを使用。実験的。</string>
 
     <string name="video_section">映像</string>
     <string name="audio_trailer_section">予告編</string>
@@ -1131,7 +1131,7 @@
     <string name="trakt_watch_progress_dialog_title">視聴進行状況</string>
     <string name="trakt_watch_progress_dialog_subtitle">Traktのスクロブルが有効な間、再開と視聴を続けるにTraktとNuvio Syncのどちらを使用するか選択してください</string>
     <string name="trakt_watch_progress_source_trakt">Trakt</string>
-    <string name="trakt_watch_progress_source_nuvio">Notflix Sync</string>
+    <string name="trakt_watch_progress_source_nuvio">Xalflix Sync</string>
     <string name="trakt_library_source_title">ライブラリソース</string>
     <string name="trakt_library_source_subtitle">コレクションの保存と表示に使用するライブラリを選択</string>
     <string name="trakt_library_source_dialog_title">ライブラリソース</string>
@@ -1631,7 +1631,7 @@
     <string name="library_delete_subtitle">Traktからリストとすべてのリストアイテムが削除されます</string>
     <string name="library_delete_confirm">削除</string>
     <string name="library_source_local">ローカル</string>
-    <string name="library_source_nuvio">NOTFLIX</string>
+    <string name="library_source_nuvio">XALFLIX</string>
     <string name="library_source_trakt">TRAKT</string>
     <string name="library_source_saved">保存済み</string>
     <string name="library_source_cloud">クラウド</string>
@@ -1984,7 +1984,7 @@
     <string name="cd_preview">プレビュー</string>
     <string name="cd_test">テスト</string>
     <string name="cd_unlink">リンク解除</string>
-    <string name="cd_nuvio_logo">Notflix TV</string>
+    <string name="cd_nuvio_logo">Xalflix TV</string>
     <string name="cd_trakt_logo">Traktロゴ</string>
     <string name="cd_trakt_qr">Trakt認証QR</string>
     <string name="cd_imdb">IMDb</string>
@@ -1995,7 +1995,7 @@
     <string name="cd_expand">%1$sを展開</string>
     <string name="cd_collapse">%1$sを折りたたむ</string>
     <string name="cd_qr_login">QRログインコード</string>
-    <string name="cd_nuvio">Notflix</string>
+    <string name="cd_nuvio">Xalflix</string>
 
     <string name="debug_signin_success">サインイン成功</string>
     <string name="debug_generate_description">デバッグ生成 %1$s アイテム #%2$d</string>
@@ -2734,7 +2734,7 @@
     <string name="notflix_wikipedia_fetched">取得日時: %1$s (UTC)</string>
     <string name="notflix_wikipedia_changes">抜粋した段落と完全な文。参考文献とテキスト以外の要素は削除されています。これはRotten Tomatoesの総意でもAIの要約でもありません。自動翻訳はありません。</string>
     <string name="notflix_wikipedia_close">閉じる</string>
-    <string name="notflix_home_collection_title">Notflix ホーム</string>
+    <string name="notflix_home_collection_title">Xalflix ホーム</string>
     <string name="notflix_home_folder_popular_movies">人気の映画</string>
     <string name="notflix_home_folder_popular_series">人気のシリーズ</string>
     <string name="notflix_home_folder_animated_movies">アニメ映画</string>
@@ -2770,7 +2770,7 @@
     <string name="notflix_billboard_play_description">%1$sを再生</string>
     <string name="notflix_billboard_info_description">詳細情報: %1$s</string>
     <string name="notflix_billboard_select">タイトル %1$d / %2$d を選択</string>
-    <string name="playback_unavailable_message">この作品を再生できるソースアドオンがありません。設定 › アドオンからインストールしてください（ガイド: r/NotflixTV）。</string>
+    <string name="playback_unavailable_message">この作品を再生できるソースアドオンがありません。設定 › アドオンからインストールしてください（ガイド: r/XalflixTV）。</string>
     <string name="settings_p2p_cache_memory_only">メモリのみ</string>
     <string name="settings_p2p_cache_memory_only_description">トレントのデータは RAM にだけ保持され、ストレージには書き込まれません。巻き戻すと再度ダウンロードされます。</string>
     <string name="subtitle_style_customize_ass">ASS/SSAスタイルをカスタマイズ</string>
@@ -2821,7 +2821,7 @@
     <string name="appearance_settings_style">設定画面のスタイル</string>
     <string name="appearance_settings_style_subtitle">設定画面の表示方法を選択します</string>
     <string name="appearance_launcher_artwork">ランチャーのアートワーク</string>
-    <string name="appearance_launcher_artwork_subtitle">テレビのホーム画面でのNotflixの表示を選択します</string>
+    <string name="appearance_launcher_artwork_subtitle">テレビのホーム画面でのXalflixの表示を選択します</string>
     <string name="ambient_mode_title">アンビエントモード</string>
     <string name="ambient_mode_subtitle">テレビが使われていない間、カタログのアートワークを表示します</string>
     <string name="ambient_mode_enabled_subtitle">リモコン操作がない状態が続いたら、画面を背景画像で埋めます</string>
@@ -2840,7 +2840,7 @@
     <string name="appearance_app_icon_picker_title">アプリのアイコンとバナーを選択</string>
     <string name="appearance_app_icon_picker_subtitle">各スタイルには、対応する正方形のアイコンとテレビ用バナーが含まれます</string>
     <string name="appearance_app_icon_confirmation_title">アプリのアイコンを変更しますか？</string>
-    <string name="appearance_app_icon_confirmation_message">%1$sに変更するとNotflixが終了します。テレビ用バナーは、デバイスを再起動するまで更新されない場合があります。続行するにはOKを選択してください。</string>
+    <string name="appearance_app_icon_confirmation_message">%1$sに変更するとXalflixが終了します。テレビ用バナーは、デバイスを再起動するまで更新されない場合があります。続行するにはOKを選択してください。</string>
     <string name="appearance_app_icon_change_failed">アイコンとバナーを変更できませんでした。もう一度お試しください。</string>
     <string name="appearance_app_icon_original">オリジナル</string>
     <string name="appearance_app_icon_arctic_blue">アークティックブルー</string>
@@ -2867,18 +2867,18 @@
     <string name="update_channel_dialog_subtitle">受け取りたい更新の種類を選択してください</string>
     <string name="update_channel_stable_description">日常的な利用向けです。</string>
     <string name="update_channel_beta_description">早期の更新です。不具合が含まれたり、機能が壊れたり、予期しない動作をする可能性があります。</string>
-    <string name="support_nuvio_name">Notflixを応援</string>
+    <string name="support_nuvio_name">Xalflixを応援</string>
     <string name="licenses_attributions_section_ui">UIライブラリ</string>
     <string name="licenses_attributions_haze_title">Haze 1.7.2</string>
     <string name="licenses_attributions_haze_body">背景のぼかし効果に使用しています。作者：Chris Banes。Apache License 2.0に基づきライセンスされています。</string>
     <string name="licenses_attributions_simkl_title">Simkl</string>
-    <string name="licenses_attributions_simkl_body">Notflixは、アカウント認証、ウォッチリスト、視聴履歴、再生の進行状況、スクロブルのためにSimklに接続します。映画、テレビ、アニメのトラッキングデータはSimklが提供しています。NotflixはSimklの関連会社ではなく、Simklの承認も受けていません。</string>
+    <string name="licenses_attributions_simkl_body">Xalflixは、アカウント認証、ウォッチリスト、視聴履歴、再生の進行状況、スクロブルのためにSimklに接続します。映画、テレビ、アニメのトラッキングデータはSimklが提供しています。XalflixはSimklの関連会社ではなく、Simklの承認も受けていません。</string>
     <string name="settings_tracking_title">トラッキング</string>
     <string name="settings_tracking_description">トラッキングサービスを連携し、ライブラリと「続きを見る」に使うサービスを選択します。</string>
     <string name="tracking_accounts_title">アカウント</string>
     <string name="tracking_accounts_subtitle">トラッキングサービスを連携・管理します</string>
     <string name="tracking_sources_title">ソース</string>
-    <string name="tracking_sources_subtitle">Notflixがライブラリと視聴の進行状況を読み取る場所を選択します。再生はすべての連携サービスにスクロブルされます。</string>
+    <string name="tracking_sources_subtitle">Xalflixがライブラリと視聴の進行状況を読み取る場所を選択します。再生はすべての連携サービスにスクロブルされます。</string>
     <string name="tracking_trakt_features_title">Traktの機能</string>
     <string name="tracking_trakt_features_subtitle">Trakt固有の履歴、レビュー、おすすめ</string>
     <string name="tracking_simkl_features_title">Simklの機能</string>
@@ -2895,8 +2895,8 @@
     <string name="tracking_status_connecting">接続中</string>
     <string name="tracking_finish_connection">連携の承認を完了してください</string>
     <string name="tracking_connecting_provider">%1$sの連携を開始中…</string>
-    <string name="tracking_watch_progress_dialog_subtitle">再開と「続きを見る」のためにNotflixが読み取るサービスを選択します。スクロブルはすべての連携サービスで引き続き有効です。</string>
-    <string name="tracking_library_source_dialog_subtitle">ライブラリのためにNotflixが読み取るサービスを選択します。再生はすべての連携サービスにスクロブルされます。</string>
+    <string name="tracking_watch_progress_dialog_subtitle">再開と「続きを見る」のためにXalflixが読み取るサービスを選択します。スクロブルはすべての連携サービスで引き続き有効です。</string>
+    <string name="tracking_library_source_dialog_subtitle">ライブラリのためにXalflixが読み取るサービスを選択します。再生はすべての連携サービスにスクロブルされます。</string>
     <string name="tracking_trakt_progress_required">Traktが視聴進行状況のソースの場合に利用できます</string>
     <string name="trakt_name">Trakt</string>
     <string name="simkl_name">Simkl</string>
@@ -2935,8 +2935,8 @@
     <string name="confirm_exit_toast">もう一度戻るを押すと終了します</string>
     <string name="action_switch">切り替え</string>
     <string name="action_back">戻る</string>
-    <string name="supporter_membership_title">Notflixサポーターメンバーシップ</string>
-    <string name="supporter_membership_description">Notflixを応援いただくと、インフラと継続的な開発の費用をまかなえ、基本機能を誰でも無料で使い続けられます。</string>
+    <string name="supporter_membership_title">Xalflixサポーターメンバーシップ</string>
+    <string name="supporter_membership_description">Xalflixを応援いただくと、インフラと継続的な開発の費用をまかなえ、基本機能を誰でも無料で使い続けられます。</string>
     <string name="supporter_membership_view">メンバーシップを見る</string>
     <string name="supporter_membership_manage">メンバーシップを管理</string>
     <string name="supporter_membership_refresh">更新</string>
@@ -2949,7 +2949,7 @@
     <string name="supporter_membership_tier_supporter">サポーター</string>
     <string name="supporter_membership_tier_supporter_plus">サポータープラス</string>
     <string name="supporter_membership_connected_title">Patreonは連携済みです</string>
-    <string name="supporter_membership_connected_description">このPatreonアカウントに有効なNotflixのティアが見つかりませんでした。利用可能なオプションを確認するか、Patreonのメンバーシップを変更したあとで更新してください。</string>
+    <string name="supporter_membership_connected_description">このPatreonアカウントに有効なXalflixのティアが見つかりませんでした。利用可能なオプションを確認するか、Patreonのメンバーシップを変更したあとで更新してください。</string>
     <string name="supporter_membership_scan_support">スキャンしてメンバーシップを表示</string>
     <string name="supporter_membership_scan_support_description">スマートフォンでサポーターメンバーシップのページを開きます。</string>
     <string name="supporter_membership_scan_manage">スキャンしてメンバーシップを管理</string>
@@ -2957,8 +2957,8 @@
     <string name="cd_membership_qr">メンバーシップページのQRコード</string>
     <string name="supporters_level_supporter">サポーター</string>
     <string name="supporters_level_supporter_plus">サポーター+</string>
-    <string name="supporters_since">%1$sからNotflixを応援中</string>
-    <string name="supporters_since_unknown">Notflixを誇りを持って応援中</string>
+    <string name="supporters_since">%1$sからXalflixを応援中</string>
+    <string name="supporters_since_unknown">Xalflixを誇りを持って応援中</string>
     <string name="playback_section_player_title">プレーヤー</string>
     <string name="playback_section_player_title_desc">デフォルトのプレーヤー、内部エンジン、エラー時のフォールバック。</string>
     <string name="playback_section_stream_selection">ストリームの選択</string>
@@ -3212,7 +3212,7 @@
     <string name="profile_editor_tab_avatar">アバター</string>
     <string name="profile_editor_tab_background">背景</string>
     <string name="profile_choose_background">プロフィールの背景を選択</string>
-    <string name="profile_background_member_note">カスタム背景のURLは、NotflixのWebパネルで設定できます。</string>
+    <string name="profile_background_member_note">カスタム背景のURLは、XalflixのWebパネルで設定できます。</string>
     <string name="profile_background_normal">通常</string>
     <string name="profile_background_custom">カスタム</string>
     <string name="profile_avatar_category_supporter">サポーター</string>
@@ -3429,9 +3429,9 @@
     <string name="simkl_visit">Simklを開く</string>
     <string name="simkl_sync_info_action">同期の仕組み</string>
     <string name="simkl_sync_info_title">Simklの同期の仕組み</string>
-    <string name="simkl_sync_info_description">NotflixはSimklを最大で%1$d分に1回自動で確認します。他のアプリやSimklのWebサイトで行った変更は、反映されるまでにこの時間がかかる場合があります。</string>
+    <string name="simkl_sync_info_description">XalflixはSimklを最大で%1$d分に1回自動で確認します。他のアプリやSimklのWebサイトで行った変更は、反映されるまでにこの時間がかかる場合があります。</string>
     <string name="simkl_sync_info_activity">更新のたびに、まずSimklが変更を通知しているかを確認し、更新分のみをダウンロードします。これはSimklのAPIルールに沿った方法で、不要なデータ使用を減らし、サービスの安定性維持にも役立ちます。</string>
-    <string name="simkl_sync_info_manual">Notflixで行った変更はすぐにSimklに送信されます。リモートの変更をもっと早く確認したいときは、「今すぐ同期」を使ってください。</string>
+    <string name="simkl_sync_info_manual">Xalflixで行った変更はすぐにSimklに送信されます。リモートの変更をもっと早く確認したいときは、「今すぐ同期」を使ってください。</string>
     <string name="simkl_sync_info_library_statuses">Simklの「保留中」または「中止」リストに入れた番組は、「続きを見る」から非表示になります。どちらかのリストにある間は、非表示のままです。</string>
     <string name="simkl_sync_info_docs">Simkl同期ガイドを読む</string>
     <string name="error_open_browser_failed">ブラウザを開けませんでした</string>
@@ -3525,7 +3525,7 @@
     <string name="stream_resume_from_time">%1$sから再開</string>
     <string name="stream_resume_from_percent">%1$d%%から再開</string>
     <string name="addon_tracking_consent_title">トラッキングアドオン</string>
-    <string name="addon_tracking_consent_body">%1$s はトラッキングアドオンです。Notflix はあなたのアクティビティをこのアドオンに送信します：再生・一時停止・停止した内容と再生位置、ライブラリへの追加・削除、視聴済み・未視聴の設定。これらのデータは Notflix の外に送られ、アドオンの開発者と接続先のサービスが扱います。</string>
+    <string name="addon_tracking_consent_body">%1$s はトラッキングアドオンです。Xalflix はあなたのアクティビティをこのアドオンに送信します：再生・一時停止・停止した内容と再生位置、ライブラリへの追加・削除、視聴済み・未視聴の設定。これらのデータは Xalflix の外に送られ、アドオンの開発者と接続先のサービスが扱います。</string>
     <string name="addon_tracking_consent_checkbox">視聴アクティビティとライブラリをこのアドオンと共有することに同意します</string>
     <string name="addon_tracking_consent_checked">チェック済み</string>
     <string name="addon_tracking_consent_unchecked">未チェック</string>

@@ -4,16 +4,16 @@
     <string name="notflix_appearance_active">Активно: %1$s</string>
     <string name="notflix_save_failed">Не вдалося зберегти зміну</string>
     <string name="notflix_home_motion_title">Рух на головному екрані</string>
-    <string name="notflix_home_motion_help">Діє лише на головному екрані Notflix. Зменшений прибирає збільшення й анімацію карток; розгорнута інформація та фокус залишаються доступними.</string>
+    <string name="notflix_home_motion_help">Діє лише на головному екрані Xalflix. Зменшений прибирає збільшення й анімацію карток; розгорнута інформація та фокус залишаються доступними.</string>
     <string name="notflix_home_motion_normal">Звичайний</string>
     <string name="notflix_home_motion_reduced">Зменшений</string>
     <string name="notflix_card_open_title">Відкриття карток</string>
-    <string name="notflix_card_open_help">Скільки часу назва має бути у фокусі, перш ніж картка розгорнеться. Діє лише на головному екрані Notflix.</string>
+    <string name="notflix_card_open_help">Скільки часу назва має бути у фокусі, перш ніж картка розгорнеться. Діє лише на головному екрані Xalflix.</string>
     <string name="notflix_card_open_instant">Миттєве</string>
     <string name="notflix_card_open_normal">Звичайне</string>
     <string name="notflix_card_open_slow">Повільне</string>
     <string name="notflix_card_size_title">Розмір карток</string>
-    <string name="notflix_card_size_help">Застосовується лише на головному екрані Notflix. Змінює розмір постерів і «Продовжити перегляд»; відомості на картці залишаються читабельними.</string>
+    <string name="notflix_card_size_help">Застосовується лише на головному екрані Xalflix. Змінює розмір постерів і «Продовжити перегляд»; відомості на картці залишаються читабельними.</string>
     <string name="notflix_card_size_small">Малий</string>
     <string name="notflix_card_size_medium">Середній</string>
     <string name="notflix_card_size_large">Великий</string>
@@ -68,7 +68,7 @@
     <string name="notflix_search_backspace">Видалити</string>
     <string name="notflix_search_retry">Повторити</string>
     <string name="notflix_search_prompt">Пошук</string>
-    <string name="notflix_provider_title">Notflix</string>
+    <string name="notflix_provider_title">Xalflix</string>
     <string name="notflix_provider_subtitle">Необов’язкові ключі сторонніх постачальників</string>
     <string name="notflix_provider_tmdb_title">Ключ API TMDB</string>
     <string name="notflix_provider_tmdb_subtitle">Використовується для зображень і метаданих. Надсилається лише до TMDB.</string>
@@ -76,7 +76,7 @@
     <string name="notflix_provider_introdb_subtitle">Використовується для даних пропуску інтро. Надсилається лише на цей сервер IntroDB.</string>
     <string name="notflix_provider_not_set">Не налаштовано</string>
     <string name="notflix_provider_introdb_default">Публічний сервіс</string>
-    <string name="notflix_provider_tmdb_missing">TMDB увімкнено, але ключ API не задано. Додайте його в Налаштування › Інтеграція › Notflix.</string>
+    <string name="notflix_provider_tmdb_missing">TMDB увімкнено, але ключ API не задано. Додайте його в Налаштування › Інтеграція › Xalflix.</string>
     <string name="notflix_provider_dialog_tmdb_title">Ключ API TMDB</string>
     <string name="notflix_provider_dialog_introdb_title">URL IntroDB</string>
     <string name="notflix_provider_dialog_subtitle">Зберігається лише на цьому пристрої.</string>
@@ -85,7 +85,7 @@
     <string name="notflix_provider_phone_subtitle">Відскануйте QR-код телефоном і введіть ключі його клавіатурою.</string>
     <string name="notflix_provider_phone_instruction">Телефон і телевізор мають бути в одній мережі Wi-Fi. Закрийте це вікно після завершення.</string>
     <string name="notflix_provider_phone_error">Немає мережі, щоб відкрити сторінку для телефона.</string>
-    <string name="notflix_keys_page_title">NOTFLIX · Ключі</string>
+    <string name="notflix_keys_page_title">XALFLIX · Ключі</string>
     <string name="notflix_keys_page_subtitle">Введіть ключі тут клавіатурою телефона. Вони зберігаються лише на цьому телевізорі. Залиште поле порожнім, щоб зберегти поточний ключ.</string>
     <string name="notflix_keys_page_tmdb">Ключ TMDB</string>
     <string name="notflix_keys_page_trakt_id">Trakt · Client ID</string>
@@ -103,7 +103,7 @@
     <string name="notflix_collection_created_account">Створено й синхронізовано з вашим акаунтом.</string>
     <string name="notflix_calendar_title">Календар</string>
     <string name="notflix_calendar_source_trakt">З вашого акаунта Trakt</string>
-    <string name="notflix_calendar_source_nuvio">З ваших серіалів у Notflix</string>
+    <string name="notflix_calendar_source_nuvio">З ваших серіалів у Xalflix</string>
     <string name="notflix_calendar_empty">Немає прем’єр ваших серіалів у наступні 30 днів</string>
     <string name="notflix_calendar_today">Сьогодні</string>
     <string name="notflix_calendar_tomorrow">Завтра</string>
@@ -153,12 +153,12 @@
     <string name="notflix_category_empty">У цій теці ще немає назв</string>
     <string name="notflix_category_error_title">Не вдалося завантажити вкладку</string>
     <string name="notflix_settings_about_based_on">На основі NuvioTV</string>
-    <string name="notflix_settings_about_credit">NuvioTV розповсюджується за ліцензією GNU GPL-3.0. Notflix лише додає свій інтерфейс.</string>
+    <string name="notflix_settings_about_credit">NuvioTV розповсюджується за ліцензією GNU GPL-3.0. Xalflix лише додає свій інтерфейс.</string>
     <string name="notflix_ambient_type_movie">Фільм</string>
     <string name="notflix_ambient_type_series">Серіал</string>
     <string name="notflix_party_title">Дивитися разом</string>
     <string name="notflix_profile_add_title">Додати профіль</string>
-    <string name="notflix_profile_add_subtitle">Створіть профіль для іншої людини, яка дивиться Notflix.</string>
+    <string name="notflix_profile_add_subtitle">Створіть профіль для іншої людини, яка дивиться Xalflix.</string>
     <string name="notflix_profile_name_label">Ім’я</string>
     <string name="notflix_profile_kids_label">Дитячий профіль</string>
     <string name="notflix_profile_kids_hint">Лише назви для всіх вікових категорій (TP). Пізніше це можна змінити.</string>
@@ -179,15 +179,15 @@
     <string name="notflix_avatar_category_other">Інші</string>
     <string name="notflix_avatar_xperience_hint">Відскануйте телефоном, виберіть аватар і натисніть «Призначити» у своєму профілі (потрібно прив’язати акаунт Nuvio у Xperience).</string>
     <string name="notflix_avatar_close">Закрити</string>
-    <string name="notflix_settings_updates_unavailable">Оновлення Notflix: доступні після публікації репозиторію.</string>
-    <string name="notflix_settings_privacy_body">Notflix не збирає власних даних. Акаунт, профілі та їхня синхронізація належать Nuvio.</string>
+    <string name="notflix_settings_updates_unavailable">Оновлення Xalflix: доступні після публікації репозиторію.</string>
+    <string name="notflix_settings_privacy_body">Xalflix не збирає власних даних. Акаунт, профілі та їхня синхронізація належать Nuvio.</string>
     <string name="notflix_settings_privacy_plugins">Додатки, які ви встановлюєте, мають власні політики конфіденційності.</string>
     <string name="notflix_settings_privacy_nuvio_link">Політика конфіденційності Nuvio</string>
     <string name="notflix_settings_privacy_close">Закрити</string>
-    <string name="notflix_licenses_notflix_title">Notflix — GPL-3.0</string>
-    <string name="notflix_licenses_notflix_body">Вихідний код Notflix за ліцензією GNU General Public License v3.0.</string>
+    <string name="notflix_licenses_notflix_title">Xalflix — GPL-3.0</string>
+    <string name="notflix_licenses_notflix_body">Вихідний код Xalflix за ліцензією GNU General Public License v3.0.</string>
     <string name="notflix_licenses_nuvio_title">На основі NuvioTV від NuvioMedia — GPL-3.0</string>
-    <string name="notflix_whats_new_title">Нове в Notflix</string>
+    <string name="notflix_whats_new_title">Нове в Xalflix</string>
     <string name="notflix_whats_new_version">Версія %1$s</string>
     <string name="notflix_whats_new_ack">Зрозуміло</string>
     <string name="notflix_whats_new_about_title">Нове в цій версії</string>
@@ -200,7 +200,7 @@
         <item>Виправлено екрани створення та редагування профілю: «Зберегти» і «Скасувати» завжди видно.</item>
         <item>Оновлений плеєр mpv, вхід у Premiumize за ключем API та надійніше відтворення.</item>
     </string-array>
-    <string name="notflix_provider_tmdb_built_in">Ключ Notflix</string>
+    <string name="notflix_provider_tmdb_built_in">Ключ Xalflix</string>
     <string name="notflix_tmdb_attribution">Цей продукт використовує API TMDB, але не схвалений і не сертифікований TMDB.</string>
     <string name="notflix_no_stream_addons_title">Жодне з ваших доповнень не надає відео</string>
     <string name="notflix_show_watch_today_title">Show "Watch today" button</string>

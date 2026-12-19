@@ -78,7 +78,7 @@
     <string name="plex_pin_wrong">Błędny PIN. Spróbuj ponownie.</string>
     <string name="plex_signing_in">Logowanie…</string>
     <string name="plex_add_description">Zaloguj się kontem Plex.</string>
-    <string name="plex_sign_in_subtitle">Zaloguj się na plex.tv. Hasła do Plex nigdy nie wpisuje się w Notflix.</string>
+    <string name="plex_sign_in_subtitle">Zaloguj się na plex.tv. Hasła do Plex nigdy nie wpisuje się w Xalflix.</string>
     <string name="plex_code_starting">Przygotowywanie…</string>
     <string name="plex_code_instructions">Na innym urządzeniu otwórz %1$s, zaloguj się do Plex i wpisz ten kod.</string>
     <string name="plex_code_expired">To logowanie wygasło.</string>

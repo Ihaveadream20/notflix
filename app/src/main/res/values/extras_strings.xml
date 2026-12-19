@@ -28,7 +28,7 @@
 
     <!-- TV Companion / Cast & Remote -->
     <string name="companion_title">Phone Remote &amp; Keyboard</string>
-    <string name="companion_subtitle">Scan with your phone or open the address below on the same Wi-Fi to type searches, control playback or cast from Notflix Mobile.</string>
+    <string name="companion_subtitle">Scan with your phone or open the address below on the same Wi-Fi to type searches, control playback or cast from Xalflix Mobile.</string>
     <string name="companion_pair_code">Code: %1$s</string>
     <string name="companion_no_wifi">Connect the TV to Wi-Fi or Ethernet to pair a phone.</string>
     <string name="companion_blocked_kids">Blocked by active Kids profile age limit.</string>
@@ -82,8 +82,8 @@
     <string name="extras_accent_orange">Orange</string>
     <string name="extras_accent_pink">Pink</string>
     <string name="extras_search_keyboard_title">Search keyboard</string>
-    <string name="extras_search_keyboard_desc">Notflix keyboard on screen, or a text field that opens your TV’s keyboard (Gboard and its microphone)</string>
-    <string name="extras_search_keyboard_notflix">Notflix keyboard</string>
+    <string name="extras_search_keyboard_desc">Xalflix keyboard on screen, or a text field that opens your TV’s keyboard (Gboard and its microphone)</string>
+    <string name="extras_search_keyboard_notflix">Xalflix keyboard</string>
     <string name="extras_search_keyboard_system">System keyboard</string>
     <string name="extras_like_title">Like</string>
     <string name="extras_dislike_title">Not for me</string>

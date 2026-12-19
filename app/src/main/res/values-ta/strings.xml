@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">NotFlix</string>
+    <string name="app_name">Xalflix</string>
     <string name="tv_channel_continue_watching">தொடர்ந்து பார்க்கவும்</string>
     <string name="type_movie">திரைப்படம்</string>
     <string name="type_movies">திரைப்படங்கள்</string>
@@ -499,12 +499,12 @@
 
         <!-- SupportersContributorsScreen -->
     <string name="supporters_contributors_title">ஆதரவாளர்கள் &amp; பங்களிப்பாளர்கள்</string>
-    <string name="supporters_contributors_subtitle">Notflix-க்கு ஆதரவளிக்கும் மற்றும் டிவி, மொபைல் முழுவதும் இதை உருவாக்கும் நபர்கள்.</string>
+    <string name="supporters_contributors_subtitle">Xalflix-க்கு ஆதரவளிக்கும் மற்றும் டிவி, மொபைல் முழுவதும் இதை உருவாக்கும் நபர்கள்.</string>
     <string name="supporters_contributors_supporters_copy">ஆதரவாளர்கள் மற்றும் நன்கொடையாளர்கள் இந்த திட்டம் தொடர்ந்து முன்னேற, கட்டமைப்பு செலவுகளை ஏற்க, மற்றும் பெரிய அம்சங்களுக்கு இடமளிக்க உதவுகின்றனர்.</string>
-    <string name="supporters_contributors_donate_copy">Notflix எப்போதும் இலவசமாகவும் திறந்த மூலமாகவும் இருக்கும். திட்டத்தை ஆதரிக்க விரும்பினால், இதற்கான நேரம் மற்றும் கட்டமைப்பு செலவுகளுக்கு உதவலாம்.</string>
-    <string name="supporters_contributors_donate_button">Notflix-க்கு நன்கொடை அளிக்கவும்</string>
+    <string name="supporters_contributors_donate_copy">Xalflix எப்போதும் இலவசமாகவும் திறந்த மூலமாகவும் இருக்கும். திட்டத்தை ஆதரிக்க விரும்பினால், இதற்கான நேரம் மற்றும் கட்டமைப்பு செலவுகளுக்கு உதவலாம்.</string>
+    <string name="supporters_contributors_donate_button">Xalflix-க்கு நன்கொடை அளிக்கவும்</string>
     <string name="supporters_contributors_qr_title">நன்கொடை அளிக்க ஸ்கேன் செய்யவும்</string>
-    <string name="supporters_contributors_qr_subtitle">Notflix-வை ஆதரிக்க உங்கள் தொலைபேசியில் இணைப்பைத் திறக்கவும்.</string>
+    <string name="supporters_contributors_qr_subtitle">Xalflix-வை ஆதரிக்க உங்கள் தொலைபேசியில் இணைப்பைத் திறக்கவும்.</string>
     <string name="supporters_contributors_qr_hint">QR குறியீட்டை கேமராவால் ஸ்கேன் செய்யவும் அல்லது கீழே உள்ள பொத்தானைப் பயன்படுத்தவும்.</string>
     <string name="supporters_contributors_back_button">விவரங்களுக்கு திரும்பு</string>
     <string name="supporters_tab">ஆதரவாளர்கள்</string>
@@ -518,7 +518,7 @@
     <string name="sponsors_loading">ஆதரிப்பாளர்கள் ஏற்றப்படுகிறது…</string>
     <string name="sponsors_empty">இன்னும் ஆதரிப்பாளர்கள் இல்லை.</string>
     <string name="sponsors_error_title">ஆதரிப்பாளர்களை ஏற்ற முடியவில்லை</string>
-    <string name="sponsors_detail_copy">வளர்ச்சியின் பல பகுதிகளில் ஆதரவு வழங்கி Notflix முன்னேற உதவுகின்றனர்.</string>
+    <string name="sponsors_detail_copy">வளர்ச்சியின் பல பகுதிகளில் ஆதரவு வழங்கி Xalflix முன்னேற உதவுகின்றனர்.</string>
     <string name="sponsors_channel_unavailable">ஆதரிப்பாளர் சேனல் கிடைக்கவில்லை.</string>
     <string name="sponsors_open_channel">ஆதரிப்பாளர் சேனலை திற</string>
     <string name="contributors_loading">GitHub பங்களிப்பாளர்கள் ஏற்றப்படுகிறது…</string>
@@ -580,8 +580,8 @@
     <string name="playback_player_ask_desc">ஒவ்வொரு முறையும் பிளேயரை தேர்வு செய்</string>
     <string name="playback_player_auto">தானாக (உள்ளடக்கத்திற்கு சிறந்தது)</string>
     <string name="playback_player_auto_desc">திரைப்படங்கள் &amp; தொடர்களுக்கு ExoPlayer · Anime-க்கு MPV</string>
-    <string name="playback_engine_exoplayer_desc">தற்போதைய Notflix அம்சங்களுடன் சிறந்த பொருத்தம்.</string>
-    <string name="playback_engine_mvplayer_desc">Notflix OSD கட்டுப்பாடுகளுடன் libmpv பயன்படுத்துகிறது. சோதனை நிலையில் உள்ளது.</string>
+    <string name="playback_engine_exoplayer_desc">தற்போதைய Xalflix அம்சங்களுடன் சிறந்த பொருத்தம்.</string>
+    <string name="playback_engine_mvplayer_desc">Xalflix OSD கட்டுப்பாடுகளுடன் libmpv பயன்படுத்துகிறது. சோதனை நிலையில் உள்ளது.</string>
 
         <!-- PlaybackAudioSettings -->
     <string name="audio_trailer_section">ட்ரெய்லர்</string>
@@ -2292,7 +2292,7 @@
     <string name="notflix_wikipedia_fetched">பெறப்பட்டது: %1$s (UTC)</string>
     <string name="notflix_wikipedia_changes">தேர்ந்தெடுத்த பத்திகள் மற்றும் முழு வாக்கியங்கள்; மேற்கோள்கள் மற்றும் உரையல்லாத கூறுகள் நீக்கப்பட்டன. இது Rotten Tomatoes ஒருமித்த கருத்தோ AI சுருக்கமோ அல்ல. தானியங்கி மொழிபெயர்ப்பு இல்லை.</string>
     <string name="notflix_wikipedia_close">மூடு</string>
-    <string name="notflix_home_collection_title">Notflix முகப்பு</string>
+    <string name="notflix_home_collection_title">Xalflix முகப்பு</string>
     <string name="notflix_home_folder_popular_movies">பிரபல திரைப்படங்கள்</string>
     <string name="notflix_home_folder_popular_series">பிரபல தொடர்கள்</string>
     <string name="notflix_home_folder_animated_movies">அனிமேஷன் திரைப்படங்கள்</string>
@@ -2328,7 +2328,7 @@
     <string name="notflix_billboard_play_description">%1$s இயக்கு</string>
     <string name="notflix_billboard_info_description">மேலும் தகவல்: %1$s</string>
     <string name="notflix_billboard_select">தலைப்பு %1$d / %2$d தேர்ந்தெடு</string>
-    <string name="playback_unavailable_message">எந்த மூல ஆட்-ஆனும் இந்தத் தலைப்பை இயக்க முடியாது. அமைப்புகள் › ஆட்-ஆன்களில் ஒன்றை நிறுவவும் (வழிகாட்டிகள்: r/NotflixTV).</string>
+    <string name="playback_unavailable_message">எந்த மூல ஆட்-ஆனும் இந்தத் தலைப்பை இயக்க முடியாது. அமைப்புகள் › ஆட்-ஆன்களில் ஒன்றை நிறுவவும் (வழிகாட்டிகள்: r/XalflixTV).</string>
     <string name="settings_p2p_cache_memory_only">நினைவகம் மட்டும்</string>
     <string name="settings_p2p_cache_memory_only_description">டோரண்ட் தரவு RAM-இல் மட்டுமே இருக்கும், சேமிப்பகத்தில் ஒருபோதும் எழுதப்படாது. பின்னோக்கிச் சென்றால் மீண்டும் பதிவிறக்கப்படும்.</string>
     <string name="subtitle_style_customize_ass">ASS/SSA பாணியைத் தனிப்பயனாக்கு</string>
@@ -2342,7 +2342,7 @@
     <string name="notflix_direct_play_title">Reproducción directa (Solo Play)</string>
     <string name="notflix_direct_play_sub">Empieza a reproducir al instante al elegir un título. Mantén pulsado para abrir la ficha.</string>
     <string name="addon_tracking_consent_title">கண்காணிப்பு ஆட்ஆன்</string>
-    <string name="addon_tracking_consent_body">%1$s ஒரு கண்காணிப்பு ஆட்ஆன். Notflix உங்கள் செயல்பாட்டை இதற்கு அனுப்பும்: நீங்கள் இயக்குவது, இடைநிறுத்துவது, நிறுத்துவது மற்றும் அதன் நிலை, நூலகத்தில் சேர்ப்பது அல்லது நீக்குவது, பார்த்தது அல்லது பார்க்காதது எனக் குறிப்பது. இந்தத் தரவு Notflix-ஐ விட்டு வெளியேறி, ஆட்ஆன் உருவாக்குநரும் அது இணையும் சேவையும் கையாளும்.</string>
+    <string name="addon_tracking_consent_body">%1$s ஒரு கண்காணிப்பு ஆட்ஆன். Xalflix உங்கள் செயல்பாட்டை இதற்கு அனுப்பும்: நீங்கள் இயக்குவது, இடைநிறுத்துவது, நிறுத்துவது மற்றும் அதன் நிலை, நூலகத்தில் சேர்ப்பது அல்லது நீக்குவது, பார்த்தது அல்லது பார்க்காதது எனக் குறிப்பது. இந்தத் தரவு Xalflix-ஐ விட்டு வெளியேறி, ஆட்ஆன் உருவாக்குநரும் அது இணையும் சேவையும் கையாளும்.</string>
     <string name="addon_tracking_consent_checkbox">இந்த ஆட்ஆனுடன் என் பார்வைச் செயல்பாட்டையும் நூலகத்தையும் பகிர ஒப்புக்கொள்கிறேன்</string>
     <string name="addon_tracking_consent_checked">குறிக்கப்பட்டது</string>
     <string name="addon_tracking_consent_unchecked">குறிக்கப்படவில்லை</string>

@@ -11,13 +11,13 @@
     <string name="party_title">साथ देखें</string>
     <string name="party_start_description">दोस्तों को बुलाएँ। हर कोई अपने सोर्स से चलाता है और सब सिंक में रहते हैं।</string>
     <string name="party_start_action">साथ देखना शुरू करें</string>
-    <string name="party_sign_in_required">साथ देखने के लिए अपने Notflix खाते में साइन इन करें।</string>
+    <string name="party_sign_in_required">साथ देखने के लिए अपने Xalflix खाते में साइन इन करें।</string>
     <string name="party_unavailable">साथ देखना अभी उपलब्ध नहीं है।</string>
     <string name="party_experimental">साथ देखना प्रयोगात्मक है और हो सकता है अपेक्षा के अनुसार काम न करे।</string>
     <string name="party_code_label">पार्टी कोड</string>
     <string name="party_copy_invite">निमंत्रण कॉपी करें</string>
     <string name="party_invite_copied">निमंत्रण कॉपी हो गया</string>
-    <string name="party_invite_message">कोड %1$s के साथ मेरी Notflix साथ देखने वाली पार्टी में जुड़ें\n%2$s</string>
+    <string name="party_invite_message">कोड %1$s के साथ मेरी Xalflix साथ देखने वाली पार्टी में जुड़ें\n%2$s</string>
     <string name="party_seats">%2$d में से %1$d सीट</string>
     <string name="party_host">होस्ट</string>
     <string name="party_you">आप</string>

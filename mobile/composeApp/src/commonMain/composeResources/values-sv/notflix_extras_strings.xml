@@ -24,7 +24,7 @@
     <string name="extras_quick_pick_empty">Inga matchande titlar inlästa ännu.</string>
     <string name="extras_send_to_tv">Skicka till TV</string>
     <string name="extras_tv_remote_title">TV-fjärr &amp; tangentbord</string>
-    <string name="extras_tv_pair_hint">Ange adress och kod från Notflix TV (Sök → QR-ikonen)</string>
+    <string name="extras_tv_pair_hint">Ange adress och kod från Xalflix TV (Sök → QR-ikonen)</string>
     <string name="extras_tv_address_label">TV-adress (t.ex. 192.168.1.50:8097)</string>
     <string name="extras_tv_code_label">Parkopplingskod</string>
     <string name="extras_tv_connect">Spara &amp; anslut</string>

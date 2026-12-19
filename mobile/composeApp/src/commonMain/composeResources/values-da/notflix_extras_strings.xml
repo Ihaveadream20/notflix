@@ -24,7 +24,7 @@
     <string name="extras_quick_pick_empty">Ingen matchende titler indlæst endnu.</string>
     <string name="extras_send_to_tv">Send til TV</string>
     <string name="extras_tv_remote_title">TV-fjernbetjening &amp; tastatur</string>
-    <string name="extras_tv_pair_hint">Indtast adresse og kode fra Notflix TV (Søg → QR-ikonet)</string>
+    <string name="extras_tv_pair_hint">Indtast adresse og kode fra Xalflix TV (Søg → QR-ikonet)</string>
     <string name="extras_tv_address_label">TV-adresse (f.eks. 192.168.1.50:8097)</string>
     <string name="extras_tv_code_label">Parringskode</string>
     <string name="extras_tv_connect">Gem &amp; forbind</string>

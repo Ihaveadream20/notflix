@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Notflix mobile translations. -->
-    <string name="notflix_tv_whats_new_title">Notflix 新功能</string>
+    <!-- Xalflix mobile translations. -->
+    <string name="notflix_tv_whats_new_title">Xalflix 新功能</string>
     <string name="notflix_tv_whats_new_version">版本 %1$s</string>
     <string name="notflix_tv_whats_new_ack">知道了</string>
     <string-array name="notflix_tv_whats_new_items">
@@ -10,6 +10,6 @@
         <item>更聪明的搜索：即使有错别字、缺少重音或标点，也能找到你想要的内容。</item>
         <item>倒退时显示字幕（可选），花括号中的译者注释不再显示。</item>
         <item>可选的悬浮底部栏，播放器支持双指缩放。</item>
-        <item>修复了 Simkl 登录，Notflix 现在可与 Nuvio 共存。</item>
+        <item>修复了 Simkl 登录，Xalflix 现在可与 Nuvio 共存。</item>
     </string-array>
 </resources>

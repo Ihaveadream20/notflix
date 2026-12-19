@@ -5,7 +5,7 @@
     <string name="party_start_title">一緒に視聴</string>
     <string name="party_start_description">友だちを招待しましょう。それぞれが自分のソースで再生し、同期されます。</string>
     <string name="party_start_action">ウォッチパーティーを開始</string>
-    <string name="party_sign_in_required">ウォッチパーティーを使うには、Notflixアカウントにログインしてください。</string>
+    <string name="party_sign_in_required">ウォッチパーティーを使うには、Xalflixアカウントにログインしてください。</string>
     <string name="party_unavailable">現在ウォッチパーティーは利用できません。</string>
     <string name="party_experimental">ウォッチパーティーは試験的な機能で、期待どおりに動作しない場合があります。</string>
     <string name="party_code_label">パーティーコード</string>
@@ -73,7 +73,7 @@
     <string name="party_share_unavailable">このストリームは共有できません。</string>
     <string name="party_shared_by">%1$sが共有</string>
     <string name="party_invite_scan">スマートフォンでスキャンして参加</string>
-    <string name="party_invite_share">またはコードを共有してください。友だちは、どのNotflixアプリでも「一緒に視聴」で入力できます。</string>
+    <string name="party_invite_share">またはコードを共有してください。友だちは、どのXalflixアプリでも「一緒に視聴」で入力できます。</string>
     <string name="party_invite_qr">ウォッチパーティー招待のQRコード</string>
     <string name="party_phone_chat_note">このプロフィールでスマートフォンの「一緒に視聴」を開くと、チャットできます。</string>
     <string name="party_pause_requested">スマホから一時停止しました</string>

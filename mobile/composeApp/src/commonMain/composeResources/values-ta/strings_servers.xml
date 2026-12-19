@@ -79,7 +79,7 @@
     <string name="plex_pin_wrong">தவறான PIN. மீண்டும் முயற்சிக்கவும்.</string>
     <string name="plex_signing_in">உள்நுழைகிறது…</string>
     <string name="plex_add_description">உங்கள் Plex கணக்கில் உள்நுழையவும்.</string>
-    <string name="plex_sign_in_subtitle">plex.tv-இல் உள்நுழையவும். உங்கள் Plex கடவுச்சொல் Notflix-இல் ஒருபோதும் உள்ளிடப்படாது.</string>
+    <string name="plex_sign_in_subtitle">plex.tv-இல் உள்நுழையவும். உங்கள் Plex கடவுச்சொல் Xalflix-இல் ஒருபோதும் உள்ளிடப்படாது.</string>
     <string name="plex_code_starting">தயாராகிறது…</string>
     <string name="plex_code_instructions">வேறொரு சாதனத்தில் %1$s-ஐத் திறந்து, Plex-இல் உள்நுழைந்து இந்தக் குறியீட்டை உள்ளிடவும்.</string>
     <string name="plex_code_expired">இந்த உள்நுழைவு காலாவதியானது.</string>

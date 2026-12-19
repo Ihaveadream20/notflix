@@ -24,7 +24,7 @@
     <string name="extras_quick_pick_empty">Še ni naloženih ujemajočih se naslovov.</string>
     <string name="extras_send_to_tv">Pošlji na TV</string>
     <string name="extras_tv_remote_title">TV daljinec in tipkovnica</string>
-    <string name="extras_tv_pair_hint">Vnesite naslov in kodo iz Notflix TV (Iskanje → ikona QR)</string>
+    <string name="extras_tv_pair_hint">Vnesite naslov in kodo iz Xalflix TV (Iskanje → ikona QR)</string>
     <string name="extras_tv_address_label">Naslov TV (npr. 192.168.1.50:8097)</string>
     <string name="extras_tv_code_label">Koda za seznanitev</string>
     <string name="extras_tv_connect">Shrani in poveži</string>

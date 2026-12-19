@@ -23,7 +23,7 @@
     <string name="plex_pin_wrong">Forkert pinkode. Prøv igen.</string>
     <string name="plex_signing_in">Logger ind…</string>
     <string name="plex_add_description">Log ind med din Plex-konto.</string>
-    <string name="plex_sign_in_subtitle">Log ind på plex.tv. Din Plex-adgangskode indtastes aldrig i Notflix.</string>
+    <string name="plex_sign_in_subtitle">Log ind på plex.tv. Din Plex-adgangskode indtastes aldrig i Xalflix.</string>
     <string name="plex_code_starting">Gør klar…</string>
     <string name="plex_code_instructions">Åbn %1$s på en anden enhed, log ind på Plex, og indtast denne kode.</string>
     <string name="plex_code_expired">Login er udløbet.</string>

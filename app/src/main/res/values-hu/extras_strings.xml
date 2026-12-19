@@ -21,7 +21,7 @@
     <string name="quick_pick_details">További infó</string>
     <string name="quick_pick_empty">Még nincs betöltve megfelelő cím.</string>
     <string name="companion_title">Telefonos távirányító és billentyűzet</string>
-    <string name="companion_subtitle">Olvasd be a telefonoddal, vagy nyisd meg ezt a címet ugyanazon a Wi-Fi-n a kereséshez, vezérléshez vagy a Notflix Mobile küldéséhez.</string>
+    <string name="companion_subtitle">Olvasd be a telefonoddal, vagy nyisd meg ezt a címet ugyanazon a Wi-Fi-n a kereséshez, vezérléshez vagy a Xalflix Mobile küldéséhez.</string>
     <string name="companion_pair_code">Kód: %1$s</string>
     <string name="companion_no_wifi">Csatlakoztasd a TV-t Wi-Fi-hez vagy Ethernethez a telefon párosításához.</string>
     <string name="companion_blocked_kids">A Gyerek profil korhatára blokkolta.</string>
@@ -63,8 +63,8 @@
     <string name="extras_accent_orange">Narancs</string>
     <string name="extras_accent_pink">Rózsaszín</string>
     <string name="extras_search_keyboard_title">Keresési billentyűzet</string>
-    <string name="extras_search_keyboard_desc">Notflix billentyűzet a képernyőn, vagy egy szövegmező, amely megnyitja a tévé billentyűzetét (Gboard és mikrofon)</string>
-    <string name="extras_search_keyboard_notflix">Notflix billentyűzet</string>
+    <string name="extras_search_keyboard_desc">Xalflix billentyűzet a képernyőn, vagy egy szövegmező, amely megnyitja a tévé billentyűzetét (Gboard és mikrofon)</string>
+    <string name="extras_search_keyboard_notflix">Xalflix billentyűzet</string>
     <string name="extras_search_keyboard_system">Rendszer-billentyűzet</string>
     <string name="companion_web_enter_code">Add meg a TV-n látható 6 karakteres kódot a távirányító csatlakoztatásához.</string>
     <string name="companion_web_code_placeholder">Kód (pl. A1B2C3)</string>

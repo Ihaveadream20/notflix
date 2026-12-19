@@ -23,7 +23,7 @@
     <string name="plex_pin_wrong">PIN が違います。もう一度お試しください。</string>
     <string name="plex_signing_in">サインイン中…</string>
     <string name="plex_add_description">Plex アカウントでサインインします。</string>
-    <string name="plex_sign_in_subtitle">plex.tv でサインインします。Plex のパスワードを Notflix で入力することはありません。</string>
+    <string name="plex_sign_in_subtitle">plex.tv でサインインします。Plex のパスワードを Xalflix で入力することはありません。</string>
     <string name="plex_code_starting">準備中…</string>
     <string name="plex_code_instructions">別のデバイスで %1$s を開き、Plex にサインインしてこのコードを入力してください。</string>
     <string name="plex_code_expired">このサインインは有効期限が切れました。</string>

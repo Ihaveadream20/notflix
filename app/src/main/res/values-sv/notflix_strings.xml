@@ -4,16 +4,16 @@
     <string name="notflix_appearance_active">Aktiv: %1$s</string>
     <string name="notflix_save_failed">Ändringen kunde inte sparas</string>
     <string name="notflix_home_motion_title">Rörelse på startskärmen</string>
-    <string name="notflix_home_motion_help">Gäller bara Notflix startskärm. Reducerad tar bort zoom och animation på korten; utökad information och fokus finns kvar.</string>
+    <string name="notflix_home_motion_help">Gäller bara Xalflix startskärm. Reducerad tar bort zoom och animation på korten; utökad information och fokus finns kvar.</string>
     <string name="notflix_home_motion_normal">Normal</string>
     <string name="notflix_home_motion_reduced">Reducerad</string>
     <string name="notflix_card_open_title">Kortöppning</string>
-    <string name="notflix_card_open_help">Hur länge en titel måste vara fokuserad innan kortet öppnas. Gäller bara Notflix startskärm.</string>
+    <string name="notflix_card_open_help">Hur länge en titel måste vara fokuserad innan kortet öppnas. Gäller bara Xalflix startskärm.</string>
     <string name="notflix_card_open_instant">Direkt</string>
     <string name="notflix_card_open_normal">Normal</string>
     <string name="notflix_card_open_slow">Långsam</string>
     <string name="notflix_card_size_title">Kortstorlek</string>
-    <string name="notflix_card_size_help">Gäller endast Notflix-startskärmen. Ändrar storleken på affischer och »Fortsätt titta«; kortets uppgifter förblir läsbara.</string>
+    <string name="notflix_card_size_help">Gäller endast Xalflix-startskärmen. Ändrar storleken på affischer och »Fortsätt titta«; kortets uppgifter förblir läsbara.</string>
     <string name="notflix_card_size_small">Liten</string>
     <string name="notflix_card_size_medium">Mellan</string>
     <string name="notflix_card_size_large">Stor</string>
@@ -68,7 +68,7 @@
     <string name="notflix_search_backspace">Ta bort</string>
     <string name="notflix_search_retry">Försök igen</string>
     <string name="notflix_search_prompt">Sök</string>
-    <string name="notflix_provider_title">Notflix</string>
+    <string name="notflix_provider_title">Xalflix</string>
     <string name="notflix_provider_subtitle">Valfria nycklar från tredje part</string>
     <string name="notflix_provider_tmdb_title">TMDB API-nyckel</string>
     <string name="notflix_provider_tmdb_subtitle">Används för bilder och metadata. Skickas bara till TMDB.</string>
@@ -76,7 +76,7 @@
     <string name="notflix_provider_introdb_subtitle">Används för data för att hoppa över intron. Skickas bara till den IntroDB-servern.</string>
     <string name="notflix_provider_not_set">Inte konfigurerad</string>
     <string name="notflix_provider_introdb_default">Offentlig tjänst</string>
-    <string name="notflix_provider_tmdb_missing">TMDB är aktiverat men ingen API-nyckel är konfigurerad. Lägg till den i Inställningar › Integration › Notflix.</string>
+    <string name="notflix_provider_tmdb_missing">TMDB är aktiverat men ingen API-nyckel är konfigurerad. Lägg till den i Inställningar › Integration › Xalflix.</string>
     <string name="notflix_provider_dialog_tmdb_title">TMDB API-nyckel</string>
     <string name="notflix_provider_dialog_introdb_title">IntroDB-URL</string>
     <string name="notflix_provider_dialog_subtitle">Sparas bara på den här enheten.</string>
@@ -85,7 +85,7 @@
     <string name="notflix_provider_phone_subtitle">Scanna QR-koden med telefonen och skriv nycklarna med dess tangentbord.</string>
     <string name="notflix_provider_phone_instruction">Telefonen och TV:n måste vara på samma Wi-Fi-nätverk. Stäng fönstret när du är klar.</string>
     <string name="notflix_provider_phone_error">Inget nätverk tillgängligt för att öppna telefonsidan.</string>
-    <string name="notflix_keys_page_title">NOTFLIX · Nycklar</string>
+    <string name="notflix_keys_page_title">XALFLIX · Nycklar</string>
     <string name="notflix_keys_page_subtitle">Skriv nycklarna här med telefonens tangentbord. De sparas bara på den här TV:n. Lämna ett fält tomt för att behålla den sparade nyckeln.</string>
     <string name="notflix_keys_page_tmdb">TMDB-nyckel</string>
     <string name="notflix_keys_page_trakt_id">Trakt · Client ID</string>
@@ -103,7 +103,7 @@
     <string name="notflix_collection_created_account">Skapad och synkad med ditt konto.</string>
     <string name="notflix_calendar_title">Kalender</string>
     <string name="notflix_calendar_source_trakt">Från ditt Trakt-konto</string>
-    <string name="notflix_calendar_source_nuvio">Från dina Notflix-serier</string>
+    <string name="notflix_calendar_source_nuvio">Från dina Xalflix-serier</string>
     <string name="notflix_calendar_empty">Inga släpp av dina serier de närmaste 30 dagarna</string>
     <string name="notflix_calendar_today">I dag</string>
     <string name="notflix_calendar_tomorrow">I morgon</string>
@@ -149,12 +149,12 @@
     <string name="notflix_category_empty">Den här mappen har inga titlar än</string>
     <string name="notflix_category_error_title">Kunde inte läsa in fliken</string>
     <string name="notflix_settings_about_based_on">Baserad på NuvioTV</string>
-    <string name="notflix_settings_about_credit">NuvioTV distribueras under GNU GPL-3.0. Notflix lägger bara till sitt eget gränssnitt ovanpå.</string>
+    <string name="notflix_settings_about_credit">NuvioTV distribueras under GNU GPL-3.0. Xalflix lägger bara till sitt eget gränssnitt ovanpå.</string>
     <string name="notflix_ambient_type_movie">Film</string>
     <string name="notflix_ambient_type_series">Serie</string>
     <string name="notflix_party_title">Titta tillsammans</string>
     <string name="notflix_profile_add_title">Lägg till profil</string>
-    <string name="notflix_profile_add_subtitle">Skapa en profil för någon annan som tittar på Notflix.</string>
+    <string name="notflix_profile_add_subtitle">Skapa en profil för någon annan som tittar på Xalflix.</string>
     <string name="notflix_profile_name_label">Namn</string>
     <string name="notflix_profile_kids_label">Barnprofil</string>
     <string name="notflix_profile_kids_hint">Bara titlar för alla åldrar (TP). Du kan ändra det senare.</string>
@@ -175,15 +175,15 @@
     <string name="notflix_avatar_category_other">Övrigt</string>
     <string name="notflix_avatar_xperience_hint">Scanna med telefonen, välj en avatar och tryck på Tilldela i din profil (du måste länka ditt Nuvio-konto i Xperience).</string>
     <string name="notflix_avatar_close">Stäng</string>
-    <string name="notflix_settings_updates_unavailable">Notflix-uppdateringar: tillgängliga när arkivet publiceras.</string>
-    <string name="notflix_settings_privacy_body">Notflix samlar inte in egna data. Kontot, profilerna och deras synkning är Nuviok.</string>
+    <string name="notflix_settings_updates_unavailable">Xalflix-uppdateringar: tillgängliga när arkivet publiceras.</string>
+    <string name="notflix_settings_privacy_body">Xalflix samlar inte in egna data. Kontot, profilerna och deras synkning är Nuviok.</string>
     <string name="notflix_settings_privacy_plugins">Tillägg du installerar har egna integritetspolicyer.</string>
     <string name="notflix_settings_privacy_nuvio_link">Sekretesspolicy för Nuvio</string>
     <string name="notflix_settings_privacy_close">Stäng</string>
-    <string name="notflix_licenses_notflix_title">Notflix — GPL-3.0</string>
-    <string name="notflix_licenses_notflix_body">Notflix källkod, licensierad under GNU General Public License v3.0.</string>
+    <string name="notflix_licenses_notflix_title">Xalflix — GPL-3.0</string>
+    <string name="notflix_licenses_notflix_body">Xalflix källkod, licensierad under GNU General Public License v3.0.</string>
     <string name="notflix_licenses_nuvio_title">Baserad på NuvioTV, av NuvioMedia — GPL-3.0</string>
-    <string name="notflix_whats_new_title">Nyheter i Notflix</string>
+    <string name="notflix_whats_new_title">Nyheter i Xalflix</string>
     <string name="notflix_whats_new_version">Version %1$s</string>
     <string name="notflix_whats_new_ack">Uppfattat</string>
     <string name="notflix_whats_new_about_title">Nyheter i den här versionen</string>
@@ -196,7 +196,7 @@
         <item>Skärmarna för att skapa och redigera profil är fixade: Spara och Avbryt syns alltid.</item>
         <item>Uppdaterad mpv-spelare, Premiumize-inloggning med API-nyckel och stabilare uppspelning.</item>
     </string-array>
-    <string name="notflix_provider_tmdb_built_in">Notflix-nyckel</string>
+    <string name="notflix_provider_tmdb_built_in">Xalflix-nyckel</string>
     <string name="notflix_tmdb_attribution">Den här produkten använder TMDB:s API men är inte godkänd eller certifierad av TMDB.</string>
     <string name="notflix_no_stream_addons_title">Inget av dina tillägg ger videor</string>
     <string name="notflix_show_watch_today_title">Show "Watch today" button</string>

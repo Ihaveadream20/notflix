@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Notflix mobile translations. -->
+    <!-- Xalflix mobile translations. -->
     <string name="notflix_nav_home">होम</string>
     <string name="notflix_nav_search">खोज</string>
-    <string name="notflix_nav_my">मेरा Notflix</string>
+    <string name="notflix_nav_my">मेरा Xalflix</string>
     <string name="notflix_nav_settings">सेटिंग्स</string>
     <string name="notflix_appearance_section">दिखावट</string>
-    <string name="notflix_appearance_notflix">Notflix</string>
+    <string name="notflix_appearance_notflix">Xalflix</string>
     <string name="notflix_appearance_nuvio">Nuvio</string>
-    <string name="notflix_appearance_description">Notflix डिफ़ॉल्ट रूप है। Nuvio ऐप को बिल्कुल Nuvio Mobile जैसा दिखाता है।</string>
+    <string name="notflix_appearance_description">Xalflix डिफ़ॉल्ट रूप है। Nuvio ऐप को बिल्कुल Nuvio Mobile जैसा दिखाता है।</string>
     <string name="notflix_appearance_active">सक्रिय: %1$s</string>
     <string name="notflix_home_series">शृंखलाएँ</string>
     <string name="notflix_home_movies">फ़िल्में</string>
@@ -160,7 +160,7 @@
     <string name="notflix_tv_trakt_error_failed_start_code">Trakt साइन-इन शुरू नहीं हुआ (%1$d)</string>
     <string name="notflix_tv_trakt_error_token_polling_failed_code">टोकन की जाँच विफल हुई (%1$d)</string>
     <string name="notflix_tv_airing_this_week">इस हफ़्ते प्रसारित</string>
-    <string name="notflix_tv_home_collection_title">Notflix होम</string>
+    <string name="notflix_tv_home_collection_title">Xalflix होम</string>
     <string name="notflix_tv_home_folder_popular_movies">लोकप्रिय फ़िल्में</string>
     <string name="notflix_tv_home_folder_popular_series">लोकप्रिय सीरीज़</string>
     <string name="notflix_tv_home_folder_animated_movies">एनिमेटेड फ़िल्में</string>
@@ -197,7 +197,7 @@
     <string name="notflix_tv_wikipedia_help">केवल यह प्रोफ़ाइल और डिवाइस। योग्य विवरण खोलने पर इसकी सार्वजनिक पहचान और लेख शीर्षक के साथ Wikidata और Wikipedia से पूछा जाता है। इन बाहरी अनुरोधों को रोकने के लिए बंद करें।</string>
     <string name="notflix_tv_calendar_title">कैलेंडर</string>
     <string name="notflix_tv_calendar_source_trakt">आपके Trakt खाते से</string>
-    <string name="notflix_tv_calendar_source_nuvio">आपकी Notflix शृंखलाओं से</string>
+    <string name="notflix_tv_calendar_source_nuvio">आपकी Xalflix शृंखलाओं से</string>
     <string name="notflix_tv_calendar_empty">अगले 30 दिनों में आपकी शृंखलाओं का कोई एपिसोड नहीं</string>
     <string name="notflix_tv_calendar_today">आज</string>
     <string name="notflix_tv_calendar_tomorrow">कल</string>

@@ -21,7 +21,7 @@
     <string name="quick_pick_details">Περισσότερες πληροφορίες</string>
     <string name="quick_pick_empty">Δεν έχουν φορτωθεί ακόμα αντίστοιχοι τίτλοι.</string>
     <string name="companion_title">Τηλεχειριστήριο &amp; πληκτρολόγιο κινητού</string>
-    <string name="companion_subtitle">Σαρώστε με το κινητό ή ανοίξτε αυτή τη διεύθυνση στο ίδιο Wi-Fi για αναζήτηση, έλεγχο αναπαραγωγής ή αποστολή από το Notflix Mobile.</string>
+    <string name="companion_subtitle">Σαρώστε με το κινητό ή ανοίξτε αυτή τη διεύθυνση στο ίδιο Wi-Fi για αναζήτηση, έλεγχο αναπαραγωγής ή αποστολή από το Xalflix Mobile.</string>
     <string name="companion_pair_code">Κωδικός: %1$s</string>
     <string name="companion_no_wifi">Συνδέστε την TV σε Wi-Fi ή Ethernet για σύζευξη κινητού.</string>
     <string name="companion_blocked_kids">Αποκλείστηκε από το όριο ηλικίας του παιδικού προφίλ.</string>
@@ -63,8 +63,8 @@
     <string name="extras_accent_orange">Πορτοκαλί</string>
     <string name="extras_accent_pink">Ροζ</string>
     <string name="extras_search_keyboard_title">Πληκτρολόγιο αναζήτησης</string>
-    <string name="extras_search_keyboard_desc">Πληκτρολόγιο Notflix στην οθόνη ή πεδίο κειμένου που ανοίγει το πληκτρολόγιο της τηλεόρασης (Gboard και μικρόφωνο)</string>
-    <string name="extras_search_keyboard_notflix">Πληκτρολόγιο Notflix</string>
+    <string name="extras_search_keyboard_desc">Πληκτρολόγιο Xalflix στην οθόνη ή πεδίο κειμένου που ανοίγει το πληκτρολόγιο της τηλεόρασης (Gboard και μικρόφωνο)</string>
+    <string name="extras_search_keyboard_notflix">Πληκτρολόγιο Xalflix</string>
     <string name="extras_search_keyboard_system">Πληκτρολόγιο συστήματος</string>
     <string name="companion_web_enter_code">Εισαγάγετε τον 6ψήφιο κωδικό που εμφανίζεται στην τηλεόραση για σύνδεση του τηλεχειριστηρίου.</string>
     <string name="companion_web_code_placeholder">Κωδικός (π.χ. A1B2C3)</string>

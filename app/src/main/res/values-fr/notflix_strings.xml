@@ -4,16 +4,16 @@
     <string name="notflix_appearance_active">Active : %1$s</string>
     <string name="notflix_save_failed">La modification n’a pas pu être enregistrée</string>
     <string name="notflix_home_motion_title">Mouvement de l’accueil</string>
-    <string name="notflix_home_motion_help">S’applique uniquement à l’accueil Notflix. Réduit supprime le zoom et l’animation des cartes ; les informations dépliées et le focus restent disponibles.</string>
+    <string name="notflix_home_motion_help">S’applique uniquement à l’accueil Xalflix. Réduit supprime le zoom et l’animation des cartes ; les informations dépliées et le focus restent disponibles.</string>
     <string name="notflix_home_motion_normal">Normal</string>
     <string name="notflix_home_motion_reduced">Réduit</string>
     <string name="notflix_card_open_title">Ouverture des cartes</string>
-    <string name="notflix_card_open_help">Combien de temps un titre doit rester au focus avant que sa carte s’ouvre. S’applique uniquement à l’accueil Notflix.</string>
+    <string name="notflix_card_open_help">Combien de temps un titre doit rester au focus avant que sa carte s’ouvre. S’applique uniquement à l’accueil Xalflix.</string>
     <string name="notflix_card_open_instant">Instantanée</string>
     <string name="notflix_card_open_normal">Normale</string>
     <string name="notflix_card_open_slow">Lente</string>
     <string name="notflix_card_size_title">Taille des fiches</string>
-    <string name="notflix_card_size_help">S\'applique uniquement à l\'accueil Notflix. Modifie la taille des affiches et de « Reprendre » ; les détails de la fiche restent lisibles.</string>
+    <string name="notflix_card_size_help">S\'applique uniquement à l\'accueil Xalflix. Modifie la taille des affiches et de « Reprendre » ; les détails de la fiche restent lisibles.</string>
     <string name="notflix_card_size_small">Petite</string>
     <string name="notflix_card_size_medium">Moyenne</string>
     <string name="notflix_card_size_large">Grande</string>
@@ -68,7 +68,7 @@
     <string name="notflix_search_backspace">Supprimer</string>
     <string name="notflix_search_retry">Réessayer</string>
     <string name="notflix_search_prompt">Rechercher</string>
-    <string name="notflix_provider_title">Notflix</string>
+    <string name="notflix_provider_title">Xalflix</string>
     <string name="notflix_provider_subtitle">Clés facultatives de fournisseurs tiers</string>
     <string name="notflix_provider_tmdb_title">Clé d’API TMDB</string>
     <string name="notflix_provider_tmdb_subtitle">Utilisée pour les visuels et les métadonnées. Elle n’est envoyée qu’à TMDB.</string>
@@ -76,7 +76,7 @@
     <string name="notflix_provider_introdb_subtitle">Utilisée pour les données de saut d’intro. Elle n’est envoyée qu’à ce serveur IntroDB.</string>
     <string name="notflix_provider_not_set">Non configuré</string>
     <string name="notflix_provider_introdb_default">Service public</string>
-    <string name="notflix_provider_tmdb_missing">TMDB est activé mais aucune clé d’API n’est configurée. Ajoutez-la dans Paramètres › Intégration › Notflix.</string>
+    <string name="notflix_provider_tmdb_missing">TMDB est activé mais aucune clé d’API n’est configurée. Ajoutez-la dans Paramètres › Intégration › Xalflix.</string>
     <string name="notflix_provider_dialog_tmdb_title">Clé d’API TMDB</string>
     <string name="notflix_provider_dialog_introdb_title">URL d’IntroDB</string>
     <string name="notflix_provider_dialog_subtitle">Enregistré uniquement sur cet appareil.</string>
@@ -85,7 +85,7 @@
     <string name="notflix_provider_phone_subtitle">Scannez le QR avec votre téléphone et saisissez les clés avec son clavier.</string>
     <string name="notflix_provider_phone_instruction">Le téléphone et la TV doivent être sur le même réseau Wi-Fi. Fermez cette fenêtre une fois terminé.</string>
     <string name="notflix_provider_phone_error">Aucun réseau disponible pour ouvrir la page du téléphone.</string>
-    <string name="notflix_keys_page_title">NOTFLIX · Clés</string>
+    <string name="notflix_keys_page_title">XALFLIX · Clés</string>
     <string name="notflix_keys_page_subtitle">Saisissez les clés ici avec le clavier du téléphone. Elles sont enregistrées uniquement sur cette TV. Laissez un champ vide pour conserver la clé enregistrée.</string>
     <string name="notflix_keys_page_tmdb">Clé TMDB</string>
     <string name="notflix_keys_page_trakt_id">Trakt · Client ID</string>
@@ -103,7 +103,7 @@
     <string name="notflix_collection_created_account">Créée et synchronisée avec votre compte.</string>
     <string name="notflix_calendar_title">Calendrier</string>
     <string name="notflix_calendar_source_trakt">Depuis votre compte Trakt</string>
-    <string name="notflix_calendar_source_nuvio">Depuis vos séries Notflix</string>
+    <string name="notflix_calendar_source_nuvio">Depuis vos séries Xalflix</string>
     <string name="notflix_calendar_empty">Aucune sortie de vos séries dans les 30 prochains jours</string>
     <string name="notflix_calendar_today">Aujourd’hui</string>
     <string name="notflix_calendar_tomorrow">Demain</string>
@@ -149,12 +149,12 @@
     <string name="notflix_category_empty">Ce dossier n’a pas encore de titres</string>
     <string name="notflix_category_error_title">Impossible de charger cet onglet</string>
     <string name="notflix_settings_about_based_on">Basé sur NuvioTV</string>
-    <string name="notflix_settings_about_credit">NuvioTV est distribué sous licence GNU GPL-3.0. Notflix ne fait qu’ajouter sa propre interface par-dessus.</string>
+    <string name="notflix_settings_about_credit">NuvioTV est distribué sous licence GNU GPL-3.0. Xalflix ne fait qu’ajouter sa propre interface par-dessus.</string>
     <string name="notflix_ambient_type_movie">Film</string>
     <string name="notflix_ambient_type_series">Série</string>
     <string name="notflix_party_title">Regarder ensemble</string>
     <string name="notflix_profile_add_title">Ajouter un profil</string>
-    <string name="notflix_profile_add_subtitle">Créez un profil pour une autre personne qui regarde Notflix.</string>
+    <string name="notflix_profile_add_subtitle">Créez un profil pour une autre personne qui regarde Xalflix.</string>
     <string name="notflix_profile_name_label">Nom</string>
     <string name="notflix_profile_kids_label">Profil enfant</string>
     <string name="notflix_profile_kids_hint">Uniquement des titres tous publics (TP). Vous pourrez le modifier plus tard.</string>
@@ -175,15 +175,15 @@
     <string name="notflix_avatar_category_other">Autres</string>
     <string name="notflix_avatar_xperience_hint">Scannez avec votre téléphone, choisissez un avatar et appuyez sur Attribuer sur votre profil (vous devez lier votre compte Nuvio dans Xperience).</string>
     <string name="notflix_avatar_close">Fermer</string>
-    <string name="notflix_settings_updates_unavailable">Mises à jour de Notflix : disponibles une fois le dépôt publié.</string>
-    <string name="notflix_settings_privacy_body">Notflix ne collecte aucune donnée propre. Le compte, les profils et leur synchronisation sont ceux de Nuvio.</string>
+    <string name="notflix_settings_updates_unavailable">Mises à jour de Xalflix : disponibles une fois le dépôt publié.</string>
+    <string name="notflix_settings_privacy_body">Xalflix ne collecte aucune donnée propre. Le compte, les profils et leur synchronisation sont ceux de Nuvio.</string>
     <string name="notflix_settings_privacy_plugins">Les modules que vous installez ont leurs propres politiques de confidentialité.</string>
     <string name="notflix_settings_privacy_nuvio_link">Politique de confidentialité de Nuvio</string>
     <string name="notflix_settings_privacy_close">Fermer</string>
-    <string name="notflix_licenses_notflix_title">Notflix — GPL-3.0</string>
-    <string name="notflix_licenses_notflix_body">Code source de Notflix, sous licence GNU General Public License v3.0.</string>
+    <string name="notflix_licenses_notflix_title">Xalflix — GPL-3.0</string>
+    <string name="notflix_licenses_notflix_body">Code source de Xalflix, sous licence GNU General Public License v3.0.</string>
     <string name="notflix_licenses_nuvio_title">Basé sur NuvioTV, par NuvioMedia — GPL-3.0</string>
-    <string name="notflix_whats_new_title">Nouveautés de Notflix</string>
+    <string name="notflix_whats_new_title">Nouveautés de Xalflix</string>
     <string name="notflix_whats_new_version">Version %1$s</string>
     <string name="notflix_whats_new_ack">Compris</string>
     <string name="notflix_whats_new_about_title">Nouveautés de cette version</string>
@@ -196,7 +196,7 @@
         <item>Écrans de création et de modification de profil corrigés : Enregistrer et Annuler toujours visibles.</item>
         <item>Lecteur mpv mis à jour, connexion Premiumize par clé API et lecture plus fiable.</item>
     </string-array>
-    <string name="notflix_provider_tmdb_built_in">Clé Notflix</string>
+    <string name="notflix_provider_tmdb_built_in">Clé Xalflix</string>
     <string name="notflix_tmdb_attribution">Ce produit utilise l\'API TMDB mais n\'est ni approuvé ni certifié par TMDB.</string>
     <string name="notflix_no_stream_addons_title">Aucun de vos modules complémentaires ne fournit de vidéos</string>
     <string name="notflix_show_watch_today_title">Afficher le bouton « Quoi regarder ? »</string>

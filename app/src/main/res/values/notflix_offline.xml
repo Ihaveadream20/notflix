@@ -4,7 +4,7 @@
     <string name="notflix_offline_receive">Receive from phone</string>
     <string name="notflix_offline_new_code">Refresh code</string>
     <string name="notflix_offline_pairing">Manual entry: %1$s · %2$s. The code is valid for 5 minutes.</string>
-    <string name="notflix_offline_scan">Scan with your phone camera to open Notflix Downloads.</string>
+    <string name="notflix_offline_scan">Scan with your phone camera to open Xalflix Downloads.</string>
     <string name="notflix_offline_expired">The session expired. Select Receive from phone to reconnect.</string>
     <string name="notflix_offline_empty">Download a video from Sources or send one from your phone.</string>
     <string name="notflix_offline_profile">Downloads are unavailable on this profile.</string>

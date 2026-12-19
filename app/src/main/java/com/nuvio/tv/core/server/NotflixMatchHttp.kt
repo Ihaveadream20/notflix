@@ -125,10 +125,10 @@ object NotflixMatchHttp {
 
     private fun gonePage(s: MatchWebStrings): String = """
         <!doctype html><html lang="${esc(s.langTag)}"><head><meta charset="utf-8"/>
-        <meta name="viewport" content="width=device-width,initial-scale=1"/><title>Notflix Match</title>
+        <meta name="viewport" content="width=device-width,initial-scale=1"/><title>Xalflix Match</title>
         <style>body{margin:0;background:#0b0b0d;color:#f4f4f5;font-family:-apple-system,BlinkMacSystemFont,sans-serif;padding:40px 24px;text-align:center}
         h1{color:#e50914;letter-spacing:2px}</style></head>
-        <body><h1>NOTFLIX MATCH</h1><p>${esc(s.gone)}</p></body></html>
+        <body><h1>XALFLIX MATCH</h1><p>${esc(s.gone)}</p></body></html>
     """.trimIndent()
 
     private fun page(token: String, s: MatchWebStrings): String {
@@ -143,7 +143,7 @@ object NotflixMatchHttp {
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"/>
 <meta name="theme-color" content="#0b0b0d"/>
-<title>Notflix Match</title>
+<title>Xalflix Match</title>
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;height:100%;background:#0b0b0d;color:#f4f4f5;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;overflow:hidden}
@@ -185,9 +185,9 @@ input{width:100%;max-width:340px;background:#18181d;border:1px solid #2e2e36;col
 </style>
 </head>
 <body>
-<div id="name" class="screen on"><h1>NOTFLIX MATCH</h1><p>${esc(s.namePrompt)}</p>
+<div id="name" class="screen on"><h1>XALFLIX MATCH</h1><p>${esc(s.namePrompt)}</p>
 <input id="nm" maxlength="20" autocomplete="off"/><button class="btn" id="go">${esc(s.join)}</button><p id="err"></p></div>
-<div id="wait" class="screen"><h1>NOTFLIX MATCH</h1><p id="waitmsg">${esc(s.waiting)}</p><p id="count"></p></div>
+<div id="wait" class="screen"><h1>XALFLIX MATCH</h1><p id="waitmsg">${esc(s.waiting)}</p><p id="count"></p></div>
 <div id="vote" class="screen"><div id="top"><span id="prog"></span><span id="cnt"></span></div><div id="stack"></div>
 <div id="actions"><button class="round n" id="no">✕</button><button class="round y" id="yes">♥</button></div>
 <div id="labels"><span>${esc(s.no)}</span><span>${esc(s.yes)}</span></div></div>

@@ -24,7 +24,7 @@
     <string name="extras_quick_pick_empty">Noch keine passenden Titel geladen.</string>
     <string name="extras_send_to_tv">An TV senden</string>
     <string name="extras_tv_remote_title">TV-Fernbedienung &amp; Tastatur</string>
-    <string name="extras_tv_pair_hint">Gib Adresse und Code aus Notflix TV ein (Suche → QR-Symbol)</string>
+    <string name="extras_tv_pair_hint">Gib Adresse und Code aus Xalflix TV ein (Suche → QR-Symbol)</string>
     <string name="extras_tv_address_label">TV-Adresse (z. B. 192.168.1.50:8097)</string>
     <string name="extras_tv_code_label">Kopplungscode</string>
     <string name="extras_tv_connect">Speichern &amp; verbinden</string>

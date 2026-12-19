@@ -4,7 +4,7 @@
     <string name="notflix_offline_receive">スマホから受信</string>
     <string name="notflix_offline_new_code">コードを更新</string>
     <string name="notflix_offline_pairing">手動入力: %1$s · %2$s。コードの有効期限は5分です。</string>
-    <string name="notflix_offline_scan">スマホのカメラでスキャンすると Notflix のダウンロードが開きます。</string>
+    <string name="notflix_offline_scan">スマホのカメラでスキャンすると Xalflix のダウンロードが開きます。</string>
     <string name="notflix_offline_expired">セッションの有効期限が切れました。「スマホから受信」を選んで再接続してください。</string>
     <string name="notflix_offline_empty">「ソース」から動画をダウンロードするか、スマホから送信してください。</string>
     <string name="notflix_offline_profile">このプロフィールではダウンロードを利用できません。</string>

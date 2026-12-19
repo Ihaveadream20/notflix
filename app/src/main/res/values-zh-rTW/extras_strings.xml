@@ -21,7 +21,7 @@
     <string name="quick_pick_details">更多資訊</string>
     <string name="quick_pick_empty">尚未載入符合條件的影片。</string>
     <string name="companion_title">手機遙控與鍵盤</string>
-    <string name="companion_subtitle">使用手機掃描或在同一個 Wi-Fi 下開啟此網址，即可輸入搜尋、控制播放或從 Notflix Mobile 投放到電視。</string>
+    <string name="companion_subtitle">使用手機掃描或在同一個 Wi-Fi 下開啟此網址，即可輸入搜尋、控制播放或從 Xalflix Mobile 投放到電視。</string>
     <string name="companion_pair_code">配對碼：%1$s</string>
     <string name="companion_no_wifi">請將電視連接至 Wi-Fi 或乙太網路以配對手機。</string>
     <string name="companion_blocked_kids">已受目前兒童設定檔年齡限制封鎖。</string>
@@ -63,8 +63,8 @@
     <string name="extras_accent_orange">橘色</string>
     <string name="extras_accent_pink">粉紅色</string>
     <string name="extras_search_keyboard_title">搜尋鍵盤</string>
-    <string name="extras_search_keyboard_desc">螢幕上的 Notflix 鍵盤，或開啟電視鍵盤（Gboard 及其麥克風）的文字欄位</string>
-    <string name="extras_search_keyboard_notflix">Notflix 鍵盤</string>
+    <string name="extras_search_keyboard_desc">螢幕上的 Xalflix 鍵盤，或開啟電視鍵盤（Gboard 及其麥克風）的文字欄位</string>
+    <string name="extras_search_keyboard_notflix">Xalflix 鍵盤</string>
     <string name="extras_search_keyboard_system">系統鍵盤</string>
     <string name="companion_web_enter_code">輸入電視上顯示的 6 位代碼以連線遙控器。</string>
     <string name="companion_web_code_placeholder">代碼（例如 A1B2C3）</string>

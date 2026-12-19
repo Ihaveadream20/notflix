@@ -4,16 +4,16 @@
     <string name="notflix_appearance_active">Aktiv: %1$s</string>
     <string name="notflix_save_failed">Ndryshimi nuk mund të ruhej</string>
     <string name="notflix_home_motion_title">Lëvizja në ekranin kryesor</string>
-    <string name="notflix_home_motion_help">Vlen vetëm për ekranin kryesor të Notflix. E reduktuar heq zmadhimin dhe animacionin e kartave; informacioni i zgjeruar dhe fokusi mbeten të disponueshëm.</string>
+    <string name="notflix_home_motion_help">Vlen vetëm për ekranin kryesor të Xalflix. E reduktuar heq zmadhimin dhe animacionin e kartave; informacioni i zgjeruar dhe fokusi mbeten të disponueshëm.</string>
     <string name="notflix_home_motion_normal">Normal</string>
     <string name="notflix_home_motion_reduced">E reduktuar</string>
     <string name="notflix_card_open_title">Hapja e kartave</string>
-    <string name="notflix_card_open_help">Sa kohë duhet të qëndrojë i fokusuar një titull përpara se karta të hapet. Vlen vetëm për ekranin kryesor të Notflix.</string>
+    <string name="notflix_card_open_help">Sa kohë duhet të qëndrojë i fokusuar një titull përpara se karta të hapet. Vlen vetëm për ekranin kryesor të Xalflix.</string>
     <string name="notflix_card_open_instant">E menjëhershme</string>
     <string name="notflix_card_open_normal">Normale</string>
     <string name="notflix_card_open_slow">E ngadaltë</string>
     <string name="notflix_card_size_title">Madhësia e kartave</string>
-    <string name="notflix_card_size_help">Vlen vetëm për ekranin kryesor të Notflix. Ndryshon madhësinë e posterave dhe «Vazhdo shikimin»; detajet e kartës mbeten të lexueshme.</string>
+    <string name="notflix_card_size_help">Vlen vetëm për ekranin kryesor të Xalflix. Ndryshon madhësinë e posterave dhe «Vazhdo shikimin»; detajet e kartës mbeten të lexueshme.</string>
     <string name="notflix_card_size_small">E vogël</string>
     <string name="notflix_card_size_medium">Mesatare</string>
     <string name="notflix_card_size_large">E madhe</string>
@@ -68,7 +68,7 @@
     <string name="notflix_search_backspace">Fshi</string>
     <string name="notflix_search_retry">Provo përsëri</string>
     <string name="notflix_search_prompt">Kërko</string>
-    <string name="notflix_provider_title">Notflix</string>
+    <string name="notflix_provider_title">Xalflix</string>
     <string name="notflix_provider_subtitle">Çelësa opsionalë të ofruesve të palëve të treta</string>
     <string name="notflix_provider_tmdb_title">Çelësi API i TMDB</string>
     <string name="notflix_provider_tmdb_subtitle">Përdoret për grafika dhe metadata. Dërgohet vetëm te TMDB.</string>
@@ -76,7 +76,7 @@
     <string name="notflix_provider_introdb_subtitle">Përdoret për të dhënat e kapërcimit të intros. Dërgohet vetëm te ai server IntroDB.</string>
     <string name="notflix_provider_not_set">E pakonfiguruar</string>
     <string name="notflix_provider_introdb_default">Shërbim publik</string>
-    <string name="notflix_provider_tmdb_missing">TMDB është aktiv, por nuk ka çelës API. Shtojeni te Cilësimet › Integrimi › Notflix.</string>
+    <string name="notflix_provider_tmdb_missing">TMDB është aktiv, por nuk ka çelës API. Shtojeni te Cilësimet › Integrimi › Xalflix.</string>
     <string name="notflix_provider_dialog_tmdb_title">Çelësi API i TMDB</string>
     <string name="notflix_provider_dialog_introdb_title">URL e IntroDB</string>
     <string name="notflix_provider_dialog_subtitle">Ruhet vetëm në këtë pajisje.</string>
@@ -85,7 +85,7 @@
     <string name="notflix_provider_phone_subtitle">Skanoni kodin QR me telefonin dhe shkruani çelësat me tastierën e tij.</string>
     <string name="notflix_provider_phone_instruction">Telefoni dhe TV-ja duhet të jenë në të njëjtin rrjet Wi-Fi. Mbyllni këtë dritare kur të mbaroni.</string>
     <string name="notflix_provider_phone_error">Nuk ka rrjet për të hapur faqen e telefonit.</string>
-    <string name="notflix_keys_page_title">NOTFLIX · Çelësat</string>
+    <string name="notflix_keys_page_title">XALFLIX · Çelësat</string>
     <string name="notflix_keys_page_subtitle">Shkruani çelësat këtu me tastierën e telefonit. Ruhen vetëm në këtë TV. Lëreni një fushë bosh për të mbajtur çelësin e ruajtur.</string>
     <string name="notflix_keys_page_tmdb">Çelësi TMDB</string>
     <string name="notflix_keys_page_trakt_id">Trakt · Client ID</string>
@@ -103,7 +103,7 @@
     <string name="notflix_collection_created_account">Krijuar dhe sinkronizuar me llogarinë tuaj.</string>
     <string name="notflix_calendar_title">Kalendari</string>
     <string name="notflix_calendar_source_trakt">Nga llogaria juaj Trakt</string>
-    <string name="notflix_calendar_source_nuvio">Nga serialet tuaja në Notflix</string>
+    <string name="notflix_calendar_source_nuvio">Nga serialet tuaja në Xalflix</string>
     <string name="notflix_calendar_empty">Nuk ka publikime të serialeve tuaja në 30 ditët e ardhshme</string>
     <string name="notflix_calendar_today">Sot</string>
     <string name="notflix_calendar_tomorrow">Nesër</string>
@@ -149,12 +149,12 @@
     <string name="notflix_category_empty">Kjo dosje nuk ka ende tituj</string>
     <string name="notflix_category_error_title">Ky tab nuk mund të ngarkohej</string>
     <string name="notflix_settings_about_based_on">Bazuar në NuvioTV</string>
-    <string name="notflix_settings_about_credit">NuvioTV shpërndahet nën licencën GNU GPL-3.0. Notflix shton vetëm ndërfaqen e vet.</string>
+    <string name="notflix_settings_about_credit">NuvioTV shpërndahet nën licencën GNU GPL-3.0. Xalflix shton vetëm ndërfaqen e vet.</string>
     <string name="notflix_ambient_type_movie">Film</string>
     <string name="notflix_ambient_type_series">Serial</string>
     <string name="notflix_party_title">Shiko bashkë</string>
     <string name="notflix_profile_add_title">Shto profil</string>
-    <string name="notflix_profile_add_subtitle">Krijoni një profil për një person tjetër që shikon Notflix.</string>
+    <string name="notflix_profile_add_subtitle">Krijoni një profil për një person tjetër që shikon Xalflix.</string>
     <string name="notflix_profile_name_label">Emri</string>
     <string name="notflix_profile_kids_label">Profil për fëmijë</string>
     <string name="notflix_profile_kids_hint">Vetëm tituj për të gjitha moshat (TP). Mund ta ndryshoni më vonë.</string>
@@ -175,15 +175,15 @@
     <string name="notflix_avatar_category_other">Të tjera</string>
     <string name="notflix_avatar_xperience_hint">Skanoni me telefonin, zgjidhni një avatar dhe shtypni Cakto në profilin tuaj (duhet të lidhni llogarinë tuaj Nuvio në Xperience).</string>
     <string name="notflix_avatar_close">Mbyll</string>
-    <string name="notflix_settings_updates_unavailable">Përditësimet e Notflix: të disponueshme kur të publikohet repozitori.</string>
-    <string name="notflix_settings_privacy_body">Notflix nuk mbledh të dhëna të vetat. Llogaria, profilet dhe sinkronizimi i tyre janë të Nuvio.</string>
+    <string name="notflix_settings_updates_unavailable">Përditësimet e Xalflix: të disponueshme kur të publikohet repozitori.</string>
+    <string name="notflix_settings_privacy_body">Xalflix nuk mbledh të dhëna të vetat. Llogaria, profilet dhe sinkronizimi i tyre janë të Nuvio.</string>
     <string name="notflix_settings_privacy_plugins">Shtesat që instaloni kanë politikat e tyre të privatësisë.</string>
     <string name="notflix_settings_privacy_nuvio_link">Politika e privatësisë e Nuvio</string>
     <string name="notflix_settings_privacy_close">Mbyll</string>
-    <string name="notflix_licenses_notflix_title">Notflix — GPL-3.0</string>
-    <string name="notflix_licenses_notflix_body">Kodi burimor i Notflix, i licencuar nën GNU General Public License v3.0.</string>
+    <string name="notflix_licenses_notflix_title">Xalflix — GPL-3.0</string>
+    <string name="notflix_licenses_notflix_body">Kodi burimor i Xalflix, i licencuar nën GNU General Public License v3.0.</string>
     <string name="notflix_licenses_nuvio_title">Bazuar në NuvioTV, nga NuvioMedia — GPL-3.0</string>
-    <string name="notflix_whats_new_title">Të rejat në Notflix</string>
+    <string name="notflix_whats_new_title">Të rejat në Xalflix</string>
     <string name="notflix_whats_new_version">Versioni %1$s</string>
     <string name="notflix_whats_new_ack">Kuptova</string>
     <string name="notflix_whats_new_about_title">Të rejat në këtë version</string>
@@ -196,7 +196,7 @@
         <item>Ekranet e krijimit dhe redaktimit të profilit u rregulluan: Ruaj dhe Anulo janë gjithmonë të dukshme.</item>
         <item>Luajtës mpv i përditësuar, hyrje në Premiumize me çelës API dhe luajtje më e besueshme.</item>
     </string-array>
-    <string name="notflix_provider_tmdb_built_in">Çelësi Notflix</string>
+    <string name="notflix_provider_tmdb_built_in">Çelësi Xalflix</string>
     <string name="notflix_tmdb_attribution">Ky produkt përdor API-n e TMDB, por nuk është miratuar ose certifikuar nga TMDB.</string>
     <string name="notflix_no_stream_addons_title">Asnjë nga shtesat e tua nuk jep video</string>
     <string name="notflix_show_watch_today_title">Show "Watch today" button</string>

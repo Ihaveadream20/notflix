@@ -89,7 +89,7 @@ class ProfileDataStoreFactory @Inject constructor(
         File(context.filesDir, "datastore/${appearanceFileName(id)}.retired")
 
     private fun appearanceFileName(id: Int) =
-        if (id == 1) NotflixAppearanceStore.FEATURE else "${NotflixAppearanceStore.FEATURE}_p$id"
+        if (id == 1) NotflixAppearanceStore.FEATURE else "${XalflixAppearanceStore.FEATURE}_p$id"
 
     internal fun appearanceContext(id: Int): AppearanceContext? = synchronized(lock) {
         if (id !in 1..6 || appearanceResetting || id in appearanceBlocked ||
@@ -172,7 +172,7 @@ class ProfileDataStoreFactory @Inject constructor(
             _appearanceRevision.value++
         }
         if (!removed || (enableAfter && !enabled) || (!markerWritten && !enableAfter)) {
-            Log.w("ProfileDataStoreFactory", "Notflix appearance retirement incomplete for profile $id; access remains blocked")
+            Log.w("ProfileDataStoreFactory", "Xalflix appearance retirement incomplete for profile $id; access remains blocked")
         }
     }
     private val retainedStandaloneDataStoreNames = setOf(
@@ -194,7 +194,7 @@ class ProfileDataStoreFactory @Inject constructor(
         val fileName = if (profileId == 1) featureName else "${featureName}_p$profileId"
         synchronized(lock) {
             if (featureName == NotflixAppearanceStore.FEATURE && appearanceContext(profileId) == null) {
-                throw IOException("Notflix appearance is unavailable for this profile")
+                throw IOException("Xalflix appearance is unavailable for this profile")
             }
             cache[fileName]?.let { return it.store }
             return createAndCache(fileName).store

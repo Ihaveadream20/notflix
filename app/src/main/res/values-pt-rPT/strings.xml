@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">NotFlix</string>
+    <string name="app_name">Xalflix</string>
     <string name="tv_channel_continue_watching">Continuar a ver</string>
     <string name="type_movie">Filme</string>
     <string name="type_movies">Filmes</string>
@@ -96,7 +96,7 @@
     <string name="web_import_invalid_json">JSON inválido</string>
     <string name="home_no_addons">Nenhum addon instalado. Adiciona um para começar.</string>
     <string name="home_no_catalog_addons">Nenhum addon de catálogo instalado. Instala um addon de catálogo para veres conteúdos.</string>
-    <string name="auth_notice_nuvio_logged_out">A tua sessão no Notflix foi terminada. Inicia sessão novamente.</string>
+    <string name="auth_notice_nuvio_logged_out">A tua sessão no Xalflix foi terminada. Inicia sessão novamente.</string>
     <string name="auth_notice_trakt_logged_out">A tua sessão no Trakt foi terminada. Volta a ligar a conta.</string>
     <string name="error_generic">Ocorreu um erro</string>
     <string name="action_retry">Tentar novamente</string>
@@ -334,26 +334,26 @@
     <string name="about_licenses_attributions">Licenças e atribuição</string>
     <string name="about_licenses_attributions_subtitle">Fontes de dados, agradecimentos e licenças Android</string>
     <string name="licenses_attributions_title">Licenças e atribuição</string>
-    <string name="licenses_attributions_subtitle">Fornecedores de dados, créditos de serviços e licenças de reprodução Android utilizadas pelo Notflix TV.</string>
+    <string name="licenses_attributions_subtitle">Fornecedores de dados, créditos de serviços e licenças de reprodução Android utilizadas pelo Xalflix TV.</string>
     <string name="licenses_attributions_section_app">LICENÇA DA APP</string>
     <string name="licenses_attributions_section_data">DADOS E SERVIÇOS</string>
     <string name="licenses_attributions_section_playback">LICENÇAS DE REPRODUÇÃO ANDROID</string>
-    <string name="licenses_attributions_nuvio_title">Notflix TV</string>
+    <string name="licenses_attributions_nuvio_title">Xalflix TV</string>
     <string name="licenses_attributions_nuvio_body">O código-fonte e os termos da licença estão disponíveis no repositório do projeto. Licenciado sob a GNU General Public License v3.0.</string>
     <string name="licenses_attributions_tmdb_title">The Movie Database (TMDB)</string>
-    <string name="licenses_attributions_tmdb_body">O Notflix utiliza a API do TMDB para metadados de filmes e séries, imagens, trailers, elenco, detalhes de produção, coleções e recomendações. Este produto utiliza a API do TMDB, mas não é endossado nem certificado pelo TMDB.</string>
+    <string name="licenses_attributions_tmdb_body">O Xalflix utiliza a API do TMDB para metadados de filmes e séries, imagens, trailers, elenco, detalhes de produção, coleções e recomendações. Este produto utiliza a API do TMDB, mas não é endossado nem certificado pelo TMDB.</string>
     <string name="licenses_attributions_trakt_title">Trakt</string>
-    <string name="licenses_attributions_trakt_body">O Notflix liga-se ao Trakt para autenticação de conta, histórico de visualizações, sincronização de progresso, dados da biblioteca, classificações, listas e comentários. O Notflix não é afiliado nem endossado pelo Trakt.</string>
+    <string name="licenses_attributions_trakt_body">O Xalflix liga-se ao Trakt para autenticação de conta, histórico de visualizações, sincronização de progresso, dados da biblioteca, classificações, listas e comentários. O Xalflix não é afiliado nem endossado pelo Trakt.</string>
     <string name="licenses_attributions_premiumize_title">Premiumize</string>
-    <string name="licenses_attributions_premiumize_body">O Notflix liga-se ao Premiumize para autenticação de conta, acesso à biblioteca na nuvem, verificações de cache e funcionalidades de reprodução na nuvem. O Notflix não é afiliado nem endossado pelo Premiumize.</string>
+    <string name="licenses_attributions_premiumize_body">O Xalflix liga-se ao Premiumize para autenticação de conta, acesso à biblioteca na nuvem, verificações de cache e funcionalidades de reprodução na nuvem. O Xalflix não é afiliado nem endossado pelo Premiumize.</string>
     <string name="licenses_attributions_torbox_title">TorBox</string>
-    <string name="licenses_attributions_torbox_body">O Notflix liga-se ao TorBox para autenticação de conta, acesso à biblioteca na nuvem, verificações de cache e funcionalidades de reprodução na nuvem. O Notflix não é afiliado nem endossado pelo TorBox.</string>
+    <string name="licenses_attributions_torbox_body">O Xalflix liga-se ao TorBox para autenticação de conta, acesso à biblioteca na nuvem, verificações de cache e funcionalidades de reprodução na nuvem. O Xalflix não é afiliado nem endossado pelo TorBox.</string>
     <string name="licenses_attributions_mdblist_title">MDBList</string>
-    <string name="licenses_attributions_mdblist_body">O Notflix utiliza o MDBList para classificações e dados de pontuações externas. O Notflix não é afiliado nem endossado pelo MDBList.</string>
+    <string name="licenses_attributions_mdblist_body">O Xalflix utiliza o MDBList para classificações e dados de pontuações externas. O Xalflix não é afiliado nem endossado pelo MDBList.</string>
     <string name="licenses_attributions_introdb_title">IntroDB</string>
-    <string name="licenses_attributions_introdb_body">O Notflix utiliza a API do IntroDB para marcas de tempo de introduções, resumos, créditos e pré-visualizações fornecidas pela comunidade, utilizadas pelos controlos de salto. O Notflix não é afiliado nem endossado pelo IntroDB.</string>
+    <string name="licenses_attributions_introdb_body">O Xalflix utiliza a API do IntroDB para marcas de tempo de introduções, resumos, créditos e pré-visualizações fornecidas pela comunidade, utilizadas pelos controlos de salto. O Xalflix não é afiliado nem endossado pelo IntroDB.</string>
     <string name="licenses_attributions_imdb_title">Conjuntos de dados não comerciais do IMDb</string>
-    <string name="licenses_attributions_imdb_body">O Notflix utiliza os conjuntos de dados não comerciais do IMDb, incluindo title.ratings.tsv.gz, para classificações e contagens de votos do IMDb. Informação cedida pelo IMDb (https://www.imdb.com). Utilizado com permissão. Os dados do IMDb destinam-se a uso pessoal e não comercial nos termos do IMDb.</string>
+    <string name="licenses_attributions_imdb_body">O Xalflix utiliza os conjuntos de dados não comerciais do IMDb, incluindo title.ratings.tsv.gz, para classificações e contagens de votos do IMDb. Informação cedida pelo IMDb (https://www.imdb.com). Utilizado com permissão. Os dados do IMDb destinam-se a uso pessoal e não comercial nos termos do IMDb.</string>
     <string name="licenses_attributions_exoplayer_title">AndroidX Media3 ExoPlayer 1.8.0</string>
     <string name="licenses_attributions_exoplayer_body">Utilizado como motor de reprodução Android. Licenciado sob a Apache License, Versão 2.0.</string>
     <string name="licenses_attributions_libmpv_title">libmpv / libmpv-android</string>
@@ -378,7 +378,7 @@
     <string name="settings_advanced_subtitle">Desempenho, navegação, cache e diagnósticos</string>
     <string name="experience_mode_essential">Essencial</string>
     <string name="experience_mode_advanced">Avançado</string>
-    <string name="experience_mode_choose_title">Escolhe a tua experiência no Notflix</string>
+    <string name="experience_mode_choose_title">Escolhe a tua experiência no Xalflix</string>
     <string name="experience_mode_choose_subtitle">Começa de forma simples ou desbloqueia toda a personalização. Podes mudar a qualquer momento.</string>
     <string name="experience_mode_essential_card_subtitle">Configuração focada, addons, bases de reprodução, Trakt e definições de conta.</string>
     <string name="experience_mode_advanced_card_subtitle">Definições completas, controlos de esquema, ordem dos catálogos, coleções, plugins e diagnósticos.</string>
@@ -460,8 +460,8 @@
     <string name="advanced_section_dv_diagnostics" translatable="false">Diagnóstico Dolby Vision</string>
     <string name="advanced_fast_horizontal_navigation">Navegação horizontal rápida</string>
     <string name="advanced_fast_horizontal_navigation_subtitle">Aumenta a velocidade de repetição do D-pad nas linhas, mantendo ativa a limitação de repetição.</string>
-    <string name="advanced_nuvio_focus_scroll">Deslocamento de foco do Notflix</string>
-    <string name="advanced_nuvio_focus_scroll_subtitle">Utiliza a animação e o posicionamento personalizados de deslocamento global de foco do Notflix.</string>
+    <string name="advanced_nuvio_focus_scroll">Deslocamento de foco do Xalflix</string>
+    <string name="advanced_nuvio_focus_scroll_subtitle">Utiliza a animação e o posicionamento personalizados de deslocamento global de foco do Xalflix.</string>
     <string name="advanced_memory_only_vertical_scroll">Deslocamento vertical apenas em memória</string>
     <string name="advanced_memory_only_vertical_scroll_subtitle">Ignora pedidos de imagem em disco e rede ao deslocar verticalmente as linhas da página inicial.</string>
     <string name="advanced_compose_highlighter">Destacador de Compose</string>
@@ -495,12 +495,12 @@
     <string name="action_none">Nenhum</string>
     <string name="action_close">Fechar</string>
     <string name="supporters_contributors_title">Apoiantes e colaboradores</string>
-    <string name="supporters_contributors_subtitle">As pessoas que apoiam o Notflix e os colaboradores que o constroem na TV e no telemóvel.</string>
+    <string name="supporters_contributors_subtitle">As pessoas que apoiam o Xalflix e os colaboradores que o constroem na TV e no telemóvel.</string>
     <string name="supporters_contributors_supporters_copy">Os apoiantes e dadores ajudam a manter o projeto em movimento, financiam a infraestrutura e abrem espaço para funcionalidades ambiciosas.</string>
-    <string name="supporters_contributors_donate_copy">O Notflix continuará a ser gratuito e de código aberto. Se quiseres apoiar o projeto, podes ajudar a cobrir o tempo e a infraestrutura por trás dele.</string>
-    <string name="supporters_contributors_donate_button">Doar ao Notflix</string>
+    <string name="supporters_contributors_donate_copy">O Xalflix continuará a ser gratuito e de código aberto. Se quiseres apoiar o projeto, podes ajudar a cobrir o tempo e a infraestrutura por trás dele.</string>
+    <string name="supporters_contributors_donate_button">Doar ao Xalflix</string>
     <string name="supporters_contributors_qr_title">Digitalizar para doar</string>
-    <string name="supporters_contributors_qr_subtitle">Abre a ligação no teu telemóvel para apoiar o Notflix.</string>
+    <string name="supporters_contributors_qr_subtitle">Abre a ligação no teu telemóvel para apoiar o Xalflix.</string>
     <string name="supporters_contributors_qr_hint">Aponta a tua câmara para o código QR ou utiliza o botão abaixo.</string>
     <string name="supporters_contributors_back_button">Voltar aos detalhes</string>
     <string name="supporters_tab">Apoiantes</string>
@@ -514,7 +514,7 @@
     <string name="sponsors_loading">A carregar patrocinadores…</string>
     <string name="sponsors_empty">Ainda não foram encontrados patrocinadores.</string>
     <string name="sponsors_error_title">Não foi possível carregar os patrocinadores</string>
-    <string name="sponsors_detail_copy">Os patrocinadores ajudam a levar o Notflix para a frente através do apoio nas diferentes vertentes do desenvolvimento.</string>
+    <string name="sponsors_detail_copy">Os patrocinadores ajudam a levar o Xalflix para a frente através do apoio nas diferentes vertentes do desenvolvimento.</string>
     <string name="sponsors_channel_unavailable">Canal de patrocinador indisponível.</string>
     <string name="sponsors_open_channel">Abrir canal de patrocinador</string>
     <string name="contributors_loading">A carregar colaboradores do GitHub…</string>
@@ -576,8 +576,8 @@
     <string name="playback_player_ask_desc">Escolher o leitor de cada vez</string>
     <string name="playback_player_auto">Auto (Melhor para o Conteúdo)</string>
     <string name="playback_player_auto_desc">ExoPlayer para Filmes e Séries · MPV para Anime</string>
-    <string name="playback_engine_exoplayer_desc">Melhor compatibilidade com as funcionalidades atuais do Notflix.</string>
-    <string name="playback_engine_mvplayer_desc">Utiliza a libmpv com os controlos OSD do Notflix. Experimental.</string>
+    <string name="playback_engine_exoplayer_desc">Melhor compatibilidade com as funcionalidades atuais do Xalflix.</string>
+    <string name="playback_engine_mvplayer_desc">Utiliza a libmpv com os controlos OSD do Xalflix. Experimental.</string>
     <string name="video_section">Vídeo</string>
     <string name="audio_trailer_section">Trailer</string>
     <string name="audio_autoplay_trailers">Reproduzir trailers automaticamente</string>
@@ -914,7 +914,7 @@
     <string name="debrid_disconnect">Desligar</string>
     <string name="debrid_device_auth_connected">O %1$s está ligado neste dispositivo.</string>
     <string name="debrid_device_auth_starting">A iniciar sessão segura...</string>
-    <string name="debrid_device_auth_instructions">Escanear o QR e introduzir este código para autorizar o Notflix.</string>
+    <string name="debrid_device_auth_instructions">Escanear o QR e introduzir este código para autorizar o Xalflix.</string>
     <string name="debrid_device_auth_code_copied">Código copiado.</string>
     <string name="debrid_device_auth_waiting">A aguardar autorização...</string>
     <string name="debrid_device_auth_failed">Não foi possível iniciar a sessão.</string>
@@ -1098,21 +1098,21 @@
     <string name="trakt_watch_progress_title">Progresso de visualização</string>
     <string name="trakt_watch_progress_subtitle">Define a fonte de progresso utilizada para retomar e continuar a ver.</string>
     <string name="trakt_watch_progress_dialog_title">Progresso de visualização</string>
-    <string name="trakt_watch_progress_dialog_subtitle">Escolhe se Retomar e Continuar a Ver devem utilizar o Trakt ou o Notflix Sync enquanto o scrobbling do Trakt permanece ativo.</string>
+    <string name="trakt_watch_progress_dialog_subtitle">Escolhe se Retomar e Continuar a Ver devem utilizar o Trakt ou o Xalflix Sync enquanto o scrobbling do Trakt permanece ativo.</string>
     <string name="trakt_watch_progress_source_trakt">Trakt</string>
-    <string name="trakt_watch_progress_source_nuvio">Notflix Sync</string>
+    <string name="trakt_watch_progress_source_nuvio">Xalflix Sync</string>
     <string name="trakt_library_source_title">Fonte da biblioteca</string>
     <string name="trakt_library_source_subtitle">Escolhe que biblioteca utilizar para guardar e ver a tua coleção.</string>
     <string name="trakt_library_source_dialog_title">Fonte da biblioteca</string>
     <string name="trakt_library_source_dialog_subtitle">Escolhe onde guardar e gerir os itens da tua biblioteca.</string>
     <string name="trakt_library_source_trakt">Trakt</string>
-    <string name="trakt_library_source_nuvio">Biblioteca Notflix</string>
+    <string name="trakt_library_source_nuvio">Biblioteca Xalflix</string>
     <string name="trakt_library_source_trakt_selected">Biblioteca do Trakt selecionada</string>
-    <string name="trakt_library_source_nuvio_selected">Biblioteca do Notflix selecionada</string>
+    <string name="trakt_library_source_nuvio_selected">Biblioteca do Xalflix selecionada</string>
     <string name="trakt_setting_on">Ligado</string>
     <string name="trakt_setting_off">Desligado</string>
     <string name="trakt_watch_progress_trakt_selected">Fonte de progresso de visualização definida para Trakt</string>
-    <string name="trakt_watch_progress_nuvio_selected">Fonte de progresso de visualização definida para Notflix Sync</string>
+    <string name="trakt_watch_progress_nuvio_selected">Fonte de progresso de visualização definida para Xalflix Sync</string>
     <string name="trakt_continue_watching_window">Janela de Continuar a Ver</string>
     <string name="trakt_continue_watching_subtitle">Histórico do Trakt considerado no Continuar a Ver.</string>
     <string name="trakt_unaired_next_up">Próximos episódios não emitidos</string>
@@ -1140,7 +1140,7 @@
     <string name="trakt_stat_watched_hours">Horas Vistas</string>
     <string name="trakt_disconnect">Desligar</string>
     <string name="trakt_disconnect_title">Desligar o Trakt?</string>
-    <string name="trakt_disconnect_subtitle">Isto irá desligar a tua conta Trakt do Notflix.</string>
+    <string name="trakt_disconnect_subtitle">Isto irá desligar a tua conta Trakt do Xalflix.</string>
     <string name="trakt_login">Iniciar Sessão</string>
     <string name="trakt_retry">Tentar novamente</string>
     <string name="trakt_back">Voltar</string>
@@ -1204,7 +1204,7 @@
     <string name="profile_addons">addons</string>
     <string name="profile_plugins">plugins</string>
     <string name="profile_choose_avatar">Escolher avatar</string>
-    <string name="profile_custom_avatar_web_panel_note">Os URLs de avatares personalizados podem ser configurados a partir do painel web do Notflix.</string>
+    <string name="profile_custom_avatar_web_panel_note">Os URLs de avatares personalizados podem ser configurados a partir do painel web do Xalflix.</string>
     <string name="profile_avatar_none_selected">Nenhum avatar selecionado</string>
     <string name="profile_avatar_focus_hint">Foca num avatar para ver o teu nome</string>
     <string name="profile_avatar_category_all">Tudo</string>
@@ -1247,7 +1247,7 @@
     <string name="profile_pin_overlay_set_support">Este PIN será obrigatório antes de abrir este perfil.</string>
     <string name="profile_pin_overlay_confirm_support">Reintroduz os mesmos 4 dígitos para concluir a configuração.</string>
     <string name="profile_pin_overlay_mismatch">Os PINs não coincidem. Introduz um novo PIN novamente.</string>
-    <string name="profile_pin_overlay_forgot_hint">Esqueceste-te do PIN? Repõe-no a partir da tua conta Notflix no site do nuvio.</string>
+    <string name="profile_pin_overlay_forgot_hint">Esqueceste-te do PIN? Repõe-no a partir da tua conta Xalflix no site do nuvio.</string>
     <string name="profile_pin_overlay_back_hint">Carrega em Voltar para cancelar.</string>
     <!-- Essential addon setup wizard -->
     <string name="essential_addon_setup_title">Configurar addons</string>
@@ -1319,7 +1319,7 @@
     <string name="stream_type_torrent">Torrent</string>
     <string name="stream_type_youtube">YouTube</string>
     <string name="p2p_consent_title">Streaming P2P</string>
-    <string name="p2p_consent_body">Este stream utiliza tecnologia peer-to-peer (P2P). Ao ativar o P2P, reconheces e concordas que:\n\n\u2022 O teu endereço IP estará visível para outros utilizadores (peers) na rede\n\u2022 És o único responsável pelo conteúdo a que acedes\n\u2022 Confirmas que tens o direito legal de reproduzir este conteúdo na tua jurisdição\n\u2022 O Notflix não aloja, distribui ou controla qualquer conteúdo P2P\n\u2022 O Notflix não assume qualquer responsabilidade por quaisquer consequências legais decorrentes da tua utilização de streaming P2P\n\nUtilizas esta funcionalidade inteiramente por tua conta e risco. O P2P pode ser desativado a qualquer momento nas Definições.</string>
+    <string name="p2p_consent_body">Este stream utiliza tecnologia peer-to-peer (P2P). Ao ativar o P2P, reconheces e concordas que:\n\n\u2022 O teu endereço IP estará visível para outros utilizadores (peers) na rede\n\u2022 És o único responsável pelo conteúdo a que acedes\n\u2022 Confirmas que tens o direito legal de reproduzir este conteúdo na tua jurisdição\n\u2022 O Xalflix não aloja, distribui ou controla qualquer conteúdo P2P\n\u2022 O Xalflix não assume qualquer responsabilidade por quaisquer consequências legais decorrentes da tua utilização de streaming P2P\n\nUtilizas esta funcionalidade inteiramente por tua conta e risco. O P2P pode ser desativado a qualquer momento nas Definições.</string>
     <string name="p2p_consent_enable">Ativar P2P</string>
     <string name="p2p_consent_cancel">Cancelar</string>
     <string name="settings_p2p_title">Streaming P2P</string>
@@ -1582,7 +1582,7 @@
     <string name="library_delete_subtitle">Isto remove a lista e todos os seus itens do Trakt.</string>
     <string name="library_delete_confirm">Eliminar</string>
     <string name="library_source_local">LOCAL</string>
-    <string name="library_source_nuvio">NOTFLIX</string>
+    <string name="library_source_nuvio">XALFLIX</string>
     <string name="library_source_trakt">TRAKT</string>
     <string name="library_source_saved">Guardado</string>
     <string name="library_source_cloud">Nuvem</string>
@@ -1749,7 +1749,7 @@
     <string name="catalog_see_all_from">de %1$s</string>
     <string name="catalog_see_all_empty_title">Nenhum item disponível</string>
     <string name="catalog_see_all_empty_subtitle">Tenta um catálogo diferente ou volta a verificar mais tarde</string>
-    <string name="layout_selection_welcome">Bem-vindo ao Notflix</string>
+    <string name="layout_selection_welcome">Bem-vindo ao Xalflix</string>
     <string name="layout_selection_subtitle">Escolhe o esquema da tua página inicial</string>
     <string name="layout_selection_continue">Continuar</string>
     <string name="update_title">Atualização da App</string>
@@ -1759,7 +1759,7 @@
     <string name="update_unknown_sources">Permite as instalações de fontes desconhecidas para continuar.</string>
     <!-- AccountScreen -->
     <string name="account_title">Conta</string>
-    <string name="account_sign_in_description">Inicia sessão para sincronizar a tua biblioteca, progresso de visualização, addons e plugins entre dispositivos. A sincronização da biblioteca utiliza o Notflix Sync quando o Trakt não está ligado, e o progresso de visualização pode utilizar tanto o Trakt como o Notflix Sync.</string>
+    <string name="account_sign_in_description">Inicia sessão para sincronizar a tua biblioteca, progresso de visualização, addons e plugins entre dispositivos. A sincronização da biblioteca utiliza o Xalflix Sync quando o Trakt não está ligado, e o progresso de visualização pode utilizar tanto o Trakt como o Xalflix Sync.</string>
     <string name="account_sync_code_title">Código de Sincronização</string>
     <string name="account_sync_code_description">Sincroniza entre dispositivos sem criar uma conta.</string>
     <string name="account_linked_devices">Dispositivos associados (%1$d)</string>
@@ -1906,7 +1906,7 @@
     <string name="cd_preview">Visualização</string>
     <string name="cd_test">Testar</string>
     <string name="cd_unlink">Desassociar</string>
-    <string name="cd_nuvio_logo">Notflix TV</string>
+    <string name="cd_nuvio_logo">Xalflix TV</string>
     <string name="cd_trakt_logo">Logótipo do Trakt</string>
     <string name="cd_trakt_qr">QR de ativação do Trakt</string>
     <string name="cd_imdb">IMDb</string>
@@ -1917,7 +1917,7 @@
     <string name="cd_expand">Expandir %1$s</string>
     <string name="cd_collapse">Recolher %1$s</string>
     <string name="cd_qr_login">Código QR de início de sessão</string>
-    <string name="cd_nuvio">Notflix</string>
+    <string name="cd_nuvio">Xalflix</string>
     <string name="debug_signin_success">Sessão iniciada com sucesso</string>
     <string name="debug_generate_description">Item %1$s nº %2$d gerado por debug</string>
     <string name="debug_generate_result_failed">Falhou: %1$s</string>
@@ -2056,7 +2056,7 @@
     <string name="collections_editor_tmdb_list_helper">Exemplo: https://www.themoviedb.org/list/8504994 ou 8504994.</string>
     <string name="collections_editor_tmdb_person_id">ID da pessoa</string>
     <string name="collections_editor_tmdb_person_helper">Exemplo: https://www.themoviedb.org/person/31-tom-hanks ou 31.</string>
-    <string name="collections_editor_tmdb_title_helper">Aparece como o nome da linha/separador. Se ficar em branco, o Notflix cria um automaticamente a partir da fonte.</string>
+    <string name="collections_editor_tmdb_title_helper">Aparece como o nome da linha/separador. Se ficar em branco, o Xalflix cria um automaticamente a partir da fonte.</string>
     <string name="collections_editor_tmdb_quick_genres">Géneros rápidos</string>
     <string name="collections_editor_tmdb_quick_languages">Idiomas rápidos</string>
     <string name="collections_editor_tmdb_quick_countries">Países rápidos</string>
@@ -2226,7 +2226,7 @@
     <string name="autoplay_regex_preset_no_cam_ts">Sem CAM/TS</string>
     <string name="autoplay_regex_preset_no_remux_hdr">Sem REMUX/HDR</string>
     <!-- Playback settings sections -->
-    <string name="playback_player_internal_desc">Utilizar o leitor interno do Notflix TV</string>
+    <string name="playback_player_internal_desc">Utilizar o leitor interno do Xalflix TV</string>
     <!-- Player runtime: torrent overlay + tracks -->
     <string name="player_torrent_peer_info">%1$d seeds · %2$d peers</string>
     <string name="player_torrent_buffered_status">%1$s em buffer · %2$s · %3$s</string>
@@ -2612,7 +2612,7 @@
     <string name="notflix_wikipedia_fetched">Consultado: %1$s (UTC)</string>
     <string name="notflix_wikipedia_changes">Parágrafos selecionados e frases completas; referências e elementos não textuais removidos. Não é um consenso Rotten Tomatoes nem um resumo de IA. Sem tradução automática.</string>
     <string name="notflix_wikipedia_close">Fechar</string>
-    <string name="notflix_home_collection_title">Início Notflix</string>
+    <string name="notflix_home_collection_title">Início Xalflix</string>
     <string name="notflix_home_folder_popular_movies">Filmes populares</string>
     <string name="notflix_home_folder_popular_series">Séries populares</string>
     <string name="notflix_home_folder_animated_movies">Filmes de animação</string>
@@ -2648,7 +2648,7 @@
     <string name="notflix_billboard_play_description">Reproduzir %1$s</string>
     <string name="notflix_billboard_info_description">Mais informações: %1$s</string>
     <string name="notflix_billboard_select">Selecionar título %1$d de %2$d</string>
-    <string name="playback_unavailable_message">Nenhum suplemento de fontes consegue reproduzir este título. Instale um em Definições › Suplementos (guias em r/NotflixTV).</string>
+    <string name="playback_unavailable_message">Nenhum suplemento de fontes consegue reproduzir este título. Instale um em Definições › Suplementos (guias em r/XalflixTV).</string>
     <string name="settings_p2p_cache_memory_only">Apenas memória</string>
     <string name="settings_p2p_cache_memory_only_description">Os dados do torrent ficam na RAM e nunca são gravados no armazenamento. Recuar no vídeo volta a transferi-los.</string>
     <string name="subtitle_style_customize_ass">Personalizar estilo ASS/SSA</string>
@@ -2699,7 +2699,7 @@
     <string name="appearance_settings_style">Estilo das definições</string>
     <string name="appearance_settings_style_subtitle">Escolhe como os ecrãs de definições são apresentados</string>
     <string name="appearance_launcher_artwork">Imagem no ecrã inicial</string>
-    <string name="appearance_launcher_artwork_subtitle">Escolhe como o Notflix aparece no ecrã inicial da tua TV</string>
+    <string name="appearance_launcher_artwork_subtitle">Escolhe como o Xalflix aparece no ecrã inicial da tua TV</string>
     <string name="ambient_mode_title">Modo ambiente</string>
     <string name="ambient_mode_subtitle">Mostra imagens dos teus catálogos enquanto a TV está inativa</string>
     <string name="ambient_mode_enabled_subtitle">Preenche o ecrã com imagens de fundo após um período sem utilizar o telecomando</string>
@@ -2719,7 +2719,7 @@
     <string name="appearance_app_icon_picker_title">Escolher ícone e banner da app</string>
     <string name="appearance_app_icon_picker_subtitle">Cada estilo inclui um ícone quadrado e um banner de TV a condizer</string>
     <string name="appearance_app_icon_confirmation_title">Alterar o ícone da app?</string>
-    <string name="appearance_app_icon_confirmation_message">Mudar para %1$s fecha o Notflix. Pode ser necessário reiniciar o dispositivo para o banner da TV ser atualizado. Seleciona OK para continuar.</string>
+    <string name="appearance_app_icon_confirmation_message">Mudar para %1$s fecha o Xalflix. Pode ser necessário reiniciar o dispositivo para o banner da TV ser atualizado. Seleciona OK para continuar.</string>
     <string name="appearance_app_icon_change_failed">Não foi possível alterar o ícone e o banner. Tenta novamente.</string>
     <string name="appearance_app_icon_original">Original</string>
     <string name="appearance_app_icon_arctic_blue">Azul ártico</string>
@@ -2746,18 +2746,18 @@
     <string name="update_channel_dialog_subtitle">Escolhe o tipo de atualizações que queres receber</string>
     <string name="update_channel_stable_description">Destinado à utilização diária.</string>
     <string name="update_channel_beta_description">Atualizações antecipadas que podem conter erros, danificar funcionalidades ou comportar-se de forma inesperada.</string>
-    <string name="support_nuvio_name">Apoiar o Notflix</string>
+    <string name="support_nuvio_name">Apoiar o Xalflix</string>
     <string name="licenses_attributions_section_ui">BIBLIOTECAS DE INTERFACE</string>
     <string name="licenses_attributions_haze_title">Haze 1.7.2</string>
     <string name="licenses_attributions_haze_body">Usada para efeitos de desfocagem de fundo. Criada por Chris Banes. Licenciada ao abrigo da Licença Apache, versão 2.0.</string>
     <string name="licenses_attributions_simkl_title">Simkl</string>
-    <string name="licenses_attributions_simkl_body">O Notflix liga-se ao Simkl para autenticação de conta, listas de interesse, histórico de visualização, progresso de reprodução e scrobbling. Os dados de acompanhamento de filmes, séries e anime são fornecidos pelo Simkl. O Notflix não é afiliado nem recomendado pelo Simkl.</string>
+    <string name="licenses_attributions_simkl_body">O Xalflix liga-se ao Simkl para autenticação de conta, listas de interesse, histórico de visualização, progresso de reprodução e scrobbling. Os dados de acompanhamento de filmes, séries e anime são fornecidos pelo Simkl. O Xalflix não é afiliado nem recomendado pelo Simkl.</string>
     <string name="settings_tracking_title">Acompanhamento</string>
     <string name="settings_tracking_description">Liga fornecedores de acompanhamento e escolhe qual alimenta a tua Biblioteca e o Continuar a ver.</string>
     <string name="tracking_accounts_title">Contas</string>
     <string name="tracking_accounts_subtitle">Liga e gere serviços de acompanhamento</string>
     <string name="tracking_sources_title">Fontes</string>
-    <string name="tracking_sources_subtitle">Escolhe de onde o Notflix lê a tua biblioteca e o progresso de visualização. A reprodução faz scrobble para todos os serviços ligados.</string>
+    <string name="tracking_sources_subtitle">Escolhe de onde o Xalflix lê a tua biblioteca e o progresso de visualização. A reprodução faz scrobble para todos os serviços ligados.</string>
     <string name="tracking_trakt_features_title">Funcionalidades do Trakt</string>
     <string name="tracking_trakt_features_subtitle">Histórico, críticas e recomendações específicos do Trakt</string>
     <string name="tracking_simkl_features_title">Funcionalidades do Simkl</string>
@@ -2774,8 +2774,8 @@
     <string name="tracking_status_connecting">A ligar</string>
     <string name="tracking_finish_connection">Concluir aprovação da ligação</string>
     <string name="tracking_connecting_provider">A iniciar a ligação a %1$s…</string>
-    <string name="tracking_watch_progress_dialog_subtitle">Escolhe o serviço que o Notflix lê para retomar e para o Continuar a ver. O scrobbling continua ativo em todos os serviços ligados.</string>
-    <string name="tracking_library_source_dialog_subtitle">Escolhe o serviço que o Notflix lê para a tua Biblioteca. A reprodução faz scrobble para todos os serviços ligados.</string>
+    <string name="tracking_watch_progress_dialog_subtitle">Escolhe o serviço que o Xalflix lê para retomar e para o Continuar a ver. O scrobbling continua ativo em todos os serviços ligados.</string>
+    <string name="tracking_library_source_dialog_subtitle">Escolhe o serviço que o Xalflix lê para a tua Biblioteca. A reprodução faz scrobble para todos os serviços ligados.</string>
     <string name="tracking_trakt_progress_required">Disponível quando o Trakt é a fonte do Progresso de visualização</string>
     <string name="trakt_name">Trakt</string>
     <string name="simkl_name">Simkl</string>
@@ -2818,8 +2818,8 @@
     <string name="supporters_contributors_donation_progress_complete">Coberto. O apoio adicional passa agora para o desenvolvimento.</string>
     <string name="supporters_contributors_donation_progress_remaining">Após 100%, o apoio adicional vai para o desenvolvimento.</string>
     <string name="supporters_contributors_loading_donation_progress">A carregar o progresso do financiamento...</string>
-    <string name="supporter_membership_title">Subscrição de apoiante do Notflix</string>
-    <string name="supporter_membership_description">Apoiar o Notflix ajuda a cobrir a infraestrutura e o desenvolvimento contínuo, mantendo a experiência base gratuita para todos.</string>
+    <string name="supporter_membership_title">Subscrição de apoiante do Xalflix</string>
+    <string name="supporter_membership_description">Apoiar o Xalflix ajuda a cobrir a infraestrutura e o desenvolvimento contínuo, mantendo a experiência base gratuita para todos.</string>
     <string name="supporter_membership_view">Ver subscrição</string>
     <string name="supporter_membership_manage">Gerir subscrição</string>
     <string name="supporter_membership_refresh">Atualizar</string>
@@ -2832,7 +2832,7 @@
     <string name="supporter_membership_tier_supporter">Apoiante</string>
     <string name="supporter_membership_tier_supporter_plus">Apoiante Plus</string>
     <string name="supporter_membership_connected_title">O Patreon está ligado</string>
-    <string name="supporter_membership_connected_description">Não foi encontrado nenhum nível ativo do Notflix nesta conta do Patreon. Vê as opções disponíveis ou atualiza depois de alterares a tua subscrição do Patreon.</string>
+    <string name="supporter_membership_connected_description">Não foi encontrado nenhum nível ativo do Xalflix nesta conta do Patreon. Vê as opções disponíveis ou atualiza depois de alterares a tua subscrição do Patreon.</string>
     <string name="supporter_membership_scan_support">Lê para ver a subscrição</string>
     <string name="supporter_membership_scan_support_description">Abre a página de subscrição de apoiante no teu telemóvel.</string>
     <string name="supporter_membership_scan_manage">Lê para gerir a subscrição</string>
@@ -2840,8 +2840,8 @@
     <string name="cd_membership_qr">Código QR da página de subscrição</string>
     <string name="supporters_level_supporter">Apoiante</string>
     <string name="supporters_level_supporter_plus">Apoiante+</string>
-    <string name="supporters_since">A apoiar o Notflix desde %1$s</string>
-    <string name="supporters_since_unknown">A apoiar o Notflix com orgulho</string>
+    <string name="supporters_since">A apoiar o Xalflix desde %1$s</string>
+    <string name="supporters_since_unknown">A apoiar o Xalflix com orgulho</string>
     <string name="playback_section_player_title">Leitor</string>
     <string name="playback_section_player_title_desc">Leitor predefinido, motor interno e alternativa em caso de erro.</string>
     <string name="playback_section_stream_selection">Seleção de streams</string>
@@ -3090,7 +3090,7 @@
     <string name="profile_editor_tab_avatar">Avatar</string>
     <string name="profile_editor_tab_background">Fundo</string>
     <string name="profile_choose_background">Escolher fundo do perfil</string>
-    <string name="profile_background_member_note">Os URL de fundo personalizado podem ser configurados no painel web do Notflix.</string>
+    <string name="profile_background_member_note">Os URL de fundo personalizado podem ser configurados no painel web do Xalflix.</string>
     <string name="profile_background_normal">Normal</string>
     <string name="profile_background_custom">Personalizado</string>
     <string name="profile_avatar_category_supporter">Apoiante</string>
@@ -3302,9 +3302,9 @@
     <string name="simkl_visit">Visitar o Simkl</string>
     <string name="simkl_sync_info_action">Como funciona a sincronização</string>
     <string name="simkl_sync_info_title">Como funciona a sincronização do Simkl</string>
-    <string name="simkl_sync_info_description">O Notflix verifica automaticamente o Simkl, no máximo, uma vez a cada %1$d minutos. As alterações feitas noutra app ou no site do Simkl podem demorar esse tempo a aparecer.</string>
+    <string name="simkl_sync_info_description">O Xalflix verifica automaticamente o Simkl, no máximo, uma vez a cada %1$d minutos. As alterações feitas noutra app ou no site do Simkl podem demorar esse tempo a aparecer.</string>
     <string name="simkl_sync_info_activity">Cada atualização verifica primeiro se o Simkl comunica alterações e transfere apenas as novidades. Isto cumpre as regras da API do Simkl, reduz o uso desnecessário de dados e ajuda a manter o serviço estável.</string>
-    <string name="simkl_sync_info_manual">As alterações feitas no Notflix são enviadas imediatamente para o Simkl. Usa Sincronizar agora sempre que quiseres que o Notflix verifique mais cedo se há alterações remotas.</string>
+    <string name="simkl_sync_info_manual">As alterações feitas no Xalflix são enviadas imediatamente para o Simkl. Usa Sincronizar agora sempre que quiseres que o Xalflix verifique mais cedo se há alterações remotas.</string>
     <string name="simkl_sync_info_library_statuses">As séries colocadas nas listas Em pausa ou Abandonado do Simkl ficam ocultas do Continuar a ver. Permanecem ocultas enquanto estiverem em qualquer uma das listas.</string>
     <string name="simkl_sync_info_docs">Ler o guia de sincronização do Simkl</string>
     <string name="error_open_browser_failed">Não foi possível abrir o navegador</string>
@@ -3402,7 +3402,7 @@
     <string name="stream_resume_from_time">Retomar de %1$s</string>
     <string name="stream_resume_from_percent">Retomar de %1$d%%</string>
     <string name="addon_tracking_consent_title">Extensão de acompanhamento</string>
-    <string name="addon_tracking_consent_body">O %1$s é uma extensão de acompanhamento. O Notflix irá enviar-lhe a tua atividade: o que reproduzes, pausas e paras com a posição de reprodução, o que adicionas ou removes da tua biblioteca, e o que marcaste como visto ou por ver. Estes dados saem do Notflix e são geridos pelo programador da extensão e pelo serviço a que se liga.</string>
+    <string name="addon_tracking_consent_body">O %1$s é uma extensão de acompanhamento. O Xalflix irá enviar-lhe a tua atividade: o que reproduzes, pausas e paras com a posição de reprodução, o que adicionas ou removes da tua biblioteca, e o que marcaste como visto ou por ver. Estes dados saem do Xalflix e são geridos pelo programador da extensão e pelo serviço a que se liga.</string>
     <string name="addon_tracking_consent_checkbox">Concordo em partilhar a minha atividade de visualização e biblioteca com esta extensão</string>
     <string name="addon_tracking_consent_checked">Marcado</string>
     <string name="addon_tracking_consent_unchecked">Não marcado</string>

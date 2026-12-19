@@ -5,7 +5,7 @@
     <string name="party_start_title">Samen kijken</string>
     <string name="party_start_description">Nodig je vrienden uit. Iedereen speelt af vanuit zijn eigen bronnen en blijft gesynchroniseerd.</string>
     <string name="party_start_action">Kijksessie starten</string>
-    <string name="party_sign_in_required">Log in op je Notflix-account om kijksessies te gebruiken.</string>
+    <string name="party_sign_in_required">Log in op je Xalflix-account om kijksessies te gebruiken.</string>
     <string name="party_unavailable">Kijksessies zijn nu niet beschikbaar.</string>
     <string name="party_experimental">Kijksessies zijn experimenteel en werken mogelijk niet zoals verwacht.</string>
     <string name="party_code_label">Sessiecode</string>
@@ -73,7 +73,7 @@
     <string name="party_share_unavailable">Deze stream kan niet worden gedeeld.</string>
     <string name="party_shared_by">Gedeeld door %1$s</string>
     <string name="party_invite_scan">Scan met een telefoon om deel te nemen</string>
-    <string name="party_invite_share">Of deel de code. Vrienden kunnen hem invoeren bij Samen kijken in elke Notflix-app.</string>
+    <string name="party_invite_share">Of deel de code. Vrienden kunnen hem invoeren bij Samen kijken in elke Xalflix-app.</string>
     <string name="party_invite_qr">QR-code voor uitnodiging voor kijksessie</string>
     <string name="party_phone_chat_note">Open Samen kijken op je telefoon met dit profiel om te chatten.</string>
     <string name="party_pause_requested">Gepauzeerd vanaf je telefoon</string>

@@ -4,16 +4,16 @@
     <string name="notflix_appearance_active">Aktyvu: %1$s</string>
     <string name="notflix_save_failed">Pakeitimo išsaugoti nepavyko</string>
     <string name="notflix_home_motion_title">Judėjimas pagrindiniame ekrane</string>
-    <string name="notflix_home_motion_help">Taikoma tik Notflix pagrindiniam ekranui. Sumažintas pašalina kortelių priartinimą ir animaciją; išplėsta informacija ir fokusavimas lieka prieinami.</string>
+    <string name="notflix_home_motion_help">Taikoma tik Xalflix pagrindiniam ekranui. Sumažintas pašalina kortelių priartinimą ir animaciją; išplėsta informacija ir fokusavimas lieka prieinami.</string>
     <string name="notflix_home_motion_normal">Įprastas</string>
     <string name="notflix_home_motion_reduced">Sumažintas</string>
     <string name="notflix_card_open_title">Kortelių atidarymas</string>
-    <string name="notflix_card_open_help">Kiek laiko pavadinimas turi būti sufokusuotas, kol atsidarys jo kortelė. Taikoma tik Notflix pagrindiniam ekranui.</string>
+    <string name="notflix_card_open_help">Kiek laiko pavadinimas turi būti sufokusuotas, kol atsidarys jo kortelė. Taikoma tik Xalflix pagrindiniam ekranui.</string>
     <string name="notflix_card_open_instant">Momentinis</string>
     <string name="notflix_card_open_normal">Įprastas</string>
     <string name="notflix_card_open_slow">Lėtas</string>
     <string name="notflix_card_size_title">Kortelių dydis</string>
-    <string name="notflix_card_size_help">Taikoma tik Notflix pradžios ekranui. Keičia plakatų ir „Tęsti žiūrėjimą“ dydį; kortelės informacija lieka įskaitoma.</string>
+    <string name="notflix_card_size_help">Taikoma tik Xalflix pradžios ekranui. Keičia plakatų ir „Tęsti žiūrėjimą“ dydį; kortelės informacija lieka įskaitoma.</string>
     <string name="notflix_card_size_small">Mažas</string>
     <string name="notflix_card_size_medium">Vidutinis</string>
     <string name="notflix_card_size_large">Didelis</string>
@@ -68,7 +68,7 @@
     <string name="notflix_search_backspace">Ištrinti</string>
     <string name="notflix_search_retry">Bandyti dar kartą</string>
     <string name="notflix_search_prompt">Ieškoti</string>
-    <string name="notflix_provider_title">Notflix</string>
+    <string name="notflix_provider_title">Xalflix</string>
     <string name="notflix_provider_subtitle">Pasirenkami trečiųjų šalių teikėjų raktai</string>
     <string name="notflix_provider_tmdb_title">TMDB API raktas</string>
     <string name="notflix_provider_tmdb_subtitle">Naudojamas iliustracijoms ir metaduomenims. Siunčiamas tik į TMDB.</string>
@@ -76,7 +76,7 @@
     <string name="notflix_provider_introdb_subtitle">Naudojamas intro praleidimo duomenims. Siunčiamas tik į tą IntroDB serverį.</string>
     <string name="notflix_provider_not_set">Nesukonfigūruota</string>
     <string name="notflix_provider_introdb_default">Viešoji paslauga</string>
-    <string name="notflix_provider_tmdb_missing">TMDB įjungtas, bet API raktas nenustatytas. Pridėkite jį Nustatymai › Integracija › Notflix.</string>
+    <string name="notflix_provider_tmdb_missing">TMDB įjungtas, bet API raktas nenustatytas. Pridėkite jį Nustatymai › Integracija › Xalflix.</string>
     <string name="notflix_provider_dialog_tmdb_title">TMDB API raktas</string>
     <string name="notflix_provider_dialog_introdb_title">IntroDB URL</string>
     <string name="notflix_provider_dialog_subtitle">Saugoma tik šiame įrenginyje.</string>
@@ -85,7 +85,7 @@
     <string name="notflix_provider_phone_subtitle">Nuskaitykite QR kodą telefonu ir įveskite raktus jo klaviatūra.</string>
     <string name="notflix_provider_phone_instruction">Telefonas ir televizorius turi būti tame pačiame Wi-Fi tinkle. Baigę uždarykite šį langą.</string>
     <string name="notflix_provider_phone_error">Nėra tinklo, kad būtų galima atidaryti telefono puslapį.</string>
-    <string name="notflix_keys_page_title">NOTFLIX · Raktai</string>
+    <string name="notflix_keys_page_title">XALFLIX · Raktai</string>
     <string name="notflix_keys_page_subtitle">Įveskite raktus čia telefono klaviatūra. Jie saugomi tik šiame televizoriuje. Palikite lauką tuščią, kad išsaugotumėte esamą raktą.</string>
     <string name="notflix_keys_page_tmdb">TMDB raktas</string>
     <string name="notflix_keys_page_trakt_id">Trakt · Client ID</string>
@@ -103,7 +103,7 @@
     <string name="notflix_collection_created_account">Sukurta ir sinchronizuota su jūsų paskyra.</string>
     <string name="notflix_calendar_title">Kalendorius</string>
     <string name="notflix_calendar_source_trakt">Iš jūsų Trakt paskyros</string>
-    <string name="notflix_calendar_source_nuvio">Iš jūsų serialų Notflix</string>
+    <string name="notflix_calendar_source_nuvio">Iš jūsų serialų Xalflix</string>
     <string name="notflix_calendar_empty">Per artimiausias 30 dienų jūsų serialų premjerų nėra</string>
     <string name="notflix_calendar_today">Šiandien</string>
     <string name="notflix_calendar_tomorrow">Rytoj</string>
@@ -153,12 +153,12 @@
     <string name="notflix_category_empty">Šiame aplanke dar nėra pavadinimų</string>
     <string name="notflix_category_error_title">Nepavyko įkelti šio skirtuko</string>
     <string name="notflix_settings_about_based_on">Paremta NuvioTV</string>
-    <string name="notflix_settings_about_credit">NuvioTV platinama pagal GNU GPL-3.0 licenciją. Notflix tik prideda savo sąsają.</string>
+    <string name="notflix_settings_about_credit">NuvioTV platinama pagal GNU GPL-3.0 licenciją. Xalflix tik prideda savo sąsają.</string>
     <string name="notflix_ambient_type_movie">Filmas</string>
     <string name="notflix_ambient_type_series">Serialas</string>
     <string name="notflix_party_title">Žiūrėti kartu</string>
     <string name="notflix_profile_add_title">Pridėti profilį</string>
-    <string name="notflix_profile_add_subtitle">Sukurkite profilį kitam žmogui, kuris žiūri Notflix.</string>
+    <string name="notflix_profile_add_subtitle">Sukurkite profilį kitam žmogui, kuris žiūri Xalflix.</string>
     <string name="notflix_profile_name_label">Vardas</string>
     <string name="notflix_profile_kids_label">Vaikų profilis</string>
     <string name="notflix_profile_kids_hint">Tik visoms amžiaus grupėms tinkami pavadinimai (TP). Vėliau galite pakeisti.</string>
@@ -179,15 +179,15 @@
     <string name="notflix_avatar_category_other">Kita</string>
     <string name="notflix_avatar_xperience_hint">Nuskaitykite telefonu, pasirinkite avatarą ir savo profilyje spauskite Priskirti (reikia susieti Nuvio paskyrą Xperience).</string>
     <string name="notflix_avatar_close">Uždaryti</string>
-    <string name="notflix_settings_updates_unavailable">Notflix atnaujinimai: pasiekiami, kai saugykla bus paskelbta.</string>
-    <string name="notflix_settings_privacy_body">Notflix nerenka savo duomenų. Paskyra, profiliai ir jų sinchronizacija priklauso Nuvio.</string>
+    <string name="notflix_settings_updates_unavailable">Xalflix atnaujinimai: pasiekiami, kai saugykla bus paskelbta.</string>
+    <string name="notflix_settings_privacy_body">Xalflix nerenka savo duomenų. Paskyra, profiliai ir jų sinchronizacija priklauso Nuvio.</string>
     <string name="notflix_settings_privacy_plugins">Įdiegti papildiniai turi savo privatumo taisykles.</string>
     <string name="notflix_settings_privacy_nuvio_link">Nuvio privatumo politika</string>
     <string name="notflix_settings_privacy_close">Uždaryti</string>
-    <string name="notflix_licenses_notflix_title">Notflix — GPL-3.0</string>
-    <string name="notflix_licenses_notflix_body">Notflix šaltinio kodas, licencijuotas pagal GNU General Public License v3.0.</string>
+    <string name="notflix_licenses_notflix_title">Xalflix — GPL-3.0</string>
+    <string name="notflix_licenses_notflix_body">Xalflix šaltinio kodas, licencijuotas pagal GNU General Public License v3.0.</string>
     <string name="notflix_licenses_nuvio_title">Paremta NuvioTV, NuvioMedia — GPL-3.0</string>
-    <string name="notflix_whats_new_title">Kas naujo Notflix</string>
+    <string name="notflix_whats_new_title">Kas naujo Xalflix</string>
     <string name="notflix_whats_new_version">Versija %1$s</string>
     <string name="notflix_whats_new_ack">Supratau</string>
     <string name="notflix_whats_new_about_title">Kas naujo šioje versijoje</string>
@@ -200,7 +200,7 @@
         <item>Pataisyti profilio kūrimo ir redagavimo ekranai: Išsaugoti ir Atšaukti visada matomi.</item>
         <item>Atnaujintas mpv grotuvas, prisijungimas prie Premiumize API raktu ir patikimesnis atkūrimas.</item>
     </string-array>
-    <string name="notflix_provider_tmdb_built_in">Notflix raktas</string>
+    <string name="notflix_provider_tmdb_built_in">Xalflix raktas</string>
     <string name="notflix_tmdb_attribution">Šis produktas naudoja TMDB API, tačiau jo nepalaiko ir nesertifikuoja TMDB.</string>
     <string name="notflix_no_stream_addons_title">Nė vienas tavo priedas neteikia vaizdo įrašų</string>
     <string name="notflix_show_watch_today_title">Show "Watch today" button</string>

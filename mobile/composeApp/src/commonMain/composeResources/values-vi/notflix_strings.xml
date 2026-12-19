@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Notflix mobile translations. -->
+    <!-- Xalflix mobile translations. -->
     <string name="notflix_nav_home">Trang chủ</string>
     <string name="notflix_nav_search">Tìm kiếm</string>
-    <string name="notflix_nav_my">Notflix của tôi</string>
+    <string name="notflix_nav_my">Xalflix của tôi</string>
     <string name="notflix_nav_settings">Cài đặt</string>
     <string name="notflix_appearance_section">Giao diện</string>
-    <string name="notflix_appearance_notflix">Notflix</string>
+    <string name="notflix_appearance_notflix">Xalflix</string>
     <string name="notflix_appearance_nuvio">Nuvio</string>
-    <string name="notflix_appearance_description">Notflix là giao diện mặc định. Với Nuvio, ứng dụng trông giống hệt Nuvio Mobile.</string>
+    <string name="notflix_appearance_description">Xalflix là giao diện mặc định. Với Nuvio, ứng dụng trông giống hệt Nuvio Mobile.</string>
     <string name="notflix_appearance_active">Đang bật: %1$s</string>
     <string name="notflix_home_series">Series</string>
     <string name="notflix_home_movies">Phim</string>
@@ -160,7 +160,7 @@
     <string name="notflix_tv_trakt_error_failed_start_code">Không thể bắt đầu xác thực Trakt (%1$d)</string>
     <string name="notflix_tv_trakt_error_token_polling_failed_code">Vấn tin token thất bại (%1$d)</string>
     <string name="notflix_tv_airing_this_week">Phát trong tuần này</string>
-    <string name="notflix_tv_home_collection_title">Trang chủ Notflix</string>
+    <string name="notflix_tv_home_collection_title">Trang chủ Xalflix</string>
     <string name="notflix_tv_home_folder_popular_movies">Phim phổ biến</string>
     <string name="notflix_tv_home_folder_popular_series">Phim bộ phổ biến</string>
     <string name="notflix_tv_home_folder_animated_movies">Phim hoạt hình</string>
@@ -197,7 +197,7 @@
     <string name="notflix_tv_wikipedia_help">Chỉ hồ sơ và thiết bị này. Mở trang chi tiết phù hợp sẽ truy vấn Wikidata và Wikipedia bằng mã định danh công khai và tiêu đề bài viết. Tắt để dừng các yêu cầu bên ngoài này.</string>
     <string name="notflix_tv_calendar_title">Lịch</string>
     <string name="notflix_tv_calendar_source_trakt">Từ tài khoản Trakt của bạn</string>
-    <string name="notflix_tv_calendar_source_nuvio">Từ các series của bạn trên Notflix</string>
+    <string name="notflix_tv_calendar_source_nuvio">Từ các series của bạn trên Xalflix</string>
     <string name="notflix_tv_calendar_empty">Không có tập mới của series trong 30 ngày tới</string>
     <string name="notflix_tv_calendar_today">Hôm nay</string>
     <string name="notflix_tv_calendar_tomorrow">Ngày mai</string>

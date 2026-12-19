@@ -24,7 +24,7 @@
     <string name="extras_quick_pick_empty">Nuk është ngarkuar ende asnjë titull që përputhet.</string>
     <string name="extras_send_to_tv">Dërgo në TV</string>
     <string name="extras_tv_remote_title">Telekomandë dhe tastierë TV</string>
-    <string name="extras_tv_pair_hint">Vendosni adresën dhe kodin nga Notflix TV (Kërko → ikona QR)</string>
+    <string name="extras_tv_pair_hint">Vendosni adresën dhe kodin nga Xalflix TV (Kërko → ikona QR)</string>
     <string name="extras_tv_address_label">Adresa e TV (p.sh. 192.168.1.50:8097)</string>
     <string name="extras_tv_code_label">Kodi i çiftimit</string>
     <string name="extras_tv_connect">Ruaj dhe lidhu</string>

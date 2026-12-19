@@ -31,7 +31,7 @@
     <!-- Enviar a la TV + Mando -->
     <string name="extras_send_to_tv">Enviar a la TV</string>
     <string name="extras_tv_remote_title">Mando y teclado TV</string>
-    <string name="extras_tv_pair_hint">Introduce la dirección y el código que aparecen en Notflix TV (Buscar → icono QR)</string>
+    <string name="extras_tv_pair_hint">Introduce la dirección y el código que aparecen en Xalflix TV (Buscar → icono QR)</string>
     <string name="extras_tv_address_label">Dirección TV (ej. 192.168.1.50:8097)</string>
     <string name="extras_tv_code_label">Código de enlace</string>
     <string name="extras_tv_connect">Guardar y conectar</string>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- 10.10: «What&apos;s new», texts of the TV (the items the phone also has). -->
-    <string name="notflix_tv_whats_new_title">Yang baru di Notflix</string>
+    <string name="notflix_tv_whats_new_title">Yang baru di Xalflix</string>
     <string name="notflix_tv_whats_new_version">Versi %1$s</string>
     <string name="notflix_tv_whats_new_ack">Mengerti</string>
     <string-array name="notflix_tv_whats_new_items">
@@ -10,6 +10,6 @@
         <item>Pencarian lebih pintar: menemukan yang Anda maksud meski ada salah ketik, tanpa aksen, atau tanda baca.</item>
         <item>Subtitle saat mundur (opsional), dan catatan penerjemah dalam kurung kurawal tidak lagi muncul.</item>
         <item>Bilah bawah mengambang opsional, dan zoom dengan dua jari di pemutar.</item>
-        <item>Masuk ke Simkl diperbaiki, dan Notflix kini berjalan berdampingan dengan Nuvio.</item>
+        <item>Masuk ke Simkl diperbaiki, dan Xalflix kini berjalan berdampingan dengan Nuvio.</item>
     </string-array>
 </resources>

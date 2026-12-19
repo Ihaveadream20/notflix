@@ -21,7 +21,7 @@
     <string name="quick_pick_details">Meer info</string>
     <string name="quick_pick_empty">Nog geen passende titels geladen.</string>
     <string name="companion_title">Telefoon-afstandsbediening &amp; toetsenbord</string>
-    <string name="companion_subtitle">Scan met je telefoon of open dit adres op hetzelfde wifi-netwerk om te zoeken, het afspelen te bedienen of te casten vanuit Notflix Mobile.</string>
+    <string name="companion_subtitle">Scan met je telefoon of open dit adres op hetzelfde wifi-netwerk om te zoeken, het afspelen te bedienen of te casten vanuit Xalflix Mobile.</string>
     <string name="companion_pair_code">Code: %1$s</string>
     <string name="companion_no_wifi">Verbind de tv met wifi of ethernet om een telefoon te koppelen.</string>
     <string name="companion_blocked_kids">Geblokkeerd door de leeftijdsgrens van het Kids-profiel.</string>
@@ -63,8 +63,8 @@
     <string name="extras_accent_orange">Oranje</string>
     <string name="extras_accent_pink">Roze</string>
     <string name="extras_search_keyboard_title">Zoektoetsenbord</string>
-    <string name="extras_search_keyboard_desc">Notflix-toetsenbord op het scherm, of een tekstveld dat het toetsenbord van je tv opent (Gboard en de microfoon)</string>
-    <string name="extras_search_keyboard_notflix">Notflix-toetsenbord</string>
+    <string name="extras_search_keyboard_desc">Xalflix-toetsenbord op het scherm, of een tekstveld dat het toetsenbord van je tv opent (Gboard en de microfoon)</string>
+    <string name="extras_search_keyboard_notflix">Xalflix-toetsenbord</string>
     <string name="extras_search_keyboard_system">Systeemtoetsenbord</string>
     <string name="companion_web_enter_code">Voer de 6-tekencode in die op je TV staat om de afstandsbediening te verbinden.</string>
     <string name="companion_web_code_placeholder">Code (bijv. A1B2C3)</string>

@@ -43,7 +43,7 @@ internal data class TudumWeeklyLists(
  * so the Top 10 stays balanced across Netflix, Prime Video, HBO Max, Disney+, Apple TV+, etc.
  */
 internal object NotflixTop10Ranker {
-    private const val TAG = "NotflixTop10Ranker"
+    private const val TAG = "XalflixTop10Ranker"
     private const val JUSTWATCH_URL = "https://apis.justwatch.com/graphql"
     private const val TIMEOUT_MS = 4_000L
     private const val MAX_EXCLUSIVE_PER_PLATFORM = 4
@@ -309,7 +309,7 @@ internal object NotflixTop10Ranker {
                 connectTimeout = 3000
                 readTimeout = 3500
                 instanceFollowRedirects = true
-                setRequestProperty("User-Agent", "Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 Notflix/1.0")
+                setRequestProperty("User-Agent", "Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 Xalflix/1.0")
                 setRequestProperty("Accept-Language", "en-US,en;q=0.9")
             }
             val parsed = try {
@@ -370,7 +370,7 @@ internal object NotflixTop10Ranker {
                 readTimeout = 3500
                 doOutput = true
                 setRequestProperty("Content-Type", "application/json")
-                setRequestProperty("User-Agent", "Notflix-TV/1.0")
+                setRequestProperty("User-Agent", "Xalflix-TV/1.0")
             }
             val body = try {
                 conn.outputStream.use { it.write(payload.toByteArray(Charsets.UTF_8)) }
@@ -434,7 +434,7 @@ internal object NotflixTop10Ranker {
                 readTimeout = 3500
                 setRequestProperty("trakt-api-version", "2")
                 setRequestProperty("trakt-api-key", clientId)
-                setRequestProperty("User-Agent", "Notflix-TV/1.0")
+                setRequestProperty("User-Agent", "Xalflix-TV/1.0")
             }
             val body = try {
                 if (conn.responseCode !in 200..299) {

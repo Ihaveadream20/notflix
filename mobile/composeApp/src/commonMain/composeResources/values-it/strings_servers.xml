@@ -79,7 +79,7 @@
     <string name="plex_pin_wrong">PIN errato. Riprova.</string>
     <string name="plex_signing_in">Accesso in corso…</string>
     <string name="plex_add_description">Accedi con il tuo account Plex.</string>
-    <string name="plex_sign_in_subtitle">Accedi su plex.tv. La password di Plex non viene mai inserita in Notflix.</string>
+    <string name="plex_sign_in_subtitle">Accedi su plex.tv. La password di Plex non viene mai inserita in Xalflix.</string>
     <string name="plex_code_starting">Preparazione…</string>
     <string name="plex_code_instructions">Su un altro dispositivo, apri %1$s, accedi a Plex e inserisci questo codice.</string>
     <string name="plex_code_expired">Questo accesso è scaduto.</string>

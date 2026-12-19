@@ -78,7 +78,7 @@
     <string name="plex_pin_wrong">Грешен ПИН. Опитайте отново.</string>
     <string name="plex_signing_in">Влизане…</string>
     <string name="plex_add_description">Влезте с профила си в Plex.</string>
-    <string name="plex_sign_in_subtitle">Влезте в plex.tv. Паролата ви за Plex никога не се въвежда в Notflix.</string>
+    <string name="plex_sign_in_subtitle">Влезте в plex.tv. Паролата ви за Plex никога не се въвежда в Xalflix.</string>
     <string name="plex_code_starting">Подготовка…</string>
     <string name="plex_code_instructions">На друго устройство отворете %1$s, влезте в Plex и въведете този код.</string>
     <string name="plex_code_expired">Това влизане е изтекло.</string>

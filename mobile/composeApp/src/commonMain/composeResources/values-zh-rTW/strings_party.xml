@@ -8,13 +8,13 @@
     <string name="party_title">一起觀看</string>
     <string name="party_start_description">邀請朋友一起。每個人都用自己的來源播放，並保持同步。</string>
     <string name="party_start_action">開始一起觀看</string>
-    <string name="party_sign_in_required">請登入您的 Notflix 帳號以使用一起觀看。</string>
+    <string name="party_sign_in_required">請登入您的 Xalflix 帳號以使用一起觀看。</string>
     <string name="party_unavailable">目前無法使用一起觀看。</string>
     <string name="party_experimental">一起觀看為實驗性功能，可能無法如預期運作。</string>
     <string name="party_code_label">派對代碼</string>
     <string name="party_copy_invite">複製邀請</string>
     <string name="party_invite_copied">已複製邀請</string>
-    <string name="party_invite_message">用代碼 %1$s 加入我的 Notflix 一起觀看\n%2$s</string>
+    <string name="party_invite_message">用代碼 %1$s 加入我的 Xalflix 一起觀看\n%2$s</string>
     <string name="party_seats">%1$d／%2$d 個座位</string>
     <string name="party_you">您</string>
     <string name="party_status_buffering">緩衝中</string>

@@ -259,14 +259,14 @@ internal class OfficialNotflixPreviewRenderer(private val pool: TrailerPlayerPoo
         LaunchedEffect(player, chosen) {
             if (player != null && chosen != null && coordinator.isCurrent(lease)) {
                 player.volume = if (previewSystemMuted(context, chosen)) 0f else 1f
-                Log.d("NotflixPreview", "sound lease=${lease.serial} audible=$chosen volume=${player.volume}")
+                Log.d("XalflixPreview", "sound lease=${lease.serial} audible=$chosen volume=${player.volume}")
             }
         }
         DisposableEffect(player, lease) {
             val closed = AtomicBoolean(false)
             val listener = object : Player.Listener {
                 override fun onPlayerError(error: PlaybackException) {
-                    Log.d("NotflixPreview", "error lease=${lease.serial} code=${error.errorCode}")
+                    Log.d("XalflixPreview", "error lease=${lease.serial} code=${error.errorCode}")
                     coordinator.finish(lease, PreviewEnd.ERROR)
                 }
             }
@@ -274,7 +274,7 @@ internal class OfficialNotflixPreviewRenderer(private val pool: TrailerPlayerPoo
                 if (closed.compareAndSet(false, true)) {
                     player?.removeListener(listener)
                     pool?.stop()
-                    Log.d("NotflixPreview", "stop lease=${lease.serial} media_count=${player?.mediaItemCount ?: 0}")
+                    Log.d("XalflixPreview", "stop lease=${lease.serial} media_count=${player?.mediaItemCount ?: 0}")
                 }
                 Unit
             }
@@ -282,7 +282,7 @@ internal class OfficialNotflixPreviewRenderer(private val pool: TrailerPlayerPoo
             else {
                 player.addListener(listener)
                 coordinator.registerCleanup(lease, close)
-                Log.d("NotflixPreview", "mount lease=${lease.serial} pool=true muted=$muted sound_pref=${lease.sound}")
+                Log.d("XalflixPreview", "mount lease=${lease.serial} pool=true muted=$muted sound_pref=${lease.sound}")
             }
             onDispose { close() }
         }
@@ -290,7 +290,7 @@ internal class OfficialNotflixPreviewRenderer(private val pool: TrailerPlayerPoo
             trailerUrl = phase.source.video, trailerAudioUrl = phase.source.audio, isPlaying = true,
             onEnded = { coordinator.finish(lease, PreviewEnd.COMPLETE) },
             onFirstFrameRendered = {
-                Log.d("NotflixPreview", "first_frame lease=${lease.serial} position_ms=${player.currentPosition}")
+                Log.d("XalflixPreview", "first_frame lease=${lease.serial} position_ms=${player.currentPosition}")
                 coordinator.firstFrame(lease)
             },
             onProgressChanged = { position, _ -> coordinator.progress(lease, position) },

@@ -21,7 +21,7 @@
     <string name="quick_pick_details">Więcej informacji</string>
     <string name="quick_pick_empty">Brak pasujących tytułów na ekranie.</string>
     <string name="companion_title">Pilot i klawiatura w telefonie</string>
-    <string name="companion_subtitle">Zeskanuj telefonem lub otwórz ten adres w tej samej sieci Wi-Fi, aby wpisywać wyszukiwania, sterować odtwarzaniem lub przesyłać z Notflix Mobile.</string>
+    <string name="companion_subtitle">Zeskanuj telefonem lub otwórz ten adres w tej samej sieci Wi-Fi, aby wpisywać wyszukiwania, sterować odtwarzaniem lub przesyłać z Xalflix Mobile.</string>
     <string name="companion_pair_code">Kod: %1$s</string>
     <string name="companion_no_wifi">Połącz TV z Wi-Fi lub Ethernetem, aby sparować telefon.</string>
     <string name="companion_blocked_kids">Zablokowane przez limit wieku profilu Dzieci.</string>
@@ -63,8 +63,8 @@
     <string name="extras_accent_orange">Pomarańczowy</string>
     <string name="extras_accent_pink">Różowy</string>
     <string name="extras_search_keyboard_title">Klawiatura wyszukiwania</string>
-    <string name="extras_search_keyboard_desc">Klawiatura Notflix na ekranie lub pole tekstowe, które otwiera klawiaturę telewizora (Gboard i mikrofon)</string>
-    <string name="extras_search_keyboard_notflix">Klawiatura Notflix</string>
+    <string name="extras_search_keyboard_desc">Klawiatura Xalflix na ekranie lub pole tekstowe, które otwiera klawiaturę telewizora (Gboard i mikrofon)</string>
+    <string name="extras_search_keyboard_notflix">Klawiatura Xalflix</string>
     <string name="extras_search_keyboard_system">Klawiatura systemowa</string>
     <string name="companion_web_enter_code">Wpisz 6-znakowy kod wyświetlany na telewizorze, aby połączyć pilota.</string>
     <string name="companion_web_code_placeholder">Kod (np. A1B2C3)</string>

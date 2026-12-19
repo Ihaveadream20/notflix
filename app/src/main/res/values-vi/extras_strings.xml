@@ -21,7 +21,7 @@
     <string name="quick_pick_details">Xem chi tiết</string>
     <string name="quick_pick_empty">Chưa có tiêu đề phù hợp nào được tải.</string>
     <string name="companion_title">Điều khiển &amp; bàn phím điện thoại</string>
-    <string name="companion_subtitle">Quét bằng điện thoại hoặc mở địa chỉ này trên cùng Wi-Fi để nhập tìm kiếm, điều khiển phát hoặc truyền từ Notflix Mobile.</string>
+    <string name="companion_subtitle">Quét bằng điện thoại hoặc mở địa chỉ này trên cùng Wi-Fi để nhập tìm kiếm, điều khiển phát hoặc truyền từ Xalflix Mobile.</string>
     <string name="companion_pair_code">Mã: %1$s</string>
     <string name="companion_no_wifi">Kết nối TV với Wi-Fi hoặc Ethernet để ghép nối điện thoại.</string>
     <string name="companion_blocked_kids">Bị chặn bởi giới hạn độ tuổi của hồ sơ Trẻ em.</string>
@@ -63,8 +63,8 @@
     <string name="extras_accent_orange">Cam</string>
     <string name="extras_accent_pink">Hồng</string>
     <string name="extras_search_keyboard_title">Bàn phím tìm kiếm</string>
-    <string name="extras_search_keyboard_desc">Bàn phím Notflix trên màn hình, hoặc ô văn bản mở bàn phím của TV (Gboard và micro)</string>
-    <string name="extras_search_keyboard_notflix">Bàn phím Notflix</string>
+    <string name="extras_search_keyboard_desc">Bàn phím Xalflix trên màn hình, hoặc ô văn bản mở bàn phím của TV (Gboard và micro)</string>
+    <string name="extras_search_keyboard_notflix">Bàn phím Xalflix</string>
     <string name="extras_search_keyboard_system">Bàn phím hệ thống</string>
     <string name="companion_web_enter_code">Nhập mã 6 ký tự hiển thị trên TV để kết nối điều khiển từ xa.</string>
     <string name="companion_web_code_placeholder">Mã (vd. A1B2C3)</string>

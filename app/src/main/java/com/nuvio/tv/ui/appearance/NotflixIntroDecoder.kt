@@ -77,9 +77,9 @@ internal object LocalIntroDecoderFactory : IntroDecoderFactory {
                 try {
                     runCatching { view.player = null }
                     runCatching { player.stop() }
-                    runCatching { player.release() }.onFailure { Log.d("NotflixIntro", "release_api_failure") }
+                    runCatching { player.release() }.onFailure { Log.d("XalflixIntro", "release_api_failure") }
                 } finally {
-                    Log.d("NotflixIntro", "release active=${active.decrementAndGet()} elapsed_ms=${SystemClock.elapsedRealtime() - started}")
+                    Log.d("XalflixIntro", "release active=${active.decrementAndGet()} elapsed_ms=${SystemClock.elapsedRealtime() - started}")
                 }
             }
         }
@@ -90,14 +90,14 @@ internal object LocalIntroDecoderFactory : IntroDecoderFactory {
             player.setHandleAudioBecomingNoisy(true)
             player.addListener(object : Player.Listener {
                 override fun onRenderedFirstFrame() {
-                    if (!closed.get()) Log.d("NotflixIntro", "first_frame position_ms=${player.currentPosition} elapsed_ms=${SystemClock.elapsedRealtime() - started}")
+                    if (!closed.get()) Log.d("XalflixIntro", "first_frame position_ms=${player.currentPosition} elapsed_ms=${SystemClock.elapsedRealtime() - started}")
                 }
                 override fun onPlaybackStateChanged(state: Int) {
                     if (!closed.get() && state == Player.STATE_ENDED) complete()
                 }
                 override fun onPlayerError(playbackError: PlaybackException) {
                     if (!closed.get()) {
-                        Log.d("NotflixIntro", "decoder_error code=${playbackError.errorCode}")
+                        Log.d("XalflixIntro", "decoder_error code=${playbackError.errorCode}")
                         error()
                     }
                 }
@@ -110,7 +110,7 @@ internal object LocalIntroDecoderFactory : IntroDecoderFactory {
             player.setMediaItem(MediaItem.fromUri(Uri.parse("android.resource://${context.packageName}/${R.raw.notflix_intro_v1}")))
             player.prepare()
             player.playWhenReady = true
-            Log.d("NotflixIntro", "start local_asset=true sound_preference=$sound requested_volume=$volume audio_focus=${volume > 0f} active=${active.get()}")
+            Log.d("XalflixIntro", "start local_asset=true sound_preference=$sound requested_volume=$volume audio_focus=${volume > 0f} active=${active.get()}")
         } catch (_: Exception) {
             handle.close()
             error()

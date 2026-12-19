@@ -37,7 +37,7 @@ internal fun NotflixPlayerButtonsSetting(settings: PlayerSettings, profileId: ()
     val requester = remember { FocusRequester() }
     LaunchedEffect(open) { if (!open && opened) requester.requestFocusAfterFrames(2) }
     SettingsActionRow(title = stringResource(R.string.notflix_player_buttons), subtitle = null,
-        settingId = "NotflixPlayerButtonsSetting.buttons",
+        settingId = "XalflixPlayerButtonsSetting.buttons",
         value = (settings.notflixPlayerButtons.size + 1).toString(),
         modifier = Modifier.focusRequester(requester).testTag("notflix-player-buttons-setting"),
         onClick = { editingProfile = profileId(); opened = true; open = true })

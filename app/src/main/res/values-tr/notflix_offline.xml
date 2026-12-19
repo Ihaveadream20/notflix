@@ -4,7 +4,7 @@
     <string name="notflix_offline_receive">Telefondan al</string>
     <string name="notflix_offline_new_code">Kodu yenile</string>
     <string name="notflix_offline_pairing">Elle giriş: %1$s · %2$s. Kod 5 dakika geçerlidir.</string>
-    <string name="notflix_offline_scan">Notflix İndirilenler\'i açmak için telefonunuzun kamerasıyla tarayın.</string>
+    <string name="notflix_offline_scan">Xalflix İndirilenler\'i açmak için telefonunuzun kamerasıyla tarayın.</string>
     <string name="notflix_offline_expired">Oturumun süresi doldu. Yeniden bağlanmak için Telefondan al\'ı seçin.</string>
     <string name="notflix_offline_empty">Kaynaklar\'dan bir video indirin veya telefonunuzdan gönderin.</string>
     <string name="notflix_offline_profile">İndirmeler bu profilde kullanılamaz.</string>

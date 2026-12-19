@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Notflix mobile translations. -->
-    <string name="notflix_tv_whats_new_title">Novosti u Notflixu</string>
+    <!-- Xalflix mobile translations. -->
+    <string name="notflix_tv_whats_new_title">Novosti u Xalflixu</string>
     <string name="notflix_tv_whats_new_version">Verzija %1$s</string>
     <string name="notflix_tv_whats_new_ack">Razumijem</string>
     <string-array name="notflix_tv_whats_new_items">
@@ -10,6 +10,6 @@
         <item>Pametnija pretraga: pronalazi ono što tražite i sa greškama u kucanju, bez dijakritika ili interpunkcije.</item>
         <item>Titlovi pri premotavanju nazad (opcionalno), a bilješke prevodioca u vitičastim zagradama se više ne prikazuju.</item>
         <item>Opcionalna plutajuća donja traka i zumiranje s dva prsta u plejeru.</item>
-        <item>Popravljena prijava u Simkl, a Notflix sada radi uz Nuvio.</item>
+        <item>Popravljena prijava u Simkl, a Xalflix sada radi uz Nuvio.</item>
     </string-array>
 </resources>

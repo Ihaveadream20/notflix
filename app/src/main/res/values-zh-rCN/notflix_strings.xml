@@ -4,16 +4,16 @@
     <string name="notflix_appearance_active">启用：%1$s</string>
     <string name="notflix_save_failed">无法保存更改</string>
     <string name="notflix_home_motion_title">主页动效</string>
-    <string name="notflix_home_motion_help">仅适用于 Notflix 主页。减弱会移除卡片的缩放和动画；展开的信息和焦点仍然可用。</string>
+    <string name="notflix_home_motion_help">仅适用于 Xalflix 主页。减弱会移除卡片的缩放和动画；展开的信息和焦点仍然可用。</string>
     <string name="notflix_home_motion_normal">标准</string>
     <string name="notflix_home_motion_reduced">减弱</string>
     <string name="notflix_card_open_title">卡片打开方式</string>
-    <string name="notflix_card_open_help">卡片打开前标题需要保持聚焦的时长。仅适用于 Notflix 主页。</string>
+    <string name="notflix_card_open_help">卡片打开前标题需要保持聚焦的时长。仅适用于 Xalflix 主页。</string>
     <string name="notflix_card_open_instant">立即</string>
     <string name="notflix_card_open_normal">标准</string>
     <string name="notflix_card_open_slow">缓慢</string>
     <string name="notflix_card_size_title">卡片大小</string>
-    <string name="notflix_card_size_help">仅适用于 Notflix 首页。更改海报和“继续观看”的大小；卡片信息保持清晰可读。</string>
+    <string name="notflix_card_size_help">仅适用于 Xalflix 首页。更改海报和“继续观看”的大小；卡片信息保持清晰可读。</string>
     <string name="notflix_card_size_small">小</string>
     <string name="notflix_card_size_medium">中</string>
     <string name="notflix_card_size_large">大</string>
@@ -68,7 +68,7 @@
     <string name="notflix_search_backspace">删除</string>
     <string name="notflix_search_retry">重试</string>
     <string name="notflix_search_prompt">搜索</string>
-    <string name="notflix_provider_title">Notflix</string>
+    <string name="notflix_provider_title">Xalflix</string>
     <string name="notflix_provider_subtitle">可选的第三方提供商密钥</string>
     <string name="notflix_provider_tmdb_title">TMDB API 密钥</string>
     <string name="notflix_provider_tmdb_subtitle">用于图片和元数据。只会发送到 TMDB。</string>
@@ -76,7 +76,7 @@
     <string name="notflix_provider_introdb_subtitle">用于跳过片头的数据。只会发送到该 IntroDB 服务器。</string>
     <string name="notflix_provider_not_set">未配置</string>
     <string name="notflix_provider_introdb_default">公共服务</string>
-    <string name="notflix_provider_tmdb_missing">TMDB 已启用但没有 API 密钥。请在 设置 › 集成 › Notflix 中添加。</string>
+    <string name="notflix_provider_tmdb_missing">TMDB 已启用但没有 API 密钥。请在 设置 › 集成 › Xalflix 中添加。</string>
     <string name="notflix_provider_dialog_tmdb_title">TMDB API 密钥</string>
     <string name="notflix_provider_dialog_introdb_title">IntroDB URL</string>
     <string name="notflix_provider_dialog_subtitle">仅存储在此设备上。</string>
@@ -85,7 +85,7 @@
     <string name="notflix_provider_phone_subtitle">用手机扫描二维码，并用其键盘输入密钥。</string>
     <string name="notflix_provider_phone_instruction">手机和电视必须连接同一 Wi-Fi 网络。完成后请关闭此窗口。</string>
     <string name="notflix_provider_phone_error">没有网络可打开手机页面。</string>
-    <string name="notflix_keys_page_title">NOTFLIX · 密钥</string>
+    <string name="notflix_keys_page_title">XALFLIX · 密钥</string>
     <string name="notflix_keys_page_subtitle">在此用手机键盘输入密钥。它们仅保存在此电视上。留空可保留已保存的密钥。</string>
     <string name="notflix_keys_page_tmdb">TMDB 密钥</string>
     <string name="notflix_keys_page_trakt_id">Trakt · Client ID</string>
@@ -103,7 +103,7 @@
     <string name="notflix_collection_created_account">已创建并与你的账户同步。</string>
     <string name="notflix_calendar_title">日历</string>
     <string name="notflix_calendar_source_trakt">来自你的 Trakt 账户</string>
-    <string name="notflix_calendar_source_nuvio">来自你的 Notflix 剧集</string>
+    <string name="notflix_calendar_source_nuvio">来自你的 Xalflix 剧集</string>
     <string name="notflix_calendar_empty">未来 30 天内你的剧集没有新上线</string>
     <string name="notflix_calendar_today">今天</string>
     <string name="notflix_calendar_tomorrow">明天</string>
@@ -149,12 +149,12 @@
     <string name="notflix_category_empty">此文件夹还没有标题</string>
     <string name="notflix_category_error_title">无法加载此标签页</string>
     <string name="notflix_settings_about_based_on">基于 NuvioTV</string>
-    <string name="notflix_settings_about_credit">NuvioTV 以 GNU GPL-3.0 许可发布。Notflix 仅在其上添加自己的界面。</string>
+    <string name="notflix_settings_about_credit">NuvioTV 以 GNU GPL-3.0 许可发布。Xalflix 仅在其上添加自己的界面。</string>
     <string name="notflix_ambient_type_movie">电影</string>
     <string name="notflix_ambient_type_series">剧集</string>
     <string name="notflix_party_title">一起观看</string>
     <string name="notflix_profile_add_title">添加配置文件</string>
-    <string name="notflix_profile_add_subtitle">为观看 Notflix 的其他人创建配置文件。</string>
+    <string name="notflix_profile_add_subtitle">为观看 Xalflix 的其他人创建配置文件。</string>
     <string name="notflix_profile_name_label">名称</string>
     <string name="notflix_profile_kids_label">儿童配置文件</string>
     <string name="notflix_profile_kids_hint">仅限所有年龄段（TP）的标题。你可以稍后更改。</string>
@@ -175,15 +175,15 @@
     <string name="notflix_avatar_category_other">其他</string>
     <string name="notflix_avatar_xperience_hint">用手机扫描，选择头像并在你的配置文件上按“分配”（需要在 Xperience 中关联你的 Nuvio 账户）。</string>
     <string name="notflix_avatar_close">关闭</string>
-    <string name="notflix_settings_updates_unavailable">Notflix 更新：仓库发布后可用。</string>
-    <string name="notflix_settings_privacy_body">Notflix 不收集自己的数据。账户、配置文件和它们的同步属于 Nuvio。</string>
+    <string name="notflix_settings_updates_unavailable">Xalflix 更新：仓库发布后可用。</string>
+    <string name="notflix_settings_privacy_body">Xalflix 不收集自己的数据。账户、配置文件和它们的同步属于 Nuvio。</string>
     <string name="notflix_settings_privacy_plugins">你安装的插件有自己的隐私政策。</string>
     <string name="notflix_settings_privacy_nuvio_link">Nuvio 隐私政策</string>
     <string name="notflix_settings_privacy_close">关闭</string>
-    <string name="notflix_licenses_notflix_title">Notflix — GPL-3.0</string>
-    <string name="notflix_licenses_notflix_body">Notflix 源代码，依据 GNU General Public License v3.0 许可。</string>
+    <string name="notflix_licenses_notflix_title">Xalflix — GPL-3.0</string>
+    <string name="notflix_licenses_notflix_body">Xalflix 源代码，依据 GNU General Public License v3.0 许可。</string>
     <string name="notflix_licenses_nuvio_title">基于 NuvioMedia 的 NuvioTV — GPL-3.0</string>
-    <string name="notflix_whats_new_title">Notflix 新功能</string>
+    <string name="notflix_whats_new_title">Xalflix 新功能</string>
     <string name="notflix_whats_new_version">版本 %1$s</string>
     <string name="notflix_whats_new_ack">知道了</string>
     <string name="notflix_whats_new_about_title">此版本的新功能</string>
@@ -196,7 +196,7 @@
         <item>修复了创建和编辑个人资料界面：“保存”和“取消”始终可见。</item>
         <item>更新了 mpv 播放器，支持用 API 密钥登录 Premiumize，播放更稳定。</item>
     </string-array>
-    <string name="notflix_provider_tmdb_built_in">Notflix 密钥</string>
+    <string name="notflix_provider_tmdb_built_in">Xalflix 密钥</string>
     <string name="notflix_tmdb_attribution">本产品使用 TMDB API，但未经 TMDB 认可或认证。</string>
     <string name="notflix_no_stream_addons_title">你的插件都不提供视频</string>
     <string name="notflix_show_watch_today_title">Show "Watch today" button</string>

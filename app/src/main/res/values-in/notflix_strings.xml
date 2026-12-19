@@ -4,16 +4,16 @@
     <string name="notflix_appearance_active">Aktif: %1$s</string>
     <string name="notflix_save_failed">Perubahan tidak dapat disimpan</string>
     <string name="notflix_home_motion_title">Gerakan di Beranda</string>
-    <string name="notflix_home_motion_help">Hanya berlaku untuk Beranda Notflix. Dikurangi menghapus zoom dan animasi kartu; informasi yang diperluas dan fokus tetap tersedia.</string>
+    <string name="notflix_home_motion_help">Hanya berlaku untuk Beranda Xalflix. Dikurangi menghapus zoom dan animasi kartu; informasi yang diperluas dan fokus tetap tersedia.</string>
     <string name="notflix_home_motion_normal">Normal</string>
     <string name="notflix_home_motion_reduced">Dikurangi</string>
     <string name="notflix_card_open_title">Pembukaan kartu</string>
-    <string name="notflix_card_open_help">Berapa lama judul harus tetap fokus sebelum kartunya terbuka. Hanya berlaku untuk Beranda Notflix.</string>
+    <string name="notflix_card_open_help">Berapa lama judul harus tetap fokus sebelum kartunya terbuka. Hanya berlaku untuk Beranda Xalflix.</string>
     <string name="notflix_card_open_instant">Seketika</string>
     <string name="notflix_card_open_normal">Normal</string>
     <string name="notflix_card_open_slow">Lambat</string>
     <string name="notflix_card_size_title">Ukuran kartu</string>
-    <string name="notflix_card_size_help">Hanya berlaku di Beranda Notflix. Mengubah ukuran poster dan «Lanjutkan menonton»; detail kartu tetap terbaca.</string>
+    <string name="notflix_card_size_help">Hanya berlaku di Beranda Xalflix. Mengubah ukuran poster dan «Lanjutkan menonton»; detail kartu tetap terbaca.</string>
     <string name="notflix_card_size_small">Kecil</string>
     <string name="notflix_card_size_medium">Sedang</string>
     <string name="notflix_card_size_large">Besar</string>
@@ -68,7 +68,7 @@
     <string name="notflix_search_backspace">Hapus</string>
     <string name="notflix_search_retry">Coba lagi</string>
     <string name="notflix_search_prompt">Cari</string>
-    <string name="notflix_provider_title">Notflix</string>
+    <string name="notflix_provider_title">Xalflix</string>
     <string name="notflix_provider_subtitle">Kunci opsional dari penyedia pihak ketiga</string>
     <string name="notflix_provider_tmdb_title">Kunci API TMDB</string>
     <string name="notflix_provider_tmdb_subtitle">Digunakan untuk gambar dan metadata. Hanya dikirim ke TMDB.</string>
@@ -76,7 +76,7 @@
     <string name="notflix_provider_introdb_subtitle">Digunakan untuk data lewati intro. Hanya dikirim ke server IntroDB itu.</string>
     <string name="notflix_provider_not_set">Belum dikonfigurasi</string>
     <string name="notflix_provider_introdb_default">Layanan publik</string>
-    <string name="notflix_provider_tmdb_missing">TMDB aktif tetapi tidak ada kunci API. Tambahkan di Pengaturan › Integrasi › Notflix.</string>
+    <string name="notflix_provider_tmdb_missing">TMDB aktif tetapi tidak ada kunci API. Tambahkan di Pengaturan › Integrasi › Xalflix.</string>
     <string name="notflix_provider_dialog_tmdb_title">Kunci API TMDB</string>
     <string name="notflix_provider_dialog_introdb_title">URL IntroDB</string>
     <string name="notflix_provider_dialog_subtitle">Hanya disimpan di perangkat ini.</string>
@@ -85,7 +85,7 @@
     <string name="notflix_provider_phone_subtitle">Pindai QR dengan ponsel dan ketik kuncinya dengan keyboard ponsel.</string>
     <string name="notflix_provider_phone_instruction">Ponsel dan TV harus berada di jaringan Wi-Fi yang sama. Tutup jendela ini setelah selesai.</string>
     <string name="notflix_provider_phone_error">Tidak ada jaringan untuk membuka halaman ponsel.</string>
-    <string name="notflix_keys_page_title">NOTFLIX · Kunci</string>
+    <string name="notflix_keys_page_title">XALFLIX · Kunci</string>
     <string name="notflix_keys_page_subtitle">Ketik kunci di sini dengan keyboard ponsel. Kunci hanya disimpan di TV ini. Biarkan kolom kosong untuk mempertahankan kunci tersimpan.</string>
     <string name="notflix_keys_page_tmdb">Kunci TMDB</string>
     <string name="notflix_keys_page_trakt_id">Trakt · Client ID</string>
@@ -103,7 +103,7 @@
     <string name="notflix_collection_created_account">Dibuat dan disinkronkan dengan akun Anda.</string>
     <string name="notflix_calendar_title">Kalender</string>
     <string name="notflix_calendar_source_trakt">Dari akun Trakt Anda</string>
-    <string name="notflix_calendar_source_nuvio">Dari serial Anda di Notflix</string>
+    <string name="notflix_calendar_source_nuvio">Dari serial Anda di Xalflix</string>
     <string name="notflix_calendar_empty">Tidak ada rilis serial Anda dalam 30 hari ke depan</string>
     <string name="notflix_calendar_today">Hari ini</string>
     <string name="notflix_calendar_tomorrow">Besok</string>
@@ -149,12 +149,12 @@
     <string name="notflix_category_empty">Folder ini belum memiliki judul</string>
     <string name="notflix_category_error_title">Tidak dapat memuat tab ini</string>
     <string name="notflix_settings_about_based_on">Berdasarkan NuvioTV</string>
-    <string name="notflix_settings_about_credit">NuvioTV didistribusikan di bawah lisensi GNU GPL-3.0. Notflix hanya menambahkan antarmukanya sendiri.</string>
+    <string name="notflix_settings_about_credit">NuvioTV didistribusikan di bawah lisensi GNU GPL-3.0. Xalflix hanya menambahkan antarmukanya sendiri.</string>
     <string name="notflix_ambient_type_movie">Film</string>
     <string name="notflix_ambient_type_series">Serial</string>
     <string name="notflix_party_title">Tonton bersama</string>
     <string name="notflix_profile_add_title">Tambah profil</string>
-    <string name="notflix_profile_add_subtitle">Buat profil untuk orang lain yang menonton Notflix.</string>
+    <string name="notflix_profile_add_subtitle">Buat profil untuk orang lain yang menonton Xalflix.</string>
     <string name="notflix_profile_name_label">Nama</string>
     <string name="notflix_profile_kids_label">Profil anak</string>
     <string name="notflix_profile_kids_hint">Hanya judul untuk semua usia (TP). Anda dapat mengubahnya nanti.</string>
@@ -175,15 +175,15 @@
     <string name="notflix_avatar_category_other">Lainnya</string>
     <string name="notflix_avatar_xperience_hint">Pindai dengan ponsel, pilih avatar, dan tekan Tetapkan di profil Anda (Anda harus menautkan akun Nuvio di Xperience).</string>
     <string name="notflix_avatar_close">Tutup</string>
-    <string name="notflix_settings_updates_unavailable">Pembaruan Notflix: tersedia setelah repositori diterbitkan.</string>
-    <string name="notflix_settings_privacy_body">Notflix tidak mengumpulkan data sendiri. Akun, profil, dan sinkronisasinya milik Nuvio.</string>
+    <string name="notflix_settings_updates_unavailable">Pembaruan Xalflix: tersedia setelah repositori diterbitkan.</string>
+    <string name="notflix_settings_privacy_body">Xalflix tidak mengumpulkan data sendiri. Akun, profil, dan sinkronisasinya milik Nuvio.</string>
     <string name="notflix_settings_privacy_plugins">Add-on yang Anda pasang memiliki kebijakan privasinya sendiri.</string>
     <string name="notflix_settings_privacy_nuvio_link">Kebijakan privasi Nuvio</string>
     <string name="notflix_settings_privacy_close">Tutup</string>
-    <string name="notflix_licenses_notflix_title">Notflix — GPL-3.0</string>
-    <string name="notflix_licenses_notflix_body">Kode sumber Notflix, dilisensikan di bawah GNU General Public License v3.0.</string>
+    <string name="notflix_licenses_notflix_title">Xalflix — GPL-3.0</string>
+    <string name="notflix_licenses_notflix_body">Kode sumber Xalflix, dilisensikan di bawah GNU General Public License v3.0.</string>
     <string name="notflix_licenses_nuvio_title">Berdasarkan NuvioTV, oleh NuvioMedia — GPL-3.0</string>
-    <string name="notflix_whats_new_title">Yang baru di Notflix</string>
+    <string name="notflix_whats_new_title">Yang baru di Xalflix</string>
     <string name="notflix_whats_new_version">Versi %1$s</string>
     <string name="notflix_whats_new_ack">Mengerti</string>
     <string name="notflix_whats_new_about_title">Yang baru di versi ini</string>
@@ -196,7 +196,7 @@
         <item>Layar buat dan edit profil diperbaiki: Simpan dan Batal selalu terlihat.</item>
         <item>Pemutar mpv diperbarui, masuk Premiumize dengan kunci API, dan pemutaran lebih andal.</item>
     </string-array>
-    <string name="notflix_provider_tmdb_built_in">Kunci Notflix</string>
+    <string name="notflix_provider_tmdb_built_in">Kunci Xalflix</string>
     <string name="notflix_tmdb_attribution">Produk ini menggunakan API TMDB tetapi tidak didukung atau disertifikasi oleh TMDB.</string>
     <string name="notflix_no_stream_addons_title">Tidak ada add-on kamu yang menyediakan video</string>
     <string name="notflix_show_watch_today_title">Show "Watch today" button</string>

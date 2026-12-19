@@ -5,7 +5,7 @@
     <string name="party_start_title">一起觀看</string>
     <string name="party_start_description">邀請朋友一起。每個人都用自己的來源播放，並保持同步。</string>
     <string name="party_start_action">開始一起觀看</string>
-    <string name="party_sign_in_required">請登入您的 Notflix 帳號以使用一起觀看。</string>
+    <string name="party_sign_in_required">請登入您的 Xalflix 帳號以使用一起觀看。</string>
     <string name="party_unavailable">目前無法使用一起觀看。</string>
     <string name="party_experimental">一起觀看為實驗性功能，可能無法如預期運作。</string>
     <string name="party_code_label">派對代碼</string>
@@ -73,7 +73,7 @@
     <string name="party_share_unavailable">無法分享此串流。</string>
     <string name="party_shared_by">由 %1$s 分享</string>
     <string name="party_invite_scan">用手機掃描即可加入</string>
-    <string name="party_invite_share">或分享代碼。朋友可在任何 Notflix 應用程式的「一起觀看」中輸入。</string>
+    <string name="party_invite_share">或分享代碼。朋友可在任何 Xalflix 應用程式的「一起觀看」中輸入。</string>
     <string name="party_invite_qr">一起觀看邀請 QR 碼</string>
     <string name="party_phone_chat_note">請用此個人資料在手機上開啟「一起觀看」來聊天。</string>
     <string name="party_pause_requested">已從手機暫停</string>

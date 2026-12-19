@@ -78,7 +78,7 @@
     <string name="plex_pin_wrong">Λάθος PIN. Δοκιμάστε ξανά.</string>
     <string name="plex_signing_in">Σύνδεση…</string>
     <string name="plex_add_description">Συνδεθείτε με τον λογαριασμό σας Plex.</string>
-    <string name="plex_sign_in_subtitle">Συνδεθείτε στο plex.tv. Ο κωδικός πρόσβασης του Plex δεν εισάγεται ποτέ στο Notflix.</string>
+    <string name="plex_sign_in_subtitle">Συνδεθείτε στο plex.tv. Ο κωδικός πρόσβασης του Plex δεν εισάγεται ποτέ στο Xalflix.</string>
     <string name="plex_code_starting">Προετοιμασία…</string>
     <string name="plex_code_instructions">Σε άλλη συσκευή, ανοίξτε το %1$s, συνδεθείτε στο Plex και εισαγάγετε αυτόν τον κωδικό.</string>
     <string name="plex_code_expired">Αυτή η σύνδεση έληξε.</string>

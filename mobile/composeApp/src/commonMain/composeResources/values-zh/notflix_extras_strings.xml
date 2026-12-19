@@ -24,7 +24,7 @@
     <string name="extras_quick_pick_empty">暂未加载符合条件的影片。</string>
     <string name="extras_send_to_tv">发送到电视</string>
     <string name="extras_tv_remote_title">电视遥控与键盘</string>
-    <string name="extras_tv_pair_hint">输入 Notflix TV（搜索 → 二维码图标）显示的地址和配对码</string>
+    <string name="extras_tv_pair_hint">输入 Xalflix TV（搜索 → 二维码图标）显示的地址和配对码</string>
     <string name="extras_tv_address_label">电视地址（例：192.168.1.50:8097）</string>
     <string name="extras_tv_code_label">配对码</string>
     <string name="extras_tv_connect">保存并连接</string>

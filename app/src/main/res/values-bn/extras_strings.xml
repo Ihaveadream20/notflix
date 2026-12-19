@@ -21,7 +21,7 @@
     <string name="quick_pick_details">আরও তথ্য</string>
     <string name="quick_pick_empty">এখনও মানানসই কোনো শিরোনাম লোড হয়নি।</string>
     <string name="companion_title">ফোন রিমোট ও কীবোর্ড</string>
-    <string name="companion_subtitle">সার্চ লিখতে, প্লেব্যাক নিয়ন্ত্রণ করতে বা Notflix Mobile থেকে কাস্ট করতে ফোন দিয়ে স্ক্যান করুন বা একই Wi-Fi-এ এই ঠিকানা খুলুন।</string>
+    <string name="companion_subtitle">সার্চ লিখতে, প্লেব্যাক নিয়ন্ত্রণ করতে বা Xalflix Mobile থেকে কাস্ট করতে ফোন দিয়ে স্ক্যান করুন বা একই Wi-Fi-এ এই ঠিকানা খুলুন।</string>
     <string name="companion_pair_code">কোড: %1$s</string>
     <string name="companion_no_wifi">ফোন যুক্ত করতে TV-কে Wi-Fi বা ইথারনেটে সংযুক্ত করুন।</string>
     <string name="companion_blocked_kids">সক্রিয় শিশু প্রোফাইলের বয়স সীমা দ্বারা ব্লক করা হয়েছে।</string>
@@ -63,8 +63,8 @@
     <string name="extras_accent_orange">কমলা</string>
     <string name="extras_accent_pink">গোলাপি</string>
     <string name="extras_search_keyboard_title">সার্চ কিবোর্ড</string>
-    <string name="extras_search_keyboard_desc">স্ক্রিনে Notflix কিবোর্ড, অথবা একটি টেক্সট ফিল্ড যা আপনার টিভির কিবোর্ড খোলে (Gboard ও মাইক্রোফোন)</string>
-    <string name="extras_search_keyboard_notflix">Notflix কিবোর্ড</string>
+    <string name="extras_search_keyboard_desc">স্ক্রিনে Xalflix কিবোর্ড, অথবা একটি টেক্সট ফিল্ড যা আপনার টিভির কিবোর্ড খোলে (Gboard ও মাইক্রোফোন)</string>
+    <string name="extras_search_keyboard_notflix">Xalflix কিবোর্ড</string>
     <string name="extras_search_keyboard_system">সিস্টেম কিবোর্ড</string>
     <string name="companion_web_enter_code">রিমোট সংযুক্ত করতে আপনার টিভিতে দেখানো ৬-অক্ষরের কোডটি লিখুন।</string>
     <string name="companion_web_code_placeholder">কোড (যেমন A1B2C3)</string>

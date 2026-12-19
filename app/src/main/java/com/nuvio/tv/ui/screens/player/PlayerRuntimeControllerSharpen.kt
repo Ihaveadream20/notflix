@@ -9,7 +9,7 @@ import kotlinx.coroutines.flow.update
  * mpv. It never changes `hwdec` or `vo`, and with the toggle off no mpv command is sent.
  */
 
-private const val NOTFLIX_SHARPEN_LOG_TAG = "NotflixSharpen"
+private const val NOTFLIX_SHARPEN_LOG_TAG = "XalflixSharpen"
 
 /** Called whenever mpv starts (or re-attaches) a media load: the experiment always starts off. */
 internal fun PlayerRuntimeController.resetNotflixSharpenForPlayback(view: NuvioMpvSurfaceView) {
